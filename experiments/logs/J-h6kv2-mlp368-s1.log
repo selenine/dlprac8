@@ -1,0 +1,75 @@
+J-h6kv2-mlp368-s1: params 917520 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run h9v0pjw0
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_222725-h9v0pjw0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run J-h6kv2-mlp368-s1
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/h9v0pjw0
+J-h6kv2-mlp368-s1 250: loss 1.5566 val_nll 1.6359 (61s)
+J-h6kv2-mlp368-s1 500: loss 1.4300 val_nll 1.5418 (124s)
+J-h6kv2-mlp368-s1 750: loss 1.4018 val_nll 1.5381 (145s)
+J-h6kv2-mlp368-s1 1000: loss 1.3944 val_nll 1.5142 (166s)
+J-h6kv2-mlp368-s1 1250: loss 1.3745 val_nll 1.5088 (188s)
+J-h6kv2-mlp368-s1 1500: loss 1.3569 val_nll 1.5055 (209s)
+J-h6kv2-mlp368-s1 1750: loss 1.3835 val_nll 1.4982 (230s)
+J-h6kv2-mlp368-s1 2000: loss 1.3725 val_nll 1.5073 (252s)
+J-h6kv2-mlp368-s1 2250: loss 1.3478 val_nll 1.5063 (273s)
+J-h6kv2-mlp368-s1 2500: loss 1.3421 val_nll 1.5064 (294s)
+J-h6kv2-mlp368-s1 2750: loss 1.3339 val_nll 1.4940 (315s)
+J-h6kv2-mlp368-s1 3000: loss 1.3716 val_nll 1.4981 (337s)
+J-h6kv2-mlp368-s1 3250: loss 1.3753 val_nll 1.4813 (358s)
+J-h6kv2-mlp368-s1 3500: loss 1.3860 val_nll 1.4924 (379s)
+J-h6kv2-mlp368-s1 3750: loss 1.3591 val_nll 1.5295 (401s)
+J-h6kv2-mlp368-s1 4000: loss 1.3496 val_nll 1.4972 (422s)
+J-h6kv2-mlp368-s1 4250: loss 1.3822 val_nll 1.4905 (443s)
+J-h6kv2-mlp368-s1 4500: loss 1.3648 val_nll 1.4952 (464s)
+J-h6kv2-mlp368-s1 4750: loss 1.3385 val_nll 1.4723 (486s)
+J-h6kv2-mlp368-s1 5000: loss 1.3436 val_nll 1.4898 (507s)
+J-h6kv2-mlp368-s1 5250: loss 1.3515 val_nll 1.4955 (528s)
+J-h6kv2-mlp368-s1 5500: loss 1.3436 val_nll 1.4856 (550s)
+J-h6kv2-mlp368-s1 5750: loss 1.3554 val_nll 1.4840 (571s)
+J-h6kv2-mlp368-s1 6000: loss 1.3494 val_nll 1.4728 (592s)
+J-h6kv2-mlp368-s1 6250: loss 1.3739 val_nll 1.4740 (614s)
+J-h6kv2-mlp368-s1 6500: loss 1.3433 val_nll 1.4855 (635s)
+J-h6kv2-mlp368-s1 6750: loss 1.3473 val_nll 1.5007 (656s)
+J-h6kv2-mlp368-s1 7000: loss 1.3528 val_nll 1.4961 (678s)
+J-h6kv2-mlp368-s1 7250: loss 1.3501 val_nll 1.4932 (699s)
+J-h6kv2-mlp368-s1 7500: loss 1.3321 val_nll 1.4683 (720s)
+J-h6kv2-mlp368-s1 7750: loss 1.3300 val_nll 1.4661 (741s)
+J-h6kv2-mlp368-s1 8000: loss 1.2963 val_nll 1.4484 (763s)
+J-h6kv2-mlp368-s1 8250: loss 1.3098 val_nll 1.4654 (784s)
+J-h6kv2-mlp368-s1 8500: loss 1.2729 val_nll 1.4292 (805s)
+J-h6kv2-mlp368-s1 8750: loss 1.2679 val_nll 1.4198 (827s)
+J-h6kv2-mlp368-s1 9000: loss 1.2505 val_nll 1.4258 (848s)
+J-h6kv2-mlp368-s1 9250: loss 1.2057 val_nll 1.4029 (869s)
+J-h6kv2-mlp368-s1 9500: loss 1.1908 val_nll 1.3982 (890s)
+J-h6kv2-mlp368-s1 9750: loss 1.1334 val_nll 1.3732 (911s)
+J-h6kv2-mlp368-s1 10000: loss 1.0848 val_nll 1.3635 (928s)
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▃▃▃▃▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇████
+wandb:  grad_norm █▃▆▁▃▂▂▂▃▃▃▁▃▂▂▅▃▂▂▁▁▄▂▁▂▃▂▂▂▄▃▂▂▂▃▂▄▅▆█
+wandb:    lr_mult ▂▇████████████████████████████████▇▄▄▃▂▁
+wandb: total_loss █▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁
+wandb: train_loss █▇▆▇▆▆▆▇▆▆▅▆▅▆▅▆▆▆▆▅▆▅▆▅▅▅▅▅▄▄▅▄▄▄▃▂▂▂▁▁
+wandb:    val_nll █▆▅▅▅▅▄▅▅▅▄▄▄▄▅▄▄▄▄▄▄▄▄▄▄▄▅▄▄▄▄▃▄▃▂▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 927.70884
+wandb: final_val_nll 1.36351
+wandb:     grad_norm 1.35909
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.28935
+wandb:    train_loss 1.08485
+wandb:       val_nll 1.36351
+wandb: 
+wandb: 🚀 View run J-h6kv2-mlp368-s1 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/h9v0pjw0
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_222725-h9v0pjw0/logs

@@ -1,0 +1,76 @@
+E3-wd1-d15: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run ide3ndc3
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_213902-ide3ndc3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run E3-wd1-d15
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/ide3ndc3
+E3-wd1-d15 250: loss 1.5953 val_nll 1.6571 (11s)
+E3-wd1-d15 500: loss 1.4750 val_nll 1.5724 (22s)
+E3-wd1-d15 750: loss 1.4051 val_nll 1.5378 (34s)
+E3-wd1-d15 1000: loss 1.4764 val_nll 1.5296 (46s)
+E3-wd1-d15 1250: loss 1.4224 val_nll 1.5160 (58s)
+E3-wd1-d15 1500: loss 1.4377 val_nll 1.5247 (69s)
+E3-wd1-d15 1750: loss 1.4378 val_nll 1.5056 (81s)
+E3-wd1-d15 2000: loss 1.4400 val_nll 1.5252 (93s)
+E3-wd1-d15 2250: loss 1.4018 val_nll 1.5164 (105s)
+E3-wd1-d15 2500: loss 1.4175 val_nll 1.5188 (117s)
+E3-wd1-d15 2750: loss 1.4176 val_nll 1.5108 (129s)
+E3-wd1-d15 3000: loss 1.4027 val_nll 1.4983 (140s)
+E3-wd1-d15 3250: loss 1.4061 val_nll 1.5121 (152s)
+E3-wd1-d15 3500: loss 1.3927 val_nll 1.5117 (164s)
+E3-wd1-d15 3750: loss 1.3939 val_nll 1.4987 (176s)
+E3-wd1-d15 4000: loss 1.4361 val_nll 1.5262 (188s)
+E3-wd1-d15 4250: loss 1.3996 val_nll 1.5025 (200s)
+E3-wd1-d15 4500: loss 1.4075 val_nll 1.5110 (211s)
+E3-wd1-d15 4750: loss 1.4006 val_nll 1.4972 (223s)
+E3-wd1-d15 5000: loss 1.4178 val_nll 1.5094 (235s)
+E3-wd1-d15 5250: loss 1.4328 val_nll 1.5196 (247s)
+E3-wd1-d15 5500: loss 1.4038 val_nll 1.5047 (259s)
+E3-wd1-d15 5750: loss 1.4021 val_nll 1.5081 (271s)
+E3-wd1-d15 6000: loss 1.4012 val_nll 1.5082 (282s)
+E3-wd1-d15 6250: loss 1.3954 val_nll 1.4925 (294s)
+E3-wd1-d15 6500: loss 1.4149 val_nll 1.5130 (306s)
+E3-wd1-d15 6750: loss 1.3791 val_nll 1.4918 (318s)
+E3-wd1-d15 7000: loss 1.4004 val_nll 1.5066 (330s)
+E3-wd1-d15 7250: loss 1.4165 val_nll 1.5041 (342s)
+E3-wd1-d15 7500: loss 1.3503 val_nll 1.4872 (353s)
+E3-wd1-d15 7750: loss 1.3712 val_nll 1.4769 (365s)
+E3-wd1-d15 8000: loss 1.3221 val_nll 1.4629 (377s)
+E3-wd1-d15 8250: loss 1.3294 val_nll 1.4673 (389s)
+E3-wd1-d15 8500: loss 1.3056 val_nll 1.4547 (401s)
+E3-wd1-d15 8750: loss 1.3130 val_nll 1.4397 (413s)
+E3-wd1-d15 9000: loss 1.2701 val_nll 1.4409 (424s)
+E3-wd1-d15 9250: loss 1.2565 val_nll 1.4121 (436s)
+E3-wd1-d15 9500: loss 1.2563 val_nll 1.4000 (448s)
+E3-wd1-d15 9750: loss 1.2140 val_nll 1.3877 (460s)
+E3-wd1-d15 10000: loss 1.1538 val_nll 1.3628 (472s)
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: uploading config.yaml; uploading output.log
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇████
+wandb:  grad_norm █▄▂▂▂▂▁▂▂▁▂▁▃▂▂▂▂▂▂▃▂▃▂▄▁▁▂▂▂▂▂▂▂▁▁▂▂▃▄▄
+wandb:    lr_mult ▃▄████████████████████████████▇▆▅▅▅▅▄▃▂▁
+wandb: total_loss █▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▃▂▂▃▃▃▂▂▂▂▂▂▂▁
+wandb: train_loss █▇▅▄▅▄▄▄▅▄▄▄▄▄▄▄▄▃▃▄▄▄▃▄▄▃▄▄▄▃▃▃▃▃▂▂▂▁▁▁
+wandb:    val_nll █▆▅▅▅▅▄▅▅▅▅▄▅▅▄▅▄▅▄▄▅▄▄▄▄▅▄▄▄▄▄▃▃▃▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 471.36017
+wandb: final_val_nll 1.36285
+wandb:     grad_norm 1.17108
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.39548
+wandb:    train_loss 1.15381
+wandb:       val_nll 1.36285
+wandb: 
+wandb: 🚀 View run E3-wd1-d15 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/ide3ndc3
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_213902-ide3ndc3/logs

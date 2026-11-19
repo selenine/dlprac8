@@ -1,0 +1,76 @@
+J-h4kv1-mlp384-s1: params 934500 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run iur4kid2
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_222725-iur4kid2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run J-h4kv1-mlp384-s1
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/iur4kid2
+J-h4kv1-mlp384-s1 250: loss 1.5581 val_nll 1.6351 (105s)
+J-h4kv1-mlp384-s1 500: loss 1.4423 val_nll 1.5581 (127s)
+J-h4kv1-mlp384-s1 750: loss 1.3997 val_nll 1.5350 (148s)
+J-h4kv1-mlp384-s1 1000: loss 1.3887 val_nll 1.5158 (170s)
+J-h4kv1-mlp384-s1 1250: loss 1.3784 val_nll 1.5152 (191s)
+J-h4kv1-mlp384-s1 1500: loss 1.3523 val_nll 1.5037 (213s)
+J-h4kv1-mlp384-s1 1750: loss 1.3856 val_nll 1.4962 (234s)
+J-h4kv1-mlp384-s1 2000: loss 1.3907 val_nll 1.5122 (256s)
+J-h4kv1-mlp384-s1 2250: loss 1.3701 val_nll 1.5067 (277s)
+J-h4kv1-mlp384-s1 2500: loss 1.3526 val_nll 1.5023 (299s)
+J-h4kv1-mlp384-s1 2750: loss 1.3427 val_nll 1.5118 (321s)
+J-h4kv1-mlp384-s1 3000: loss 1.3666 val_nll 1.5108 (342s)
+J-h4kv1-mlp384-s1 3250: loss 1.3902 val_nll 1.4994 (364s)
+J-h4kv1-mlp384-s1 3500: loss 1.3862 val_nll 1.4891 (385s)
+J-h4kv1-mlp384-s1 3750: loss 1.3714 val_nll 1.5337 (407s)
+J-h4kv1-mlp384-s1 4000: loss 1.3662 val_nll 1.5037 (428s)
+J-h4kv1-mlp384-s1 4250: loss 1.3816 val_nll 1.4943 (450s)
+J-h4kv1-mlp384-s1 4500: loss 1.3688 val_nll 1.4968 (472s)
+J-h4kv1-mlp384-s1 4750: loss 1.3589 val_nll 1.4857 (493s)
+J-h4kv1-mlp384-s1 5000: loss 1.3446 val_nll 1.4964 (515s)
+J-h4kv1-mlp384-s1 5250: loss 1.3644 val_nll 1.4850 (536s)
+J-h4kv1-mlp384-s1 5500: loss 1.3452 val_nll 1.5011 (558s)
+J-h4kv1-mlp384-s1 5750: loss 1.3606 val_nll 1.4877 (579s)
+J-h4kv1-mlp384-s1 6000: loss 1.3606 val_nll 1.4782 (601s)
+J-h4kv1-mlp384-s1 6250: loss 1.3751 val_nll 1.4834 (622s)
+J-h4kv1-mlp384-s1 6500: loss 1.3517 val_nll 1.4972 (644s)
+J-h4kv1-mlp384-s1 6750: loss 1.3589 val_nll 1.4882 (666s)
+J-h4kv1-mlp384-s1 7000: loss 1.3528 val_nll 1.4853 (687s)
+J-h4kv1-mlp384-s1 7250: loss 1.3583 val_nll 1.4862 (709s)
+J-h4kv1-mlp384-s1 7500: loss 1.3434 val_nll 1.4766 (730s)
+J-h4kv1-mlp384-s1 7750: loss 1.3444 val_nll 1.4663 (752s)
+J-h4kv1-mlp384-s1 8000: loss 1.2990 val_nll 1.4492 (773s)
+J-h4kv1-mlp384-s1 8250: loss 1.3126 val_nll 1.4579 (795s)
+J-h4kv1-mlp384-s1 8500: loss 1.2845 val_nll 1.4361 (817s)
+J-h4kv1-mlp384-s1 8750: loss 1.2729 val_nll 1.4154 (838s)
+J-h4kv1-mlp384-s1 9000: loss 1.2528 val_nll 1.4223 (860s)
+J-h4kv1-mlp384-s1 9250: loss 1.2194 val_nll 1.4092 (881s)
+J-h4kv1-mlp384-s1 9500: loss 1.1848 val_nll 1.3934 (903s)
+J-h4kv1-mlp384-s1 9750: loss 1.1388 val_nll 1.3797 (923s)
+J-h4kv1-mlp384-s1 10000: loss 1.0882 val_nll 1.3636 (931s)
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: uploading history steps 1032-1039, summary, console lines 39-39
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇█
+wandb:  grad_norm █▂▂▂▂▁▁▂▂▂▁▁▁▁▁▁▁▂▁▂▂▂▁▁▂▃▂▂▂▂▁▁▁▁▂▁▁▂▂▂
+wandb:    lr_mult ██████████████████████████████▇▆▆▅▅▅▄▃▂▁
+wandb: total_loss ██▃▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁
+wandb: train_loss █▇█▇▆▇▆▇▆▆▆▆▆▆▆▆▇▅█▆▆▆▅▆▆▆▆▅▄▆▆▄▄▃▄▃▄▃▂▁
+wandb:    val_nll █▆▅▅▅▅▄▅▅▅▅▅▅▄▅▅▄▄▄▄▄▅▄▄▄▄▄▄▄▄▄▃▃▃▂▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 930.50825
+wandb: final_val_nll 1.36356
+wandb:     grad_norm 1.36738
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.28859
+wandb:    train_loss 1.08815
+wandb:       val_nll 1.36356
+wandb: 
+wandb: 🚀 View run J-h4kv1-mlp384-s1 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/iur4kid2
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_222725-iur4kid2/logs

@@ -1,0 +1,75 @@
+J-h2-s3801: params 927280 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run wbqakqte
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_222724-wbqakqte
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run J-h2-s3801
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/wbqakqte
+J-h2-s3801 250: loss 1.5521 val_nll 1.6471 (34s)
+J-h2-s3801 500: loss 1.4425 val_nll 1.5651 (57s)
+J-h2-s3801 750: loss 1.3780 val_nll 1.5308 (120s)
+J-h2-s3801 1000: loss 1.4527 val_nll 1.5112 (141s)
+J-h2-s3801 1250: loss 1.3998 val_nll 1.5093 (162s)
+J-h2-s3801 1500: loss 1.4051 val_nll 1.5162 (184s)
+J-h2-s3801 1750: loss 1.4137 val_nll 1.5045 (205s)
+J-h2-s3801 2000: loss 1.4084 val_nll 1.5224 (226s)
+J-h2-s3801 2250: loss 1.3914 val_nll 1.5066 (248s)
+J-h2-s3801 2500: loss 1.3914 val_nll 1.5036 (269s)
+J-h2-s3801 2750: loss 1.3907 val_nll 1.5197 (290s)
+J-h2-s3801 3000: loss 1.3725 val_nll 1.4979 (311s)
+J-h2-s3801 3250: loss 1.3937 val_nll 1.5025 (333s)
+J-h2-s3801 3500: loss 1.3649 val_nll 1.5030 (354s)
+J-h2-s3801 3750: loss 1.3859 val_nll 1.5015 (375s)
+J-h2-s3801 4000: loss 1.4296 val_nll 1.5269 (397s)
+J-h2-s3801 4250: loss 1.3883 val_nll 1.4948 (418s)
+J-h2-s3801 4500: loss 1.3950 val_nll 1.4968 (439s)
+J-h2-s3801 4750: loss 1.3851 val_nll 1.4972 (461s)
+J-h2-s3801 5000: loss 1.3937 val_nll 1.5125 (482s)
+J-h2-s3801 5250: loss 1.4065 val_nll 1.5091 (503s)
+J-h2-s3801 5500: loss 1.3939 val_nll 1.5101 (524s)
+J-h2-s3801 5750: loss 1.3792 val_nll 1.4959 (546s)
+J-h2-s3801 6000: loss 1.3751 val_nll 1.4900 (567s)
+J-h2-s3801 6250: loss 1.3706 val_nll 1.4916 (588s)
+J-h2-s3801 6500: loss 1.3948 val_nll 1.5117 (610s)
+J-h2-s3801 6750: loss 1.3647 val_nll 1.4892 (631s)
+J-h2-s3801 7000: loss 1.3707 val_nll 1.5018 (652s)
+J-h2-s3801 7250: loss 1.3954 val_nll 1.5008 (673s)
+J-h2-s3801 7500: loss 1.3340 val_nll 1.4916 (695s)
+J-h2-s3801 7750: loss 1.3448 val_nll 1.4786 (716s)
+J-h2-s3801 8000: loss 1.3130 val_nll 1.4667 (737s)
+J-h2-s3801 8250: loss 1.3040 val_nll 1.4516 (759s)
+J-h2-s3801 8500: loss 1.2931 val_nll 1.4419 (780s)
+J-h2-s3801 8750: loss 1.2946 val_nll 1.4348 (801s)
+J-h2-s3801 9000: loss 1.2433 val_nll 1.4281 (823s)
+J-h2-s3801 9250: loss 1.2372 val_nll 1.4100 (844s)
+J-h2-s3801 9500: loss 1.2330 val_nll 1.3980 (865s)
+J-h2-s3801 9750: loss 1.1848 val_nll 1.3886 (886s)
+J-h2-s3801 10000: loss 1.1211 val_nll 1.3666 (908s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▂▂▂▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇███
+wandb:  grad_norm ▂█▂▃▂▂▃▂▂▂▂▂▂▃▁▂▂▂▁▂▂▂▁▂▂▃▂▂▁▂▁▁▂▂▂▁▁▁▂▅
+wandb:    lr_mult ▄█████████████████████████████▇▅▅▄▄▃▂▂▁▁
+wandb: total_loss ██▇▆▆▅▅▅▆▆▆▆▆▆▆▅▆▆▆▆▄▅▅▅▆▅▅▅▆▅▄▄▄▃▃▂▂▂▁▁
+wandb: train_loss █▆▆▄▅▄▄▃▄▄▄▄▃▄▄▄▄▄▃▄▃▃▃▄▄▄▃▃▃▄▄▄▃▃▃▃▃▃▃▁
+wandb:    val_nll █▆▅▅▅▅▄▅▄▄▅▄▄▄▄▅▄▄▄▅▅▅▄▄▄▅▄▄▄▄▄▃▃▃▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 906.83726
+wandb: final_val_nll 1.36659
+wandb:     grad_norm 1.18173
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.33982
+wandb:    train_loss 1.12113
+wandb:       val_nll 1.36659
+wandb: 
+wandb: 🚀 View run J-h2-s3801 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/wbqakqte
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_222724-wbqakqte/logs

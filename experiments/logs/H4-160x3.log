@@ -1,0 +1,76 @@
+H4-160x3: params 978192 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run q3xwwoz3
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_220812-q3xwwoz3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run H4-160x3
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/q3xwwoz3
+H4-160x3 250: loss 1.5784 val_nll 1.6506 (36s)
+H4-160x3 500: loss 1.4444 val_nll 1.5578 (50s)
+H4-160x3 750: loss 1.3768 val_nll 1.5308 (63s)
+H4-160x3 1000: loss 1.4404 val_nll 1.5214 (76s)
+H4-160x3 1250: loss 1.4013 val_nll 1.5117 (90s)
+H4-160x3 1500: loss 1.4010 val_nll 1.5127 (103s)
+H4-160x3 1750: loss 1.4020 val_nll 1.5037 (116s)
+H4-160x3 2000: loss 1.3999 val_nll 1.5099 (130s)
+H4-160x3 2250: loss 1.3714 val_nll 1.5051 (143s)
+H4-160x3 2500: loss 1.3829 val_nll 1.4925 (156s)
+H4-160x3 2750: loss 1.3822 val_nll 1.4978 (170s)
+H4-160x3 3000: loss 1.3713 val_nll 1.4986 (183s)
+H4-160x3 3250: loss 1.3804 val_nll 1.4909 (196s)
+H4-160x3 3500: loss 1.3614 val_nll 1.5102 (210s)
+H4-160x3 3750: loss 1.3665 val_nll 1.4999 (223s)
+H4-160x3 4000: loss 1.4168 val_nll 1.5213 (236s)
+H4-160x3 4250: loss 1.3689 val_nll 1.4839 (249s)
+H4-160x3 4500: loss 1.3749 val_nll 1.5004 (263s)
+H4-160x3 4750: loss 1.3692 val_nll 1.4946 (276s)
+H4-160x3 5000: loss 1.3859 val_nll 1.5099 (289s)
+H4-160x3 5250: loss 1.3971 val_nll 1.4985 (300s)
+H4-160x3 5500: loss 1.3784 val_nll 1.5118 (310s)
+H4-160x3 5750: loss 1.3748 val_nll 1.4886 (321s)
+H4-160x3 6000: loss 1.3670 val_nll 1.4973 (331s)
+H4-160x3 6250: loss 1.3618 val_nll 1.4975 (341s)
+H4-160x3 6500: loss 1.3881 val_nll 1.5034 (352s)
+H4-160x3 6750: loss 1.3552 val_nll 1.4959 (362s)
+H4-160x3 7000: loss 1.3604 val_nll 1.5076 (372s)
+H4-160x3 7250: loss 1.3773 val_nll 1.4840 (381s)
+H4-160x3 7500: loss 1.3258 val_nll 1.4817 (390s)
+H4-160x3 7750: loss 1.3334 val_nll 1.4680 (399s)
+H4-160x3 8000: loss 1.3013 val_nll 1.4596 (407s)
+H4-160x3 8250: loss 1.2865 val_nll 1.4469 (416s)
+H4-160x3 8500: loss 1.2828 val_nll 1.4488 (425s)
+H4-160x3 8750: loss 1.2879 val_nll 1.4344 (434s)
+H4-160x3 9000: loss 1.2375 val_nll 1.4313 (442s)
+H4-160x3 9250: loss 1.2286 val_nll 1.4129 (448s)
+H4-160x3 9500: loss 1.2225 val_nll 1.4000 (454s)
+H4-160x3 9750: loss 1.1637 val_nll 1.3883 (457s)
+H4-160x3 10000: loss 1.1063 val_nll 1.3744 (460s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▂▃▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▆▇▇▇▇████████
+wandb:  grad_norm ▁▂█▃▄▂▁▂▃▂▂▃▃▂▂▂▂▃▂▂▃▁▃▂▃▂▂▂▂▃▂▂▃▂▃▃▃▄▅▆
+wandb:    lr_mult ▆███████████████████████████▇▇▇▅▅▅▅▃▃▃▂▁
+wandb: total_loss █▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▁▁
+wandb: train_loss █▇▆▅▄▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▅▃▄▄▄▄▃▄▄▃▃▄▃▃▃▃▂▂▂▁
+wandb:    val_nll █▆▅▅▄▅▄▄▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 459.50467
+wandb: final_val_nll 1.37443
+wandb:     grad_norm 1.37037
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.32264
+wandb:    train_loss 1.10629
+wandb:       val_nll 1.37443
+wandb: 
+wandb: 🚀 View run H4-160x3 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/q3xwwoz3
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_220812-q3xwwoz3/logs

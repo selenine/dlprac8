@@ -1,0 +1,77 @@
+I4-swiglu256: params 811460 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run m58yr8pe
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_221713-m58yr8pe
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run I4-swiglu256
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/m58yr8pe
+I4-swiglu256 250: loss 1.5572 val_nll 1.6586 (25s)
+I4-swiglu256 500: loss 1.4474 val_nll 1.5517 (38s)
+I4-swiglu256 750: loss 1.3817 val_nll 1.5358 (52s)
+I4-swiglu256 1000: loss 1.4370 val_nll 1.5072 (66s)
+I4-swiglu256 1250: loss 1.3983 val_nll 1.5183 (80s)
+I4-swiglu256 1500: loss 1.4027 val_nll 1.5034 (93s)
+I4-swiglu256 1750: loss 1.4031 val_nll 1.5231 (107s)
+I4-swiglu256 2000: loss 1.4043 val_nll 1.5213 (121s)
+I4-swiglu256 2250: loss 1.3793 val_nll 1.5136 (135s)
+I4-swiglu256 2500: loss 1.3899 val_nll 1.4920 (148s)
+I4-swiglu256 2750: loss 1.3846 val_nll 1.5074 (162s)
+I4-swiglu256 3000: loss 1.3865 val_nll 1.5191 (176s)
+I4-swiglu256 3250: loss 1.3741 val_nll 1.4980 (190s)
+I4-swiglu256 3500: loss 1.3545 val_nll 1.5026 (203s)
+I4-swiglu256 3750: loss 1.3690 val_nll 1.4937 (217s)
+I4-swiglu256 4000: loss 1.4157 val_nll 1.5298 (231s)
+I4-swiglu256 4250: loss 1.3715 val_nll 1.5083 (245s)
+I4-swiglu256 4500: loss 1.3817 val_nll 1.5079 (258s)
+I4-swiglu256 4750: loss 1.3750 val_nll 1.5062 (272s)
+I4-swiglu256 5000: loss 1.3911 val_nll 1.5084 (286s)
+I4-swiglu256 5250: loss 1.4041 val_nll 1.5008 (300s)
+I4-swiglu256 5500: loss 1.3847 val_nll 1.5121 (313s)
+I4-swiglu256 5750: loss 1.3755 val_nll 1.4845 (327s)
+I4-swiglu256 6000: loss 1.3723 val_nll 1.4924 (341s)
+I4-swiglu256 6250: loss 1.3608 val_nll 1.4856 (355s)
+I4-swiglu256 6500: loss 1.3881 val_nll 1.5115 (369s)
+I4-swiglu256 6750: loss 1.3603 val_nll 1.4734 (382s)
+I4-swiglu256 7000: loss 1.3660 val_nll 1.4961 (396s)
+I4-swiglu256 7250: loss 1.3756 val_nll 1.4946 (410s)
+I4-swiglu256 7500: loss 1.3336 val_nll 1.4791 (424s)
+I4-swiglu256 7750: loss 1.3353 val_nll 1.4691 (437s)
+I4-swiglu256 8000: loss 1.3009 val_nll 1.4598 (451s)
+I4-swiglu256 8250: loss 1.2955 val_nll 1.4550 (465s)
+I4-swiglu256 8500: loss 1.2856 val_nll 1.4444 (479s)
+I4-swiglu256 8750: loss 1.2866 val_nll 1.4314 (492s)
+I4-swiglu256 9000: loss 1.2409 val_nll 1.4287 (506s)
+I4-swiglu256 9250: loss 1.2251 val_nll 1.4068 (520s)
+I4-swiglu256 9500: loss 1.2156 val_nll 1.3890 (532s)
+I4-swiglu256 9750: loss 1.1745 val_nll 1.3842 (544s)
+I4-swiglu256 10000: loss 1.1093 val_nll 1.3644 (555s)
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading config.yaml
+wandb: uploading history steps 1036-1039, summary, console lines 39-39
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▃▃▃▃▃▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇█████
+wandb:  grad_norm ▃▁▃▁▃▁▂▃▃▃▄▂▄▃▃▂▂▂▃▄▃▂▂▄▁▂▄▁▃▂▂▃▂▃▄▄▄▅█▇
+wandb:    lr_mult ██████████████████████████████▇▇▆▅▄▃▃▃▂▁
+wandb: total_loss ██▇▇▇▇▇▇▇▆▇▆▆▆▆▇▇▇▆▆▆▇▆▇▇▆▇▆▆▆▆▆▆▅▄▄▃▂▂▁
+wandb: train_loss █▇▇▇▆▅▆▅▄▅▅▅▅▅▄▅▅▅▅▅▅▅▅▅▅▅▄▄▅▅▄▄▄▄▃▃▃▂▂▁
+wandb:    val_nll █▅▅▄▅▄▅▅▅▄▄▅▄▄▄▅▄▄▄▄▄▅▄▄▄▄▄▄▄▄▃▃▃▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 554.48576
+wandb: final_val_nll 1.36442
+wandb:     grad_norm 1.28399
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.32128
+wandb:    train_loss 1.10927
+wandb:       val_nll 1.36442
+wandb: 
+wandb: 🚀 View run I4-swiglu256 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/m58yr8pe
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_221713-m58yr8pe/logs

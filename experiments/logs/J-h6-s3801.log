@@ -1,0 +1,75 @@
+J-h6-s3801: params 926880 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run 9442axhq
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_222724-9442axhq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run J-h6-s3801
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/9442axhq
+J-h6-s3801 250: loss 1.5787 val_nll 1.6638 (55s)
+J-h6-s3801 500: loss 1.4491 val_nll 1.5508 (117s)
+J-h6-s3801 750: loss 1.3682 val_nll 1.5314 (139s)
+J-h6-s3801 1000: loss 1.4352 val_nll 1.5146 (160s)
+J-h6-s3801 1250: loss 1.3918 val_nll 1.5079 (181s)
+J-h6-s3801 1500: loss 1.3970 val_nll 1.5041 (202s)
+J-h6-s3801 1750: loss 1.4171 val_nll 1.5237 (224s)
+J-h6-s3801 2000: loss 1.3956 val_nll 1.5154 (245s)
+J-h6-s3801 2250: loss 1.3713 val_nll 1.4999 (266s)
+J-h6-s3801 2500: loss 1.3744 val_nll 1.4982 (288s)
+J-h6-s3801 2750: loss 1.3747 val_nll 1.5034 (309s)
+J-h6-s3801 3000: loss 1.3737 val_nll 1.5000 (330s)
+J-h6-s3801 3250: loss 1.3721 val_nll 1.4793 (352s)
+J-h6-s3801 3500: loss 1.3455 val_nll 1.4925 (373s)
+J-h6-s3801 3750: loss 1.3681 val_nll 1.4870 (394s)
+J-h6-s3801 4000: loss 1.3974 val_nll 1.5032 (415s)
+J-h6-s3801 4250: loss 1.3594 val_nll 1.4972 (437s)
+J-h6-s3801 4500: loss 1.3746 val_nll 1.5052 (458s)
+J-h6-s3801 4750: loss 1.3694 val_nll 1.4894 (479s)
+J-h6-s3801 5000: loss 1.3756 val_nll 1.5072 (501s)
+J-h6-s3801 5250: loss 1.3812 val_nll 1.4981 (522s)
+J-h6-s3801 5500: loss 1.3779 val_nll 1.4893 (543s)
+J-h6-s3801 5750: loss 1.3706 val_nll 1.4926 (564s)
+J-h6-s3801 6000: loss 1.3629 val_nll 1.4988 (586s)
+J-h6-s3801 6250: loss 1.3529 val_nll 1.4812 (607s)
+J-h6-s3801 6500: loss 1.3781 val_nll 1.5027 (628s)
+J-h6-s3801 6750: loss 1.3522 val_nll 1.4794 (650s)
+J-h6-s3801 7000: loss 1.3677 val_nll 1.4965 (671s)
+J-h6-s3801 7250: loss 1.3758 val_nll 1.4916 (692s)
+J-h6-s3801 7500: loss 1.3200 val_nll 1.4724 (714s)
+J-h6-s3801 7750: loss 1.3257 val_nll 1.4620 (735s)
+J-h6-s3801 8000: loss 1.2891 val_nll 1.4519 (756s)
+J-h6-s3801 8250: loss 1.2775 val_nll 1.4425 (777s)
+J-h6-s3801 8500: loss 1.2730 val_nll 1.4446 (799s)
+J-h6-s3801 8750: loss 1.2718 val_nll 1.4291 (820s)
+J-h6-s3801 9000: loss 1.2286 val_nll 1.4293 (841s)
+J-h6-s3801 9250: loss 1.2165 val_nll 1.4012 (863s)
+J-h6-s3801 9500: loss 1.1992 val_nll 1.3865 (884s)
+J-h6-s3801 9750: loss 1.1426 val_nll 1.3724 (905s)
+J-h6-s3801 10000: loss 1.0817 val_nll 1.3556 (925s)
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▂▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇█
+wandb:  grad_norm ▅▇▂▃▂▃▃▂▂▂▁▂▄▂▂▂▃▃▂▃▃▂▄▃▂▁▂▃▄▃▃▃▅▄▄▅▅▆▇█
+wandb:    lr_mult ▇████████████████████████████████▇▆▄▃▃▃▁
+wandb: total_loss █▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁
+wandb: train_loss █▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▅▅▅▄▄▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 923.99439
+wandb: final_val_nll 1.3556
+wandb:     grad_norm 1.29121
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.27531
+wandb:    train_loss 1.08168
+wandb:       val_nll 1.3556
+wandb: 
+wandb: 🚀 View run J-h6-s3801 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/9442axhq
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_222724-9442axhq/logs

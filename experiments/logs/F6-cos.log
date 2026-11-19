@@ -1,0 +1,74 @@
+F6-cos: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_214807-gzjrbzs4
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run F6-cos
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/gzjrbzs4
+F6-cos 250: loss 1.5536 val_nll 1.6318 (14s)
+F6-cos 500: loss 1.4397 val_nll 1.5446 (25s)
+F6-cos 750: loss 1.3781 val_nll 1.5332 (37s)
+F6-cos 1000: loss 1.4381 val_nll 1.5115 (49s)
+F6-cos 1250: loss 1.3966 val_nll 1.5111 (60s)
+F6-cos 1500: loss 1.3988 val_nll 1.4935 (72s)
+F6-cos 1750: loss 1.4046 val_nll 1.5095 (84s)
+F6-cos 2000: loss 1.3944 val_nll 1.5106 (95s)
+F6-cos 2250: loss 1.3678 val_nll 1.4961 (107s)
+F6-cos 2500: loss 1.3752 val_nll 1.4764 (119s)
+F6-cos 2750: loss 1.3651 val_nll 1.4907 (130s)
+F6-cos 3000: loss 1.3583 val_nll 1.4833 (142s)
+F6-cos 3250: loss 1.3648 val_nll 1.4787 (154s)
+F6-cos 3500: loss 1.3283 val_nll 1.4837 (166s)
+F6-cos 3750: loss 1.3397 val_nll 1.4545 (177s)
+F6-cos 4000: loss 1.3658 val_nll 1.4752 (189s)
+F6-cos 4250: loss 1.3269 val_nll 1.4602 (201s)
+F6-cos 4500: loss 1.3322 val_nll 1.4633 (212s)
+F6-cos 4750: loss 1.3091 val_nll 1.4492 (224s)
+F6-cos 5000: loss 1.3246 val_nll 1.4543 (236s)
+F6-cos 5250: loss 1.3220 val_nll 1.4515 (248s)
+F6-cos 5500: loss 1.2967 val_nll 1.4503 (259s)
+F6-cos 5750: loss 1.2836 val_nll 1.4230 (271s)
+F6-cos 6000: loss 1.2659 val_nll 1.4298 (283s)
+F6-cos 6250: loss 1.2532 val_nll 1.4239 (295s)
+F6-cos 6500: loss 1.2582 val_nll 1.4238 (306s)
+F6-cos 6750: loss 1.2241 val_nll 1.4136 (318s)
+F6-cos 7000: loss 1.2206 val_nll 1.4083 (330s)
+F6-cos 7250: loss 1.2244 val_nll 1.3975 (341s)
+F6-cos 7500: loss 1.1748 val_nll 1.3908 (353s)
+F6-cos 7750: loss 1.1672 val_nll 1.3876 (365s)
+F6-cos 8000: loss 1.1398 val_nll 1.3827 (377s)
+F6-cos 8250: loss 1.1182 val_nll 1.3788 (388s)
+F6-cos 8500: loss 1.1222 val_nll 1.3788 (400s)
+F6-cos 8750: loss 1.1062 val_nll 1.3772 (412s)
+F6-cos 9000: loss 1.0731 val_nll 1.3786 (423s)
+F6-cos 9250: loss 1.0616 val_nll 1.3754 (435s)
+F6-cos 9500: loss 1.0844 val_nll 1.3775 (447s)
+F6-cos 9750: loss 1.0678 val_nll 1.3755 (459s)
+F6-cos 10000: loss 1.0539 val_nll 1.3759 (470s)
+wandb: updating run metadata
+wandb: uploading output.log
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▅▆▇▇▇▇▇▇▇▇██
+wandb:  grad_norm ▆▄▁▂▂▂▁▂▁▁▂▂▃▂▂▂▁▂▂▂▂▂▂▂▂▃▃▃▄▃▃▃▄▄▅▆▇███
+wandb:    lr_mult █████▇▇▇▇▇▇▇▆▆▆▆▆▄▄▄▄▄▃▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁
+wandb: total_loss █▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss █▃▂▂▃▂▂▃▃▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁
+wandb:    val_nll █▆▅▅▅▄▅▅▄▄▄▄▄▄▃▄▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 470.04682
+wandb: final_val_nll 1.37587
+wandb:     grad_norm 2.22088
+wandb:       lr_mult 0.0
+wandb:    total_loss 2.24176
+wandb:    train_loss 1.05389
+wandb:       val_nll 1.37587
+wandb: 
+wandb: 🚀 View run F6-cos at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/gzjrbzs4
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_214807-gzjrbzs4/logs

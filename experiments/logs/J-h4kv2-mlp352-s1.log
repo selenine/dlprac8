@@ -1,0 +1,76 @@
+J-h4kv2-mlp352-s1: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run 0o6zg40l
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_222725-0o6zg40l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run J-h4kv2-mlp352-s1
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/0o6zg40l
+J-h4kv2-mlp352-s1 250: loss 1.5514 val_nll 1.6465 (55s)
+J-h4kv2-mlp352-s1 500: loss 1.4404 val_nll 1.5497 (118s)
+J-h4kv2-mlp352-s1 750: loss 1.4051 val_nll 1.5332 (139s)
+J-h4kv2-mlp352-s1 1000: loss 1.4037 val_nll 1.5307 (161s)
+J-h4kv2-mlp352-s1 1250: loss 1.3836 val_nll 1.5164 (182s)
+J-h4kv2-mlp352-s1 1500: loss 1.3546 val_nll 1.5107 (204s)
+J-h4kv2-mlp352-s1 1750: loss 1.3943 val_nll 1.5034 (225s)
+J-h4kv2-mlp352-s1 2000: loss 1.3830 val_nll 1.5061 (247s)
+J-h4kv2-mlp352-s1 2250: loss 1.3522 val_nll 1.5132 (269s)
+J-h4kv2-mlp352-s1 2500: loss 1.3517 val_nll 1.5036 (290s)
+J-h4kv2-mlp352-s1 2750: loss 1.3301 val_nll 1.5053 (312s)
+J-h4kv2-mlp352-s1 3000: loss 1.3726 val_nll 1.5180 (333s)
+J-h4kv2-mlp352-s1 3250: loss 1.3943 val_nll 1.4873 (355s)
+J-h4kv2-mlp352-s1 3500: loss 1.3936 val_nll 1.4869 (376s)
+J-h4kv2-mlp352-s1 3750: loss 1.3708 val_nll 1.5251 (398s)
+J-h4kv2-mlp352-s1 4000: loss 1.3650 val_nll 1.5092 (420s)
+J-h4kv2-mlp352-s1 4250: loss 1.3762 val_nll 1.4811 (441s)
+J-h4kv2-mlp352-s1 4500: loss 1.3727 val_nll 1.4858 (463s)
+J-h4kv2-mlp352-s1 4750: loss 1.3507 val_nll 1.4750 (484s)
+J-h4kv2-mlp352-s1 5000: loss 1.3570 val_nll 1.4938 (506s)
+J-h4kv2-mlp352-s1 5250: loss 1.3661 val_nll 1.4970 (527s)
+J-h4kv2-mlp352-s1 5500: loss 1.3550 val_nll 1.4930 (549s)
+J-h4kv2-mlp352-s1 5750: loss 1.3532 val_nll 1.4705 (570s)
+J-h4kv2-mlp352-s1 6000: loss 1.3594 val_nll 1.4790 (592s)
+J-h4kv2-mlp352-s1 6250: loss 1.3845 val_nll 1.5114 (613s)
+J-h4kv2-mlp352-s1 6500: loss 1.3539 val_nll 1.4950 (635s)
+J-h4kv2-mlp352-s1 6750: loss 1.3624 val_nll 1.4952 (657s)
+J-h4kv2-mlp352-s1 7000: loss 1.3505 val_nll 1.4894 (678s)
+J-h4kv2-mlp352-s1 7250: loss 1.3595 val_nll 1.4820 (700s)
+J-h4kv2-mlp352-s1 7500: loss 1.3407 val_nll 1.4827 (721s)
+J-h4kv2-mlp352-s1 7750: loss 1.3378 val_nll 1.4647 (743s)
+J-h4kv2-mlp352-s1 8000: loss 1.3011 val_nll 1.4592 (764s)
+J-h4kv2-mlp352-s1 8250: loss 1.3066 val_nll 1.4567 (786s)
+J-h4kv2-mlp352-s1 8500: loss 1.2835 val_nll 1.4301 (808s)
+J-h4kv2-mlp352-s1 8750: loss 1.2739 val_nll 1.4147 (829s)
+J-h4kv2-mlp352-s1 9000: loss 1.2473 val_nll 1.4175 (851s)
+J-h4kv2-mlp352-s1 9250: loss 1.2180 val_nll 1.4025 (872s)
+J-h4kv2-mlp352-s1 9500: loss 1.1870 val_nll 1.3911 (894s)
+J-h4kv2-mlp352-s1 9750: loss 1.1413 val_nll 1.3722 (915s)
+J-h4kv2-mlp352-s1 10000: loss 1.0903 val_nll 1.3538 (929s)
+wandb: updating run metadata
+wandb: updating run metadata; uploading history steps 1012-1039, summary, console lines 38-39
+wandb: uploading history steps 1012-1039, summary, console lines 38-39; uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇█████
+wandb:  grad_norm ▄█▃▃▃▅▅▄▅▂█▄▁▂▂▃▂▂▅▂▄▂▃▃▃▁▃▂▃▂▆▆▅▄▆█▇▆▆▇
+wandb:    lr_mult ███████████████████████████████▇▇▇▇▅▄▃▃▁
+wandb: total_loss ██▇█▇▇▆▇▆▇▆▇▆▇▇▆▇▇▆▆▇▆▇▇▆▇▇▆▆▆▅▆▆▆▅▅▄▄▄▁
+wandb: train_loss █▆▅▅▅▅▅▅▅▅▅▄▄▄▄▅▅▅▅▅▅▅▅▅▄▅▄▅▄▄▅▄▅▄▄▃▃▂▃▁
+wandb:    val_nll █▆▅▅▅▅▅▅▅▅▅▅▄▄▅▅▄▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▃▃▂▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 928.70025
+wandb: final_val_nll 1.35376
+wandb:     grad_norm 1.28569
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.29571
+wandb:    train_loss 1.09033
+wandb:       val_nll 1.35376
+wandb: 
+wandb: 🚀 View run J-h4kv2-mlp352-s1 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/0o6zg40l
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_222725-0o6zg40l/logs

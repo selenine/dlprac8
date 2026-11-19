@@ -1,0 +1,74 @@
+G8-adam.003: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_215653-6n7plw8u
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run G8-adam.003
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/6n7plw8u
+G8-adam.003 250: loss 1.5598 val_nll 1.6429 (12s)
+G8-adam.003 500: loss 1.4455 val_nll 1.5579 (23s)
+G8-adam.003 750: loss 1.3827 val_nll 1.5398 (35s)
+G8-adam.003 1000: loss 1.4499 val_nll 1.5176 (46s)
+G8-adam.003 1250: loss 1.4023 val_nll 1.5156 (57s)
+G8-adam.003 1500: loss 1.4170 val_nll 1.5188 (69s)
+G8-adam.003 1750: loss 1.4180 val_nll 1.5275 (80s)
+G8-adam.003 2000: loss 1.4187 val_nll 1.5201 (92s)
+G8-adam.003 2250: loss 1.3772 val_nll 1.5173 (103s)
+G8-adam.003 2500: loss 1.3937 val_nll 1.5084 (115s)
+G8-adam.003 2750: loss 1.3950 val_nll 1.5033 (126s)
+G8-adam.003 3000: loss 1.3878 val_nll 1.5091 (138s)
+G8-adam.003 3250: loss 1.3873 val_nll 1.5044 (149s)
+G8-adam.003 3500: loss 1.3571 val_nll 1.5093 (161s)
+G8-adam.003 3750: loss 1.3831 val_nll 1.5001 (172s)
+G8-adam.003 4000: loss 1.4269 val_nll 1.5170 (184s)
+G8-adam.003 4250: loss 1.3825 val_nll 1.5017 (195s)
+G8-adam.003 4500: loss 1.3992 val_nll 1.4963 (207s)
+G8-adam.003 4750: loss 1.3819 val_nll 1.4995 (218s)
+G8-adam.003 5000: loss 1.3928 val_nll 1.5055 (230s)
+G8-adam.003 5250: loss 1.4009 val_nll 1.5115 (241s)
+G8-adam.003 5500: loss 1.3881 val_nll 1.5128 (253s)
+G8-adam.003 5750: loss 1.3852 val_nll 1.4956 (264s)
+G8-adam.003 6000: loss 1.3830 val_nll 1.5003 (275s)
+G8-adam.003 6250: loss 1.3776 val_nll 1.4980 (287s)
+G8-adam.003 6500: loss 1.3919 val_nll 1.5078 (298s)
+G8-adam.003 6750: loss 1.3600 val_nll 1.4925 (310s)
+G8-adam.003 7000: loss 1.3734 val_nll 1.5029 (321s)
+G8-adam.003 7250: loss 1.3916 val_nll 1.4853 (333s)
+G8-adam.003 7500: loss 1.3387 val_nll 1.4748 (344s)
+G8-adam.003 7750: loss 1.3438 val_nll 1.4695 (356s)
+G8-adam.003 8000: loss 1.3120 val_nll 1.4702 (367s)
+G8-adam.003 8250: loss 1.3040 val_nll 1.4662 (379s)
+G8-adam.003 8500: loss 1.2918 val_nll 1.4667 (390s)
+G8-adam.003 8750: loss 1.2882 val_nll 1.4388 (402s)
+G8-adam.003 9000: loss 1.2438 val_nll 1.4302 (413s)
+G8-adam.003 9250: loss 1.2418 val_nll 1.4109 (425s)
+G8-adam.003 9500: loss 1.2322 val_nll 1.3985 (436s)
+G8-adam.003 9750: loss 1.1865 val_nll 1.3872 (448s)
+G8-adam.003 10000: loss 1.1198 val_nll 1.3681 (459s)
+wandb: updating run metadata
+wandb: uploading history steps 1016-1039, summary, console lines 39-39
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▂▂▂▂▂▂▂▂▃▄▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▇▇▇▇▇▇▇▇▇████
+wandb:  grad_norm ▁▅█▅▆▅▄▄▄▃▃▅▄▃▅▄▄▄▃▄▄▄▄▄▃▄▄▃▄▄▄▄▄▃▄▄▄▅▆▆
+wandb:    lr_mult ████████████████████████████████▅▅▅▄▃▁▁▁
+wandb: total_loss ██▇▇▇▇▇▇▆▇▆▇▆▆▆▆▆▆▆▇▆▆▆▆▆▅▅▆▅▆▆▅▆▅▅▄▄▃▂▁
+wandb: train_loss █▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▃▃▃▃▃▃▃▂▃▃▃▃▂▃▃▃▂▃▂▂▁▁▁▁
+wandb:    val_nll █▆▅▅▅▅▅▅▅▅▄▅▄▅▄▅▄▄▄▄▅▅▄▄▄▅▄▄▄▄▄▄▃▄▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 458.8872
+wandb: final_val_nll 1.36814
+wandb:     grad_norm 1.27629
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.34188
+wandb:    train_loss 1.11978
+wandb:       val_nll 1.36814
+wandb: 
+wandb: 🚀 View run G8-adam.003 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/6n7plw8u
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_215653-6n7plw8u/logs

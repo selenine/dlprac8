@@ -1,0 +1,75 @@
+I5-gelu480: params 925380 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run sto7vjh1
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_221713-sto7vjh1
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run I5-gelu480
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/sto7vjh1
+I5-gelu480 250: loss 1.6390 val_nll 1.7136 (37s)
+I5-gelu480 500: loss 1.4954 val_nll 1.5867 (51s)
+I5-gelu480 750: loss 1.4305 val_nll 1.5600 (64s)
+I5-gelu480 1000: loss 1.4867 val_nll 1.5487 (78s)
+I5-gelu480 1250: loss 1.4260 val_nll 1.5415 (92s)
+I5-gelu480 1500: loss 1.4366 val_nll 1.5313 (106s)
+I5-gelu480 1750: loss 1.4413 val_nll 1.5351 (119s)
+I5-gelu480 2000: loss 1.4408 val_nll 1.5423 (133s)
+I5-gelu480 2250: loss 1.4113 val_nll 1.5262 (147s)
+I5-gelu480 2500: loss 1.4175 val_nll 1.5055 (161s)
+I5-gelu480 2750: loss 1.4062 val_nll 1.5291 (174s)
+I5-gelu480 3000: loss 1.4093 val_nll 1.5151 (188s)
+I5-gelu480 3250: loss 1.4010 val_nll 1.5021 (202s)
+I5-gelu480 3500: loss 1.3947 val_nll 1.5127 (216s)
+I5-gelu480 3750: loss 1.3930 val_nll 1.5105 (229s)
+I5-gelu480 4000: loss 1.4379 val_nll 1.5313 (243s)
+I5-gelu480 4250: loss 1.3797 val_nll 1.5028 (257s)
+I5-gelu480 4500: loss 1.4080 val_nll 1.5148 (271s)
+I5-gelu480 4750: loss 1.3917 val_nll 1.4966 (285s)
+I5-gelu480 5000: loss 1.4080 val_nll 1.5219 (298s)
+I5-gelu480 5250: loss 1.4156 val_nll 1.5362 (312s)
+I5-gelu480 5500: loss 1.3991 val_nll 1.5195 (326s)
+I5-gelu480 5750: loss 1.3997 val_nll 1.5039 (340s)
+I5-gelu480 6000: loss 1.3790 val_nll 1.5023 (353s)
+I5-gelu480 6250: loss 1.3904 val_nll 1.4984 (367s)
+I5-gelu480 6500: loss 1.4022 val_nll 1.5076 (381s)
+I5-gelu480 6750: loss 1.3639 val_nll 1.4914 (395s)
+I5-gelu480 7000: loss 1.3927 val_nll 1.5107 (408s)
+I5-gelu480 7250: loss 1.4007 val_nll 1.4962 (422s)
+I5-gelu480 7500: loss 1.3460 val_nll 1.4961 (436s)
+I5-gelu480 7750: loss 1.3471 val_nll 1.4768 (450s)
+I5-gelu480 8000: loss 1.3104 val_nll 1.4502 (463s)
+I5-gelu480 8250: loss 1.2980 val_nll 1.4646 (477s)
+I5-gelu480 8500: loss 1.2958 val_nll 1.4491 (491s)
+I5-gelu480 8750: loss 1.2981 val_nll 1.4295 (505s)
+I5-gelu480 9000: loss 1.2453 val_nll 1.4265 (519s)
+I5-gelu480 9250: loss 1.2256 val_nll 1.4056 (531s)
+I5-gelu480 9500: loss 1.2313 val_nll 1.3862 (542s)
+I5-gelu480 9750: loss 1.1814 val_nll 1.3733 (554s)
+I5-gelu480 10000: loss 1.1142 val_nll 1.3575 (559s)
+wandb: updating run metadata
+wandb: uploading history steps 1012-1039, summary, console lines 38-39
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇███████
+wandb:  grad_norm ▁▄▂▅▄▄▄▃▃▄▄▅▆▆▃▄▄▅▄▇▅▄▄▄▅▆▅▅▃▄▅▄▅▄▄▅▄▅▇█
+wandb:    lr_mult ██████████████████████████████▇▇▇▆▅▃▂▂▂▁
+wandb: total_loss █▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▂▂▂▂▂▂▁▂▂▁▂▁▁▁▁▁▁▁
+wandb: train_loss █▅▄▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▁▁
+wandb:    val_nll █▆▅▅▅▄▄▅▄▄▄▄▄▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▄▄▃▃▃▃▂▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 558.76794
+wandb: final_val_nll 1.35755
+wandb:     grad_norm 1.56061
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.32947
+wandb:    train_loss 1.11418
+wandb:       val_nll 1.35755
+wandb: 
+wandb: 🚀 View run I5-gelu480 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/sto7vjh1
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_221713-sto7vjh1/logs

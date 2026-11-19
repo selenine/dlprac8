@@ -1,0 +1,9 @@
+H0-ref-s1 --seed 1 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+H0-ref-s2 --seed 2 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+H1-128x5 --core 5 --mlp_hidden 304 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+H2-120x5 --core 5 --width 120 --heads 4 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+H3-144x4 --width 144 --heads 4 --mlp_hidden 336 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+H4-160x3 --width 160 --heads 5 --core 3 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+H5-112x6 --width 112 --heads 4 --core 6 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+H6-96x8 --width 96 --heads 4 --core 8 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+H7-192x2 --width 192 --heads 6 --core 2 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250

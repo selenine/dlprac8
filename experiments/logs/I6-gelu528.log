@@ -1,0 +1,75 @@
+I6-gelu528: params 982980 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run g70mxtg6
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_221713-g70mxtg6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run I6-gelu528
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/g70mxtg6
+I6-gelu528 250: loss 1.6367 val_nll 1.7068 (38s)
+I6-gelu528 500: loss 1.4893 val_nll 1.5935 (51s)
+I6-gelu528 750: loss 1.4180 val_nll 1.5582 (65s)
+I6-gelu528 1000: loss 1.4674 val_nll 1.5349 (79s)
+I6-gelu528 1250: loss 1.4301 val_nll 1.5282 (93s)
+I6-gelu528 1500: loss 1.4293 val_nll 1.5241 (106s)
+I6-gelu528 1750: loss 1.4314 val_nll 1.5295 (120s)
+I6-gelu528 2000: loss 1.4369 val_nll 1.5402 (134s)
+I6-gelu528 2250: loss 1.4081 val_nll 1.5356 (148s)
+I6-gelu528 2500: loss 1.4197 val_nll 1.5219 (161s)
+I6-gelu528 2750: loss 1.4124 val_nll 1.5209 (175s)
+I6-gelu528 3000: loss 1.3981 val_nll 1.5002 (189s)
+I6-gelu528 3250: loss 1.4101 val_nll 1.5007 (203s)
+I6-gelu528 3500: loss 1.3794 val_nll 1.5278 (216s)
+I6-gelu528 3750: loss 1.3923 val_nll 1.5180 (230s)
+I6-gelu528 4000: loss 1.4480 val_nll 1.5326 (244s)
+I6-gelu528 4250: loss 1.4004 val_nll 1.5152 (258s)
+I6-gelu528 4500: loss 1.4067 val_nll 1.5093 (271s)
+I6-gelu528 4750: loss 1.3940 val_nll 1.5025 (285s)
+I6-gelu528 5000: loss 1.4041 val_nll 1.5223 (299s)
+I6-gelu528 5250: loss 1.4098 val_nll 1.5283 (313s)
+I6-gelu528 5500: loss 1.3978 val_nll 1.5306 (326s)
+I6-gelu528 5750: loss 1.3889 val_nll 1.5165 (340s)
+I6-gelu528 6000: loss 1.3918 val_nll 1.5037 (354s)
+I6-gelu528 6250: loss 1.3810 val_nll 1.4924 (368s)
+I6-gelu528 6500: loss 1.3964 val_nll 1.5194 (382s)
+I6-gelu528 6750: loss 1.3697 val_nll 1.4920 (395s)
+I6-gelu528 7000: loss 1.3870 val_nll 1.5138 (409s)
+I6-gelu528 7250: loss 1.4007 val_nll 1.5000 (423s)
+I6-gelu528 7500: loss 1.3441 val_nll 1.4909 (437s)
+I6-gelu528 7750: loss 1.3490 val_nll 1.4870 (450s)
+I6-gelu528 8000: loss 1.3042 val_nll 1.4609 (464s)
+I6-gelu528 8250: loss 1.2945 val_nll 1.4563 (478s)
+I6-gelu528 8500: loss 1.2911 val_nll 1.4543 (492s)
+I6-gelu528 8750: loss 1.2868 val_nll 1.4378 (505s)
+I6-gelu528 9000: loss 1.2474 val_nll 1.4367 (519s)
+I6-gelu528 9250: loss 1.2302 val_nll 1.4087 (531s)
+I6-gelu528 9500: loss 1.2285 val_nll 1.3927 (543s)
+I6-gelu528 9750: loss 1.1753 val_nll 1.3932 (554s)
+I6-gelu528 10000: loss 1.1059 val_nll 1.3710 (559s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇██
+wandb:  grad_norm ▂▃▂▄▃▃▂▂▃▁▂█▄▄▃▄▄▆▅▄▃▂▂▃▃▄▄▁▃▁▂▄▃▄▃▃▅▆▄█
+wandb:    lr_mult ▃█████████████████████████████▆▅▅▃▃▂▂▁▁▁
+wandb: total_loss ████▆▆▆▆▆▆▆▆▅▅▆▅▅▆▅▅▆▄▄▅▅▄▅▅▅▃▄▃▃▃▃▃▃▃▂▁
+wandb: train_loss █▇▇▇▇▆▆▇▆▆▆▆▆▆▅▆▆▆▆▅▅▅▆▅▆▆▅▆▅▅▅▄▅▄▄▄▄▃▃▁
+wandb:    val_nll █▆▅▄▄▄▄▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▃▂▂▂▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 559.07258
+wandb: final_val_nll 1.37101
+wandb:     grad_norm 1.58021
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.3161
+wandb:    train_loss 1.10589
+wandb:       val_nll 1.37101
+wandb: 
+wandb: 🚀 View run I6-gelu528 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/g70mxtg6
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_221713-g70mxtg6/logs

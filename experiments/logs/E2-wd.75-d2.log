@@ -1,0 +1,74 @@
+E2-wd.75-d2: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_213903-3qojh66e
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run E2-wd.75-d2
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/3qojh66e
+E2-wd.75-d2 250: loss 1.6027 val_nll 1.6563 (11s)
+E2-wd.75-d2 500: loss 1.4897 val_nll 1.5661 (23s)
+E2-wd.75-d2 750: loss 1.4201 val_nll 1.5452 (34s)
+E2-wd.75-d2 1000: loss 1.4832 val_nll 1.5227 (46s)
+E2-wd.75-d2 1250: loss 1.4418 val_nll 1.5061 (58s)
+E2-wd.75-d2 1500: loss 1.4368 val_nll 1.5224 (70s)
+E2-wd.75-d2 1750: loss 1.4399 val_nll 1.5155 (82s)
+E2-wd.75-d2 2000: loss 1.4422 val_nll 1.5215 (93s)
+E2-wd.75-d2 2250: loss 1.4027 val_nll 1.5116 (105s)
+E2-wd.75-d2 2500: loss 1.4085 val_nll 1.4846 (117s)
+E2-wd.75-d2 2750: loss 1.4176 val_nll 1.5021 (129s)
+E2-wd.75-d2 3000: loss 1.4031 val_nll 1.4901 (141s)
+E2-wd.75-d2 3250: loss 1.4078 val_nll 1.4868 (153s)
+E2-wd.75-d2 3500: loss 1.3912 val_nll 1.4961 (164s)
+E2-wd.75-d2 3750: loss 1.3980 val_nll 1.4884 (176s)
+E2-wd.75-d2 4000: loss 1.4429 val_nll 1.5000 (188s)
+E2-wd.75-d2 4250: loss 1.3843 val_nll 1.4837 (200s)
+E2-wd.75-d2 4500: loss 1.4137 val_nll 1.4902 (212s)
+E2-wd.75-d2 4750: loss 1.4057 val_nll 1.4805 (224s)
+E2-wd.75-d2 5000: loss 1.4197 val_nll 1.4904 (235s)
+E2-wd.75-d2 5250: loss 1.4298 val_nll 1.4978 (247s)
+E2-wd.75-d2 5500: loss 1.4029 val_nll 1.5037 (259s)
+E2-wd.75-d2 5750: loss 1.3964 val_nll 1.4764 (271s)
+E2-wd.75-d2 6000: loss 1.3989 val_nll 1.4937 (283s)
+E2-wd.75-d2 6250: loss 1.3917 val_nll 1.4828 (295s)
+E2-wd.75-d2 6500: loss 1.4125 val_nll 1.5076 (306s)
+E2-wd.75-d2 6750: loss 1.3749 val_nll 1.4864 (318s)
+E2-wd.75-d2 7000: loss 1.3909 val_nll 1.4959 (330s)
+E2-wd.75-d2 7250: loss 1.4123 val_nll 1.4905 (342s)
+E2-wd.75-d2 7500: loss 1.3566 val_nll 1.4802 (354s)
+E2-wd.75-d2 7750: loss 1.3599 val_nll 1.4671 (366s)
+E2-wd.75-d2 8000: loss 1.3304 val_nll 1.4554 (377s)
+E2-wd.75-d2 8250: loss 1.3256 val_nll 1.4509 (389s)
+E2-wd.75-d2 8500: loss 1.3113 val_nll 1.4399 (401s)
+E2-wd.75-d2 8750: loss 1.3216 val_nll 1.4345 (413s)
+E2-wd.75-d2 9000: loss 1.2713 val_nll 1.4265 (425s)
+E2-wd.75-d2 9250: loss 1.2640 val_nll 1.4054 (437s)
+E2-wd.75-d2 9500: loss 1.2623 val_nll 1.3907 (448s)
+E2-wd.75-d2 9750: loss 1.2297 val_nll 1.3797 (460s)
+E2-wd.75-d2 10000: loss 1.1720 val_nll 1.3601 (472s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▂▂▂▃▃▃▃▄▄▄▄▄▄▄▄▄▄▅▅▅▅▆▆▆▇▇▇▇▇▇████
+wandb:  grad_norm ▁▇▇▇▆▆▆▅▅▅█▅▆▅▆▅█▅▅▆▅▆▅▄▅▇▅▅▅▆▅▅▅▄▅▅▅▇▇█
+wandb:    lr_mult ▅▇██████████████████████████▅▅▅▄▄▃▃▂▂▂▂▁
+wandb: total_loss █▆▅▅▅▅▄▅▅▅▄▄▅▄▄▄▄▅▅▄▄▅▅▄▄▄▄▄▄▄▃▃▃▄▃▂▂▂▂▁
+wandb: train_loss █▅▄▂▂▂▂▁▂▂▂▂▂▂▂▁▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▆▅▅▄▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 471.56335
+wandb: final_val_nll 1.3601
+wandb:     grad_norm 0.93981
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.43169
+wandb:    train_loss 1.172
+wandb:       val_nll 1.3601
+wandb: 
+wandb: 🚀 View run E2-wd.75-d2 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/3qojh66e
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_213903-3qojh66e/logs

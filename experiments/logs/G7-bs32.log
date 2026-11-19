@@ -1,0 +1,76 @@
+G7-bs32: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_215653-hlt2qnlu
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run G7-bs32
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/hlt2qnlu
+G7-bs32 250: loss 1.6394 val_nll 1.7273 (36s)
+G7-bs32 500: loss 1.5793 val_nll 1.6197 (47s)
+G7-bs32 750: loss 1.4683 val_nll 1.6094 (59s)
+G7-bs32 1000: loss 1.4874 val_nll 1.5860 (70s)
+G7-bs32 1250: loss 1.4984 val_nll 1.5805 (81s)
+G7-bs32 1500: loss 1.5057 val_nll 1.5864 (93s)
+G7-bs32 1750: loss 1.5211 val_nll 1.5936 (104s)
+G7-bs32 2000: loss 1.5194 val_nll 1.5789 (116s)
+G7-bs32 2250: loss 1.4558 val_nll 1.6150 (127s)
+G7-bs32 2500: loss 1.4696 val_nll 1.5734 (139s)
+G7-bs32 2750: loss 1.4583 val_nll 1.5941 (150s)
+G7-bs32 3000: loss 1.4714 val_nll 1.5689 (162s)
+G7-bs32 3250: loss 1.4675 val_nll 1.5728 (173s)
+G7-bs32 3500: loss 1.4872 val_nll 1.5616 (185s)
+G7-bs32 3750: loss 1.4430 val_nll 1.5645 (196s)
+G7-bs32 4000: loss 1.5350 val_nll 1.5807 (208s)
+G7-bs32 4250: loss 1.4600 val_nll 1.5672 (219s)
+G7-bs32 4500: loss 1.4624 val_nll 1.5638 (231s)
+G7-bs32 4750: loss 1.4561 val_nll 1.5767 (242s)
+G7-bs32 5000: loss 1.5158 val_nll 1.5857 (254s)
+G7-bs32 5250: loss 1.4988 val_nll 1.5692 (265s)
+G7-bs32 5500: loss 1.4848 val_nll 1.5853 (277s)
+G7-bs32 5750: loss 1.4432 val_nll 1.5732 (288s)
+G7-bs32 6000: loss 1.4661 val_nll 1.5909 (300s)
+G7-bs32 6250: loss 1.4472 val_nll 1.5669 (311s)
+G7-bs32 6500: loss 1.4904 val_nll 1.5962 (323s)
+G7-bs32 6750: loss 1.4548 val_nll 1.5477 (334s)
+G7-bs32 7000: loss 1.4565 val_nll 1.5599 (346s)
+G7-bs32 7250: loss 1.4708 val_nll 1.5490 (357s)
+G7-bs32 7500: loss 1.4258 val_nll 1.5394 (369s)
+G7-bs32 7750: loss 1.4093 val_nll 1.5386 (380s)
+G7-bs32 8000: loss 1.3627 val_nll 1.5150 (391s)
+G7-bs32 8250: loss 1.4121 val_nll 1.5098 (403s)
+G7-bs32 8500: loss 1.3824 val_nll 1.5188 (414s)
+G7-bs32 8750: loss 1.4036 val_nll 1.4954 (426s)
+G7-bs32 9000: loss 1.3175 val_nll 1.4799 (437s)
+G7-bs32 9250: loss 1.3018 val_nll 1.4583 (449s)
+G7-bs32 9500: loss 1.3391 val_nll 1.4417 (459s)
+G7-bs32 9750: loss 1.2697 val_nll 1.4145 (461s)
+G7-bs32 10000: loss 1.2204 val_nll 1.3853 (464s)
+wandb: updating run metadata
+wandb: updating run metadata; uploading history steps 960-1039, summary, console lines 36-39
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: uploading data
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▃▃▃▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇█████
+wandb:  grad_norm █▁▂▂▂▂▂▁▂▂▂▂▁▁▁▁▁▂▂▁▂▁▂▂▁▁▂▂▂▂▂▂▁▂▂▂▂▂▂▃
+wandb:    lr_mult ▁▄▅██████████████████████████▇▆▆▆▃▃▃▃▂▂▁
+wandb: total_loss ▇▇██▇▇▇▇▆▆▆▅▇▆▆▇▇▇▆▆▆▆▅▇▆▅▆▆▆▆▅▅▅▄▃▂▃▂▂▁
+wandb: train_loss █▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▁
+wandb:    val_nll █▆▆▅▅▅▅▅▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▅▄▄▄▄▄▄▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 463.65673
+wandb: final_val_nll 1.38534
+wandb:     grad_norm 1.418
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.51582
+wandb:    train_loss 1.22041
+wandb:       val_nll 1.38534
+wandb: 
+wandb: 🚀 View run G7-bs32 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/hlt2qnlu
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_215653-hlt2qnlu/logs

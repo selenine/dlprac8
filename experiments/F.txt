@@ -1,0 +1,8 @@
+F1-lr.01 --lr 0.01 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+F2-lr.03 --lr 0.03 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+F3-lr.05 --lr 0.05 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+F4-adam.002 --adam_lr 0.002 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+F5-adam.008 --adam_lr 0.008 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+F6-cos --schedule cos --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+F7-wsd.5 --decay_frac 0.5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+F8-lin --schedule lin --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250

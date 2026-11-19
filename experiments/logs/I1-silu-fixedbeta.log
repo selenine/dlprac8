@@ -1,0 +1,75 @@
+I1-silu-fixedbeta: params 926980 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run uf6b0gx7
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_221713-uf6b0gx7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run I1-silu-fixedbeta
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/uf6b0gx7
+I1-silu-fixedbeta 250: loss 1.5467 val_nll 1.6306 (28s)
+I1-silu-fixedbeta 500: loss 1.4363 val_nll 1.5499 (42s)
+I1-silu-fixedbeta 750: loss 1.3675 val_nll 1.5128 (56s)
+I1-silu-fixedbeta 1000: loss 1.4368 val_nll 1.5078 (69s)
+I1-silu-fixedbeta 1250: loss 1.3808 val_nll 1.4992 (83s)
+I1-silu-fixedbeta 1500: loss 1.3947 val_nll 1.4992 (97s)
+I1-silu-fixedbeta 1750: loss 1.4129 val_nll 1.5151 (111s)
+I1-silu-fixedbeta 2000: loss 1.4045 val_nll 1.5103 (124s)
+I1-silu-fixedbeta 2250: loss 1.3761 val_nll 1.5245 (138s)
+I1-silu-fixedbeta 2500: loss 1.3814 val_nll 1.4943 (152s)
+I1-silu-fixedbeta 2750: loss 1.3868 val_nll 1.5074 (166s)
+I1-silu-fixedbeta 3000: loss 1.3768 val_nll 1.5024 (179s)
+I1-silu-fixedbeta 3250: loss 1.3797 val_nll 1.5007 (193s)
+I1-silu-fixedbeta 3500: loss 1.3468 val_nll 1.5082 (207s)
+I1-silu-fixedbeta 3750: loss 1.3693 val_nll 1.4969 (221s)
+I1-silu-fixedbeta 4000: loss 1.4110 val_nll 1.5216 (234s)
+I1-silu-fixedbeta 4250: loss 1.3702 val_nll 1.5042 (248s)
+I1-silu-fixedbeta 4500: loss 1.3824 val_nll 1.5022 (262s)
+I1-silu-fixedbeta 4750: loss 1.3691 val_nll 1.4705 (276s)
+I1-silu-fixedbeta 5000: loss 1.3844 val_nll 1.5006 (290s)
+I1-silu-fixedbeta 5250: loss 1.3996 val_nll 1.4984 (303s)
+I1-silu-fixedbeta 5500: loss 1.3730 val_nll 1.5133 (317s)
+I1-silu-fixedbeta 5750: loss 1.3705 val_nll 1.4888 (331s)
+I1-silu-fixedbeta 6000: loss 1.3690 val_nll 1.4909 (345s)
+I1-silu-fixedbeta 6250: loss 1.3640 val_nll 1.4977 (358s)
+I1-silu-fixedbeta 6500: loss 1.3792 val_nll 1.5007 (372s)
+I1-silu-fixedbeta 6750: loss 1.3577 val_nll 1.4780 (386s)
+I1-silu-fixedbeta 7000: loss 1.3679 val_nll 1.4879 (400s)
+I1-silu-fixedbeta 7250: loss 1.3766 val_nll 1.4969 (413s)
+I1-silu-fixedbeta 7500: loss 1.3210 val_nll 1.4649 (427s)
+I1-silu-fixedbeta 7750: loss 1.3325 val_nll 1.4583 (441s)
+I1-silu-fixedbeta 8000: loss 1.2985 val_nll 1.4522 (455s)
+I1-silu-fixedbeta 8250: loss 1.2908 val_nll 1.4554 (468s)
+I1-silu-fixedbeta 8500: loss 1.2832 val_nll 1.4432 (482s)
+I1-silu-fixedbeta 8750: loss 1.2818 val_nll 1.4300 (496s)
+I1-silu-fixedbeta 9000: loss 1.2325 val_nll 1.4266 (510s)
+I1-silu-fixedbeta 9250: loss 1.2207 val_nll 1.4064 (523s)
+I1-silu-fixedbeta 9500: loss 1.2214 val_nll 1.3870 (535s)
+I1-silu-fixedbeta 9750: loss 1.1597 val_nll 1.3822 (547s)
+I1-silu-fixedbeta 10000: loss 1.0947 val_nll 1.3627 (557s)
+wandb: updating run metadata
+wandb: uploading history steps 1029-1039, summary, console lines 39-39
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▆▆▆▇▇▇▇▇████
+wandb:  grad_norm ▅▅▃▃▂▂▃▃▁▃▄▃▂▂▃▂▃▃▂▂▁▁▂▄▃▁▂▃▃▂▃▁▅▄▃▆▄▅▆█
+wandb:    lr_mult ██████████████████████████████▇▆▆▆▆▄▃▃▃▁
+wandb: total_loss █▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss █▇▇▇▇▇▆▆▅▆▆▇▆▆▆▅▆▇▅▆▅▄▆▆▆▇▆▅▅▅▅▆▅▄▄▂▃▁▂▁
+wandb:    val_nll █▆▅▅▅▅▅▅▅▄▅▅▅▅▅▅▅▅▄▅▅▅▄▄▅▅▄▄▅▄▃▃▃▃▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 556.29778
+wandb: final_val_nll 1.36267
+wandb:     grad_norm 1.28668
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.30068
+wandb:    train_loss 1.09466
+wandb:       val_nll 1.36267
+wandb: 
+wandb: 🚀 View run I1-silu-fixedbeta at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/uf6b0gx7
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_221713-uf6b0gx7/logs

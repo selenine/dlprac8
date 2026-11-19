@@ -1,0 +1,44 @@
+R-steps2k: params 813760 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run kq3oapfw
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_211110-kq3oapfw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run R-steps2k
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/kq3oapfw
+R-steps2k 250: loss 1.4124 val_nll 1.5664 (6s)
+R-steps2k 500: loss 1.2067 val_nll 1.4907 (12s)
+R-steps2k 750: loss 1.1247 val_nll 1.5020 (18s)
+R-steps2k 1000: loss 1.0731 val_nll 1.5679 (28s)
+R-steps2k 1250: loss 0.9861 val_nll 1.6297 (39s)
+R-steps2k 1500: loss 0.9433 val_nll 1.7202 (49s)
+R-steps2k 1750: loss 0.8032 val_nll 1.9036 (60s)
+R-steps2k 2000: loss 0.7179 val_nll 2.0883 (71s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 178-207, summary, console lines 6-7
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇██
+wandb:  grad_norm ▇█▄▃▂▂▁▁▂▂▁▁▁▁▁▂▂▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▂▁▁▁▁▁
+wandb:    lr_mult ▂▅▆▇▇█████████████████████████▇▇▆▆▆▄▄▄▃▁
+wandb: total_loss █▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss █▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll ▂▁▁▂▃▄▆█
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 70.47255
+wandb: final_val_nll 2.08833
+wandb:     grad_norm 0.2569
+wandb:       lr_mult 0.00185
+wandb:    total_loss 0.71787
+wandb:    train_loss 0.71787
+wandb:       val_nll 2.08833
+wandb: 
+wandb: 🚀 View run R-steps2k at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/kq3oapfw
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_211110-kq3oapfw/logs

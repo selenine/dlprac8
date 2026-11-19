@@ -1,0 +1,7 @@
+I0-ref120x5-s1 --seed 1 --width 120 --heads 4 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+I1-silu-fixedbeta --learn_beta false --width 120 --heads 4 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+I2-swiglu352 --mlp_hidden 352 --width 120 --heads 4 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+I3-swiglu288 --mlp_hidden 288 --width 120 --heads 4 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+I4-swiglu256 --mlp_hidden 256 --width 120 --heads 4 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+I5-gelu480 --mlp gelu --width 120 --heads 4 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+I6-gelu528 --mlp gelu --mlp_hidden 528 --width 120 --heads 4 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250

@@ -1,0 +1,45 @@
+K-LG-w64-s3801: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run 8c02cnth
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_224345-8c02cnth
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run K-LG-w64-s3801
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/8c02cnth
+K-LG-w64-s3801 250: loss 1.5463 val_nll 1.6362 (55s)
+K-LG-w64-s3801 500: loss 1.4245 val_nll 1.5637 (70s)
+K-LG-w64-s3801 750: loss 1.3655 val_nll 1.5308 (86s)
+K-LG-w64-s3801 1000: loss 1.4318 val_nll 1.5137 (102s)
+K-LG-w64-s3801 1250: loss 1.3956 val_nll 1.4962 (118s)
+K-LG-w64-s3801 1500: loss 1.4014 val_nll 1.5054 (134s)
+K-LG-w64-s3801 1750: loss 1.4130 val_nll 1.5131 (150s)
+K-LG-w64-s3801 2000: loss 1.4173 val_nll 1.5112 (166s)
+K-LG-w64-s3801 2250: loss 1.3759 val_nll 1.5167 (182s)
+K-LG-w64-s3801 2500: loss 1.3973 val_nll 1.5007 (198s)
+K-LG-w64-s3801 2750: loss 1.3975 val_nll 1.5145 (214s)
+K-LG-w64-s3801 3000: loss 1.3908 val_nll 1.4980 (230s)
+K-LG-w64-s3801 3250: loss 1.3997 val_nll 1.4940 (246s)
+K-LG-w64-s3801 3500: loss 1.3535 val_nll 1.4998 (262s)
+K-LG-w64-s3801 3750: loss 1.3861 val_nll 1.4944 (278s)
+K-LG-w64-s3801 4000: loss 1.4163 val_nll 1.5089 (294s)
+K-LG-w64-s3801 4250: loss 1.3623 val_nll 1.5026 (309s)
+K-LG-w64-s3801 4500: loss 1.3820 val_nll 1.5065 (325s)
+K-LG-w64-s3801 4750: loss 1.3760 val_nll 1.4990 (341s)
+K-LG-w64-s3801 5000: loss 1.3920 val_nll 1.5166 (357s)
+K-LG-w64-s3801 5250: loss 1.4010 val_nll 1.5101 (373s)
+K-LG-w64-s3801 5500: loss 1.3920 val_nll 1.5126 (389s)
+K-LG-w64-s3801 5750: loss 1.3704 val_nll 1.4946 (405s)
+K-LG-w64-s3801 6000: loss 1.3764 val_nll 1.4990 (421s)
+K-LG-w64-s3801 6250: loss 1.3689 val_nll 1.4910 (437s)
+K-LG-w64-s3801 6500: loss 1.3933 val_nll 1.5206 (453s)
+K-LG-w64-s3801 6750: loss 1.3619 val_nll 1.4827 (469s)
+K-LG-w64-s3801 7000: loss 1.3740 val_nll 1.5063 (485s)
+K-LG-w64-s3801 7250: loss 1.3795 val_nll 1.4827 (501s)
+K-LG-w64-s3801 7500: loss 1.3317 val_nll 1.4843 (517s)
+K-LG-w64-s3801 7750: loss 1.3398 val_nll 1.4697 (533s)
+K-LG-w64-s3801 8000: loss 1.3036 val_nll 1.4647 (549s)
+K-LG-w64-s3801 8250: loss 1.2961 val_nll 1.4528 (565s)
+K-LG-w64-s3801 8500: loss 1.2897 val_nll 1.4455 (580s)

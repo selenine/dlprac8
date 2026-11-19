@@ -1,0 +1,75 @@
+C2-wd2-d1-ad1-n1-mtp2: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run cg37twnr
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_212008-cg37twnr
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run C2-wd2-d1-ad1-n1-mtp2
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/cg37twnr
+C2-wd2-d1-ad1-n1-mtp2 250: loss 1.9326 val_nll 1.7716 (25s)
+C2-wd2-d1-ad1-n1-mtp2 500: loss 1.8382 val_nll 1.7076 (36s)
+C2-wd2-d1-ad1-n1-mtp2 750: loss 1.7896 val_nll 1.6857 (48s)
+C2-wd2-d1-ad1-n1-mtp2 1000: loss 1.8160 val_nll 1.6571 (59s)
+C2-wd2-d1-ad1-n1-mtp2 1250: loss 1.8034 val_nll 1.6345 (70s)
+C2-wd2-d1-ad1-n1-mtp2 1500: loss 1.8033 val_nll 1.6365 (82s)
+C2-wd2-d1-ad1-n1-mtp2 1750: loss 1.7725 val_nll 1.6414 (93s)
+C2-wd2-d1-ad1-n1-mtp2 2000: loss 1.7936 val_nll 1.6483 (105s)
+C2-wd2-d1-ad1-n1-mtp2 2250: loss 1.7885 val_nll 1.6533 (116s)
+C2-wd2-d1-ad1-n1-mtp2 2500: loss 1.7771 val_nll 1.6565 (128s)
+C2-wd2-d1-ad1-n1-mtp2 2750: loss 1.7999 val_nll 1.6350 (139s)
+C2-wd2-d1-ad1-n1-mtp2 3000: loss 1.7774 val_nll 1.6280 (151s)
+C2-wd2-d1-ad1-n1-mtp2 3250: loss 1.7736 val_nll 1.6479 (162s)
+C2-wd2-d1-ad1-n1-mtp2 3500: loss 1.8052 val_nll 1.6181 (174s)
+C2-wd2-d1-ad1-n1-mtp2 3750: loss 1.8209 val_nll 1.6341 (185s)
+C2-wd2-d1-ad1-n1-mtp2 4000: loss 1.7886 val_nll 1.6519 (197s)
+C2-wd2-d1-ad1-n1-mtp2 4250: loss 1.8001 val_nll 1.6409 (208s)
+C2-wd2-d1-ad1-n1-mtp2 4500: loss 1.7849 val_nll 1.6333 (220s)
+C2-wd2-d1-ad1-n1-mtp2 4750: loss 1.7346 val_nll 1.6320 (231s)
+C2-wd2-d1-ad1-n1-mtp2 5000: loss 1.7660 val_nll 1.6361 (243s)
+C2-wd2-d1-ad1-n1-mtp2 5250: loss 1.7809 val_nll 1.6369 (254s)
+C2-wd2-d1-ad1-n1-mtp2 5500: loss 1.7482 val_nll 1.6355 (266s)
+C2-wd2-d1-ad1-n1-mtp2 5750: loss 1.7466 val_nll 1.6181 (277s)
+C2-wd2-d1-ad1-n1-mtp2 6000: loss 1.7636 val_nll 1.6171 (289s)
+C2-wd2-d1-ad1-n1-mtp2 6250: loss 1.7574 val_nll 1.6119 (300s)
+C2-wd2-d1-ad1-n1-mtp2 6500: loss 1.7567 val_nll 1.6261 (312s)
+C2-wd2-d1-ad1-n1-mtp2 6750: loss 1.7550 val_nll 1.6015 (323s)
+C2-wd2-d1-ad1-n1-mtp2 7000: loss 1.7892 val_nll 1.6499 (334s)
+C2-wd2-d1-ad1-n1-mtp2 7250: loss 1.7156 val_nll 1.6436 (346s)
+C2-wd2-d1-ad1-n1-mtp2 7500: loss 1.7292 val_nll 1.6065 (357s)
+C2-wd2-d1-ad1-n1-mtp2 7750: loss 1.7659 val_nll 1.5921 (369s)
+C2-wd2-d1-ad1-n1-mtp2 8000: loss 1.7071 val_nll 1.5978 (380s)
+C2-wd2-d1-ad1-n1-mtp2 8250: loss 1.7229 val_nll 1.5800 (392s)
+C2-wd2-d1-ad1-n1-mtp2 8500: loss 1.6894 val_nll 1.5811 (403s)
+C2-wd2-d1-ad1-n1-mtp2 8750: loss 1.6846 val_nll 1.5477 (415s)
+C2-wd2-d1-ad1-n1-mtp2 9000: loss 1.6637 val_nll 1.5264 (426s)
+C2-wd2-d1-ad1-n1-mtp2 9250: loss 1.6392 val_nll 1.4992 (438s)
+C2-wd2-d1-ad1-n1-mtp2 9500: loss 1.6266 val_nll 1.4777 (449s)
+C2-wd2-d1-ad1-n1-mtp2 9750: loss 1.5575 val_nll 1.4555 (459s)
+C2-wd2-d1-ad1-n1-mtp2 10000: loss 1.5081 val_nll 1.4210 (469s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇█
+wandb:  grad_norm ▄▅▂▄▆▃▄▇▅▃▄▃▄▇█▄▄▂▃▂▆▂██▄▅▆██▇▄▃▁▇▅▄▆▃▄█
+wandb:    lr_mult ▁█████████████████████████████▇▇▇▄▄▃▂▁▁▁
+wandb: total_loss █▆▅▅▅▅▅▅▄▅▄▄▅▅▄▅▄▅▄▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▄▃▃▂▂▁
+wandb: train_loss █▄▂▂▂▂▂▂▂▂▁▂▁▁▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▇▆▆▅▅▅▆▆▆▅▅▆▅▅▆▅▅▅▅▅▅▅▅▅▅▅▆▅▅▄▅▄▄▄▃▃▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 468.38893
+wandb: final_val_nll 1.42097
+wandb:     grad_norm 1.44799
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.92633
+wandb:    train_loss 1.50806
+wandb:       val_nll 1.42097
+wandb: 
+wandb: 🚀 View run C2-wd2-d1-ad1-n1-mtp2 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/cg37twnr
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_212008-cg37twnr/logs

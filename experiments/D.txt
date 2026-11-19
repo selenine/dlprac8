@@ -1,0 +1,8 @@
+D1-wd1-d2-mtp2 --wd 1 --dropout 0.2 --mtp 2 --mtp_decay false --eval_every 250
+D2-wd1.5-d2-mtp2 --wd 1.5 --dropout 0.2 --mtp 2 --mtp_decay false --eval_every 250
+D3-wd2-d15-mtp2 --wd 2 --dropout 0.15 --mtp 2 --mtp_decay false --eval_every 250
+D4-wd2-d25-mtp2 --wd 2 --dropout 0.25 --mtp 2 --mtp_decay false --eval_every 250
+D5-wd2-d2-mtp3 --wd 2 --dropout 0.2 --mtp 3 --mtp_decay false --eval_every 250
+D6-wd2-d2-mtp2-w5 --wd 2 --dropout 0.2 --mtp 2 --mtp_weight 0.5 --mtp_decay false --eval_every 250
+D7-wd2-d2-mtp4-w2 --wd 2 --dropout 0.2 --mtp 4 --mtp_weight 0.2 --mtp_decay false --eval_every 250
+D8-wd2-d2-mtp2-ad1 --wd 2 --dropout 0.2 --mtp 2 --attn_dropout 0.1 --mtp_decay false --eval_every 250

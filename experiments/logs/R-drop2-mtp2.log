@@ -1,0 +1,76 @@
+R-drop2-mtp2: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run 1xnogkg2
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_211110-1xnogkg2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run R-drop2-mtp2
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/1xnogkg2
+R-drop2-mtp2 250: loss 1.6290 val_nll 1.6754 (36s)
+R-drop2-mtp2 500: loss 1.4133 val_nll 1.5097 (47s)
+R-drop2-mtp2 750: loss 1.3214 val_nll 1.4715 (57s)
+R-drop2-mtp2 1000: loss 1.3686 val_nll 1.4378 (68s)
+R-drop2-mtp2 1250: loss 1.3136 val_nll 1.4419 (78s)
+R-drop2-mtp2 1500: loss 1.3003 val_nll 1.4389 (87s)
+R-drop2-mtp2 1750: loss 1.2949 val_nll 1.4302 (97s)
+R-drop2-mtp2 2000: loss 1.2848 val_nll 1.4228 (106s)
+R-drop2-mtp2 2250: loss 1.2367 val_nll 1.4272 (116s)
+R-drop2-mtp2 2500: loss 1.2436 val_nll 1.4190 (125s)
+R-drop2-mtp2 2750: loss 1.2389 val_nll 1.4148 (134s)
+R-drop2-mtp2 3000: loss 1.2243 val_nll 1.4093 (144s)
+R-drop2-mtp2 3250: loss 1.2334 val_nll 1.4035 (153s)
+R-drop2-mtp2 3500: loss 1.2072 val_nll 1.4036 (163s)
+R-drop2-mtp2 3750: loss 1.2168 val_nll 1.4061 (172s)
+R-drop2-mtp2 4000: loss 1.2352 val_nll 1.4056 (181s)
+R-drop2-mtp2 4250: loss 1.2098 val_nll 1.4011 (191s)
+R-drop2-mtp2 4500: loss 1.2107 val_nll 1.4007 (200s)
+R-drop2-mtp2 4750: loss 1.1924 val_nll 1.3983 (210s)
+R-drop2-mtp2 5000: loss 1.2154 val_nll 1.4046 (219s)
+R-drop2-mtp2 5250: loss 1.2101 val_nll 1.4054 (229s)
+R-drop2-mtp2 5500: loss 1.2000 val_nll 1.4040 (238s)
+R-drop2-mtp2 5750: loss 1.1734 val_nll 1.4056 (248s)
+R-drop2-mtp2 6000: loss 1.1859 val_nll 1.3973 (257s)
+R-drop2-mtp2 6250: loss 1.1637 val_nll 1.3982 (266s)
+R-drop2-mtp2 6500: loss 1.1806 val_nll 1.4041 (276s)
+R-drop2-mtp2 6750: loss 1.1550 val_nll 1.4013 (285s)
+R-drop2-mtp2 7000: loss 1.1593 val_nll 1.4023 (295s)
+R-drop2-mtp2 7250: loss 1.1828 val_nll 1.3993 (304s)
+R-drop2-mtp2 7500: loss 1.1379 val_nll 1.4019 (313s)
+R-drop2-mtp2 7750: loss 1.1617 val_nll 1.4015 (323s)
+R-drop2-mtp2 8000: loss 1.1210 val_nll 1.4045 (332s)
+R-drop2-mtp2 8250: loss 1.1175 val_nll 1.4015 (342s)
+R-drop2-mtp2 8500: loss 1.1415 val_nll 1.4047 (351s)
+R-drop2-mtp2 8750: loss 1.1337 val_nll 1.4013 (360s)
+R-drop2-mtp2 9000: loss 1.1113 val_nll 1.4018 (370s)
+R-drop2-mtp2 9250: loss 1.1076 val_nll 1.4009 (377s)
+R-drop2-mtp2 9500: loss 1.1387 val_nll 1.4028 (384s)
+R-drop2-mtp2 9750: loss 1.1235 val_nll 1.4044 (391s)
+R-drop2-mtp2 10000: loss 1.1027 val_nll 1.4029 (394s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇███
+wandb:  grad_norm █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    lr_mult ▃▄▅███████████████████████████▅▅▄▄▄▂▂▂▂▁
+wandb: total_loss █▅▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁
+wandb: train_loss █▇▆▆▇▅▃▄▄▄▃▃▄▃▃▃▃▃▃▃▃▃▂▁▂▂▂▂▂▂▂▂▂▁▁▁▁▁▂▁
+wandb:    val_nll █▄▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 393.92342
+wandb: final_val_nll 1.40287
+wandb:     grad_norm 0.07934
+wandb:       lr_mult 0.00034
+wandb:    total_loss 1.10281
+wandb:    train_loss 1.10268
+wandb:       val_nll 1.40287
+wandb: 
+wandb: 🚀 View run R-drop2-mtp2 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/1xnogkg2
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_211110-1xnogkg2/logs

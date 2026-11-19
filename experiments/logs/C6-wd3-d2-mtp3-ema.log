@@ -1,0 +1,79 @@
+C6-wd3-d2-mtp3-ema: params 863296 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run xvym2a9o
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_212008-xvym2a9o
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run C6-wd3-d2-mtp3-ema
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/xvym2a9o
+C6-wd3-d2-mtp3-ema 250: loss 1.7482 val_nll 1.7860 val_nll_ema 4.2060 (28s)
+C6-wd3-d2-mtp3-ema 500: loss 1.6438 val_nll 1.6977 val_nll_ema 3.3262 (40s)
+C6-wd3-d2-mtp3-ema 750: loss 1.5854 val_nll 1.6798 val_nll_ema 3.1903 (52s)
+C6-wd3-d2-mtp3-ema 1000: loss 1.6222 val_nll 1.6687 val_nll_ema 3.2974 (64s)
+C6-wd3-d2-mtp3-ema 1250: loss 1.6057 val_nll 1.6352 val_nll_ema 3.5383 (76s)
+C6-wd3-d2-mtp3-ema 1500: loss 1.6602 val_nll 1.6534 val_nll_ema 3.6090 (89s)
+C6-wd3-d2-mtp3-ema 1750: loss 1.6190 val_nll 1.6960 val_nll_ema 3.4534 (101s)
+C6-wd3-d2-mtp3-ema 2000: loss 1.5877 val_nll 1.6393 val_nll_ema 3.1916 (113s)
+C6-wd3-d2-mtp3-ema 2250: loss 1.5930 val_nll 1.6533 val_nll_ema 2.8720 (125s)
+C6-wd3-d2-mtp3-ema 2500: loss 1.5812 val_nll 1.6539 val_nll_ema 2.6255 (137s)
+C6-wd3-d2-mtp3-ema 2750: loss 1.6275 val_nll 1.6297 val_nll_ema 2.4904 (149s)
+C6-wd3-d2-mtp3-ema 3000: loss 1.5688 val_nll 1.6410 val_nll_ema 2.4346 (161s)
+C6-wd3-d2-mtp3-ema 3250: loss 1.5356 val_nll 1.6531 val_nll_ema 2.4207 (173s)
+C6-wd3-d2-mtp3-ema 3500: loss 1.5739 val_nll 1.6368 val_nll_ema 2.4002 (186s)
+C6-wd3-d2-mtp3-ema 3750: loss 1.5806 val_nll 1.6481 val_nll_ema 2.3504 (198s)
+C6-wd3-d2-mtp3-ema 4000: loss 1.5886 val_nll 1.6447 val_nll_ema 2.3096 (210s)
+C6-wd3-d2-mtp3-ema 4250: loss 1.5690 val_nll 1.6374 val_nll_ema 2.2825 (222s)
+C6-wd3-d2-mtp3-ema 4500: loss 1.5919 val_nll 1.6250 val_nll_ema 2.2730 (234s)
+C6-wd3-d2-mtp3-ema 4750: loss 1.5900 val_nll 1.6273 val_nll_ema 2.2598 (246s)
+C6-wd3-d2-mtp3-ema 5000: loss 1.5702 val_nll 1.6442 val_nll_ema 2.2528 (258s)
+C6-wd3-d2-mtp3-ema 5250: loss 1.5455 val_nll 1.6014 val_nll_ema 2.2474 (270s)
+C6-wd3-d2-mtp3-ema 5500: loss 1.5795 val_nll 1.6837 val_nll_ema 2.2539 (283s)
+C6-wd3-d2-mtp3-ema 5750: loss 1.5642 val_nll 1.6082 val_nll_ema 2.2795 (295s)
+C6-wd3-d2-mtp3-ema 6000: loss 1.5817 val_nll 1.6356 val_nll_ema 2.2924 (307s)
+C6-wd3-d2-mtp3-ema 6250: loss 1.5665 val_nll 1.6362 val_nll_ema 2.2988 (319s)
+C6-wd3-d2-mtp3-ema 6500: loss 1.5561 val_nll 1.6354 val_nll_ema 2.2946 (331s)
+C6-wd3-d2-mtp3-ema 6750: loss 1.5697 val_nll 1.6397 val_nll_ema 2.2858 (343s)
+C6-wd3-d2-mtp3-ema 7000: loss 1.5656 val_nll 1.6215 val_nll_ema 2.2852 (355s)
+C6-wd3-d2-mtp3-ema 7250: loss 1.5644 val_nll 1.6313 val_nll_ema 2.2892 (368s)
+C6-wd3-d2-mtp3-ema 7500: loss 1.5494 val_nll 1.5998 val_nll_ema 2.2881 (380s)
+C6-wd3-d2-mtp3-ema 7750: loss 1.5421 val_nll 1.5826 val_nll_ema 2.2819 (392s)
+C6-wd3-d2-mtp3-ema 8000: loss 1.5107 val_nll 1.5807 val_nll_ema 2.2645 (404s)
+C6-wd3-d2-mtp3-ema 8250: loss 1.4942 val_nll 1.5578 val_nll_ema 2.2390 (416s)
+C6-wd3-d2-mtp3-ema 8500: loss 1.4378 val_nll 1.5457 val_nll_ema 2.2054 (428s)
+C6-wd3-d2-mtp3-ema 8750: loss 1.4807 val_nll 1.5306 val_nll_ema 2.1702 (440s)
+C6-wd3-d2-mtp3-ema 9000: loss 1.4545 val_nll 1.5265 val_nll_ema 2.1231 (451s)
+C6-wd3-d2-mtp3-ema 9250: loss 1.4026 val_nll 1.4953 val_nll_ema 2.0678 (462s)
+C6-wd3-d2-mtp3-ema 9500: loss 1.3574 val_nll 1.4728 val_nll_ema 2.0009 (470s)
+C6-wd3-d2-mtp3-ema 9750: loss 1.3507 val_nll 1.4450 val_nll_ema 1.9216 (475s)
+C6-wd3-d2-mtp3-ema 10000: loss 1.3162 val_nll 1.4089 val_nll_ema 1.8315 (479s)
+wandb: uploading history steps 966-1038, summary, console lines 37-38; updating run metadata
+wandb: updating run metadata
+wandb: uploading output.log; uploading config.yaml
+wandb: uploading history steps 1039-1039, summary, console lines 39-39
+wandb: 
+wandb: Run history:
+wandb:     elapsed ▁▁▁▁▁▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇███
+wandb:   grad_norm ▆▂▂▂▂▂▁▂▂▁▂▁▂█▂▁▂▁▁▁▂▁▂▂▁▂▂▂▂▁▂▁▁▁▂▁▁▁▁▂
+wandb:     lr_mult ██████████████████████████████▆▆▆▅▅▅▄▃▃▁
+wandb:  total_loss ██▇▇▇▇▆▇█▇█▆▇▆▆▇▇▇▆▆▆▆▅▆▆▆▆▆▆▇▆▅▅▃▄▃▂▃▁▁
+wandb:  train_loss █▅▆▅▅▅▅▆▅▅▅▅▆▅▅▅▅▅▅▄▅▅▅▅▅▅▅▅▅▅▄▅▄▄▂▂▁▁▁▁
+wandb:     val_nll █▆▆▆▅▆▆▅▆▆▅▅▆▅▅▅▅▅▅▅▅▆▅▅▅▅▅▅▅▅▄▄▄▄▃▃▃▂▂▁
+wandb: val_nll_ema █▅▅▅▆▆▆▅▄▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 478.74223
+wandb: final_val_nll 1.83149
+wandb:     grad_norm 1.98451
+wandb:       lr_mult 0.00034
+wandb:    total_loss 3.51455
+wandb:    train_loss 1.31618
+wandb:       val_nll 1.40894
+wandb:   val_nll_ema 1.83149
+wandb: 
+wandb: 🚀 View run C6-wd3-d2-mtp3-ema at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/xvym2a9o
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_212008-xvym2a9o/logs

@@ -1,0 +1,75 @@
+E7-wd1-d25: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run k7tum2n4
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_213903-k7tum2n4
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run E7-wd1-d25
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/k7tum2n4
+E7-wd1-d25 250: loss 1.6526 val_nll 1.7002 (11s)
+E7-wd1-d25 500: loss 1.5416 val_nll 1.6079 (22s)
+E7-wd1-d25 750: loss 1.4582 val_nll 1.5743 (34s)
+E7-wd1-d25 1000: loss 1.5212 val_nll 1.5400 (46s)
+E7-wd1-d25 1250: loss 1.4812 val_nll 1.5462 (58s)
+E7-wd1-d25 1500: loss 1.4865 val_nll 1.5440 (70s)
+E7-wd1-d25 1750: loss 1.4934 val_nll 1.5558 (81s)
+E7-wd1-d25 2000: loss 1.4919 val_nll 1.5482 (93s)
+E7-wd1-d25 2250: loss 1.4673 val_nll 1.5394 (105s)
+E7-wd1-d25 2500: loss 1.4659 val_nll 1.5350 (117s)
+E7-wd1-d25 2750: loss 1.4641 val_nll 1.5293 (129s)
+E7-wd1-d25 3000: loss 1.4662 val_nll 1.5377 (141s)
+E7-wd1-d25 3250: loss 1.4584 val_nll 1.5221 (152s)
+E7-wd1-d25 3500: loss 1.4440 val_nll 1.5330 (164s)
+E7-wd1-d25 3750: loss 1.4564 val_nll 1.5259 (176s)
+E7-wd1-d25 4000: loss 1.5019 val_nll 1.5557 (188s)
+E7-wd1-d25 4250: loss 1.4471 val_nll 1.5291 (200s)
+E7-wd1-d25 4500: loss 1.4641 val_nll 1.5118 (212s)
+E7-wd1-d25 4750: loss 1.4477 val_nll 1.5411 (223s)
+E7-wd1-d25 5000: loss 1.4686 val_nll 1.5343 (235s)
+E7-wd1-d25 5250: loss 1.4765 val_nll 1.5372 (247s)
+E7-wd1-d25 5500: loss 1.4488 val_nll 1.5424 (259s)
+E7-wd1-d25 5750: loss 1.4531 val_nll 1.5091 (271s)
+E7-wd1-d25 6000: loss 1.4514 val_nll 1.5216 (283s)
+E7-wd1-d25 6250: loss 1.4434 val_nll 1.5214 (294s)
+E7-wd1-d25 6500: loss 1.4724 val_nll 1.5313 (306s)
+E7-wd1-d25 6750: loss 1.4301 val_nll 1.5201 (318s)
+E7-wd1-d25 7000: loss 1.4470 val_nll 1.5314 (330s)
+E7-wd1-d25 7250: loss 1.4623 val_nll 1.5295 (342s)
+E7-wd1-d25 7500: loss 1.4064 val_nll 1.4982 (354s)
+E7-wd1-d25 7750: loss 1.4141 val_nll 1.5016 (365s)
+E7-wd1-d25 8000: loss 1.3673 val_nll 1.4902 (377s)
+E7-wd1-d25 8250: loss 1.3756 val_nll 1.4801 (389s)
+E7-wd1-d25 8500: loss 1.3625 val_nll 1.4680 (401s)
+E7-wd1-d25 8750: loss 1.3617 val_nll 1.4593 (413s)
+E7-wd1-d25 9000: loss 1.3196 val_nll 1.4500 (425s)
+E7-wd1-d25 9250: loss 1.3117 val_nll 1.4276 (436s)
+E7-wd1-d25 9500: loss 1.3102 val_nll 1.4111 (448s)
+E7-wd1-d25 9750: loss 1.2726 val_nll 1.4012 (460s)
+E7-wd1-d25 10000: loss 1.2278 val_nll 1.3754 (472s)
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▇▇▇██████
+wandb:  grad_norm █▇▄▆▆▅▅▅▄▃▃▄▅▂▄▂█▃▂▄▂▃█▃▄▄▂▅▁▄▄▆▃▄▂▂▅▆▆▇
+wandb:    lr_mult ███████████████████████████████▇▇▇▅▄▃▃▂▁
+wandb: total_loss █▆▆▆▅▅▄▄▄▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▄▄▃▂▃▂▃▂▂▂▁▁
+wandb: train_loss █▅▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁
+wandb:    val_nll █▆▅▅▅▅▅▅▅▄▄▄▄▄▄▅▄▄▅▄▄▅▄▄▄▄▄▄▄▄▄▃▃▃▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 471.57091
+wandb: final_val_nll 1.37536
+wandb:     grad_norm 1.0098
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.52107
+wandb:    train_loss 1.22775
+wandb:       val_nll 1.37536
+wandb: 
+wandb: 🚀 View run E7-wd1-d25 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/k7tum2n4
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_213903-k7tum2n4/logs

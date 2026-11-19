@@ -1,0 +1,12 @@
+J-h2-s3801 --seed 3801 --heads 2 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h2-s1 --seed 1 --heads 2 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h6-s3801 --seed 3801 --heads 6 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h6-s1 --seed 1 --heads 6 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h4kv2-mlp352-s3801 --seed 3801 --heads 4 --kv_heads 2 --mlp_hidden 352 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h4kv2-mlp352-s1 --seed 1 --heads 4 --kv_heads 2 --mlp_hidden 352 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h4kv1-mlp384-s3801 --seed 3801 --heads 4 --kv_heads 1 --mlp_hidden 384 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h4kv1-mlp384-s1 --seed 1 --heads 4 --kv_heads 1 --mlp_hidden 384 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h6kv2-mlp368-s3801 --seed 3801 --heads 6 --kv_heads 2 --mlp_hidden 368 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h6kv2-mlp368-s1 --seed 1 --heads 6 --kv_heads 2 --mlp_hidden 368 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h12hd16kv2-s3801 --seed 3801 --heads 12 --head_dim 16 --kv_heads 2 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+J-h12hd16kv2-s1 --seed 1 --heads 12 --head_dim 16 --kv_heads 2 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250

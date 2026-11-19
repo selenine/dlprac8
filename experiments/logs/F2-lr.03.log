@@ -1,0 +1,76 @@
+F2-lr.03: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_214807-8a3pqfi0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run F2-lr.03
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/8a3pqfi0
+F2-lr.03 250: loss 1.5755 val_nll 1.6759 (13s)
+F2-lr.03 500: loss 1.4871 val_nll 1.5973 (25s)
+F2-lr.03 750: loss 1.4435 val_nll 1.5687 (37s)
+F2-lr.03 1000: loss 1.4949 val_nll 1.5494 (48s)
+F2-lr.03 1250: loss 1.4422 val_nll 1.5504 (60s)
+F2-lr.03 1500: loss 1.4512 val_nll 1.5397 (72s)
+F2-lr.03 1750: loss 1.4592 val_nll 1.5545 (84s)
+F2-lr.03 2000: loss 1.4596 val_nll 1.5625 (95s)
+F2-lr.03 2250: loss 1.4311 val_nll 1.5469 (107s)
+F2-lr.03 2500: loss 1.4428 val_nll 1.5393 (119s)
+F2-lr.03 2750: loss 1.4414 val_nll 1.5418 (130s)
+F2-lr.03 3000: loss 1.4272 val_nll 1.5337 (142s)
+F2-lr.03 3250: loss 1.4245 val_nll 1.5210 (154s)
+F2-lr.03 3500: loss 1.4025 val_nll 1.5443 (166s)
+F2-lr.03 3750: loss 1.4205 val_nll 1.5371 (177s)
+F2-lr.03 4000: loss 1.4586 val_nll 1.5533 (189s)
+F2-lr.03 4250: loss 1.4213 val_nll 1.5301 (201s)
+F2-lr.03 4500: loss 1.4471 val_nll 1.5276 (212s)
+F2-lr.03 4750: loss 1.4299 val_nll 1.5263 (224s)
+F2-lr.03 5000: loss 1.4493 val_nll 1.5428 (236s)
+F2-lr.03 5250: loss 1.4399 val_nll 1.5454 (248s)
+F2-lr.03 5500: loss 1.4201 val_nll 1.5703 (259s)
+F2-lr.03 5750: loss 1.4195 val_nll 1.5195 (271s)
+F2-lr.03 6000: loss 1.4135 val_nll 1.5264 (283s)
+F2-lr.03 6250: loss 1.4142 val_nll 1.5181 (294s)
+F2-lr.03 6500: loss 1.4376 val_nll 1.5461 (306s)
+F2-lr.03 6750: loss 1.4039 val_nll 1.5144 (318s)
+F2-lr.03 7000: loss 1.4119 val_nll 1.5468 (330s)
+F2-lr.03 7250: loss 1.4256 val_nll 1.5364 (341s)
+F2-lr.03 7500: loss 1.3761 val_nll 1.5059 (353s)
+F2-lr.03 7750: loss 1.3891 val_nll 1.4944 (365s)
+F2-lr.03 8000: loss 1.3325 val_nll 1.4855 (377s)
+F2-lr.03 8250: loss 1.3375 val_nll 1.4825 (388s)
+F2-lr.03 8500: loss 1.3240 val_nll 1.4724 (400s)
+F2-lr.03 8750: loss 1.3232 val_nll 1.4628 (412s)
+F2-lr.03 9000: loss 1.2880 val_nll 1.4525 (423s)
+F2-lr.03 9250: loss 1.2721 val_nll 1.4263 (435s)
+F2-lr.03 9500: loss 1.2604 val_nll 1.4071 (447s)
+F2-lr.03 9750: loss 1.2118 val_nll 1.4058 (459s)
+F2-lr.03 10000: loss 1.1495 val_nll 1.3722 (470s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-summary.json
+wandb: uploading history steps 1025-1039, summary, console lines 39-39
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▂▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▇▇▇▇▇▇▇███
+wandb:  grad_norm █▃▂▅▃▂▃▂▃▂▃▃▃▃▂▁▃▃▂▅▂▃▄▂▂▂▂▃▂▂▃▃▂▂▂▃▅▄▅▆
+wandb:    lr_mult ▃▄█████████████████████████▇▇▆▆▅▅▅▅▄▃▃▂▁
+wandb: total_loss █▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss ▇▇█▇▇▇▆▇▆▇▆▇▇▆▆▆▆▇▇▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▃▂▁
+wandb:    val_nll █▆▆▅▅▅▅▅▅▅▅▅▄▅▅▅▅▅▅▅▅▆▄▅▄▅▄▅▅▄▄▄▄▃▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 469.97446
+wandb: final_val_nll 1.37222
+wandb:     grad_norm 1.0677
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.39211
+wandb:    train_loss 1.14948
+wandb:       val_nll 1.37222
+wandb: 
+wandb: 🚀 View run F2-lr.03 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/8a3pqfi0
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_214807-8a3pqfi0/logs

@@ -1,0 +1,8 @@
+G1-warm50 --warmup 50 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+G2-warm500 --warmup 500 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+G3-mom.9 --momentum 0.9 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+G4-mom.98 --momentum 0.98 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+G5-wsd.2 --decay_frac 0.2 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+G6-sqrt --decay_shape sqrt --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+G7-bs32 --batch 32 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+G8-adam.003 --adam_lr 0.003 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250

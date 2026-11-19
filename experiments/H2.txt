@@ -1,0 +1,2 @@
+H4-160x3 --width 160 --heads 5 --core 3 --mlp_hidden 400 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+H7-192x2 --width 192 --heads 6 --core 2 --mlp_hidden 496 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250

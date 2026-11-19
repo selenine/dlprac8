@@ -1,0 +1,11 @@
+J-h2-s1 --seed 1 --heads 2 --width 120 --core 5 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-LG-w64-s3801 --seed 3801 --pattern LG --global_pos nope --window 64 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-LG-w64-s1 --seed 1 --pattern LG --global_pos nope --window 64 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-LG-w32-s3801 --seed 3801 --pattern LG --global_pos nope --window 32 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-LG-w32-s1 --seed 1 --pattern LG --global_pos nope --window 32 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-LG-w128-s3801 --seed 3801 --pattern LG --global_pos nope --window 128 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-LG-w128-s1 --seed 1 --pattern LG --global_pos nope --window 128 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-GL-w64-s3801 --seed 3801 --pattern GL --global_pos nope --window 64 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-GL-w64-s1 --seed 1 --pattern GL --global_pos nope --window 64 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-allnope-s3801 --seed 3801 --global_pos nope --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+K-allnope-s1 --seed 1 --global_pos nope --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250

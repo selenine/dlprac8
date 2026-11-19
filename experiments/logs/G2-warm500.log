@@ -1,0 +1,76 @@
+G2-warm500: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run f70xkd3p
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_215653-f70xkd3p
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run G2-warm500
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/f70xkd3p
+G2-warm500 250: loss 1.6473 val_nll 1.7232 (12s)
+G2-warm500 500: loss 1.4624 val_nll 1.5743 (23s)
+G2-warm500 750: loss 1.3846 val_nll 1.5388 (34s)
+G2-warm500 1000: loss 1.4517 val_nll 1.5218 (46s)
+G2-warm500 1250: loss 1.4033 val_nll 1.5053 (57s)
+G2-warm500 1500: loss 1.4107 val_nll 1.5182 (69s)
+G2-warm500 1750: loss 1.4180 val_nll 1.5105 (80s)
+G2-warm500 2000: loss 1.4072 val_nll 1.5129 (92s)
+G2-warm500 2250: loss 1.3825 val_nll 1.5080 (103s)
+G2-warm500 2500: loss 1.3782 val_nll 1.4945 (115s)
+G2-warm500 2750: loss 1.3797 val_nll 1.5019 (126s)
+G2-warm500 3000: loss 1.3797 val_nll 1.4813 (138s)
+G2-warm500 3250: loss 1.3848 val_nll 1.4969 (149s)
+G2-warm500 3500: loss 1.3526 val_nll 1.4982 (161s)
+G2-warm500 3750: loss 1.3672 val_nll 1.4850 (172s)
+G2-warm500 4000: loss 1.4124 val_nll 1.5097 (184s)
+G2-warm500 4250: loss 1.3650 val_nll 1.5001 (195s)
+G2-warm500 4500: loss 1.3860 val_nll 1.4994 (207s)
+G2-warm500 4750: loss 1.3744 val_nll 1.4973 (218s)
+G2-warm500 5000: loss 1.3862 val_nll 1.4908 (229s)
+G2-warm500 5250: loss 1.3986 val_nll 1.4969 (241s)
+G2-warm500 5500: loss 1.3747 val_nll 1.4962 (252s)
+G2-warm500 5750: loss 1.3738 val_nll 1.4913 (264s)
+G2-warm500 6000: loss 1.3763 val_nll 1.4942 (275s)
+G2-warm500 6250: loss 1.3585 val_nll 1.4758 (287s)
+G2-warm500 6500: loss 1.3879 val_nll 1.4973 (298s)
+G2-warm500 6750: loss 1.3650 val_nll 1.4816 (310s)
+G2-warm500 7000: loss 1.3778 val_nll 1.5120 (321s)
+G2-warm500 7250: loss 1.3854 val_nll 1.4862 (333s)
+G2-warm500 7500: loss 1.3288 val_nll 1.4762 (344s)
+G2-warm500 7750: loss 1.3366 val_nll 1.4710 (356s)
+G2-warm500 8000: loss 1.3024 val_nll 1.4571 (367s)
+G2-warm500 8250: loss 1.2921 val_nll 1.4578 (379s)
+G2-warm500 8500: loss 1.2840 val_nll 1.4415 (390s)
+G2-warm500 8750: loss 1.2832 val_nll 1.4289 (402s)
+G2-warm500 9000: loss 1.2376 val_nll 1.4265 (413s)
+G2-warm500 9250: loss 1.2325 val_nll 1.4033 (425s)
+G2-warm500 9500: loss 1.2255 val_nll 1.3894 (436s)
+G2-warm500 9750: loss 1.1756 val_nll 1.3860 (448s)
+G2-warm500 10000: loss 1.1062 val_nll 1.3599 (459s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading config.yaml
+wandb: uploading history steps 1016-1039, summary, console lines 39-39
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇██
+wandb:  grad_norm █▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    lr_mult █████████████████████████████▇▆▅▅▄▃▃▃▁▁▁
+wandb: total_loss █▅▅▄▄▄▄▄▄▄▃▃▃▃▃▄▄▃▄▄▄▃▃▄▄▃▃▄▃▃▃▃▃▃▃▃▃▂▂▁
+wandb: train_loss █▄▄▄▃▄▄▄▃▃▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▄▃▃▃▃▃▃▃▃▃▃▂▂▂▁
+wandb:    val_nll █▅▄▄▄▄▄▄▄▄▄▃▄▄▃▄▄▄▄▄▄▄▄▄▃▄▃▄▃▃▃▃▃▃▂▂▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 458.84137
+wandb: final_val_nll 1.35987
+wandb:     grad_norm 1.32366
+wandb:       lr_mult 0.00035
+wandb:    total_loss 2.32564
+wandb:    train_loss 1.10618
+wandb:       val_nll 1.35987
+wandb: 
+wandb: 🚀 View run G2-warm500 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/f70xkd3p
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_215653-f70xkd3p/logs

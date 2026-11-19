@@ -1,0 +1,74 @@
+C8-wd2-d3-mtp2-cap30: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_212008-4ju466ve
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run C8-wd2-d3-mtp2-cap30
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/4ju466ve
+C8-wd2-d3-mtp2-cap30 250: loss 1.7239 val_nll 1.7657 (26s)
+C8-wd2-d3-mtp2-cap30 500: loss 1.6312 val_nll 1.6806 (37s)
+C8-wd2-d3-mtp2-cap30 750: loss 1.5514 val_nll 1.6476 (48s)
+C8-wd2-d3-mtp2-cap30 1000: loss 1.6242 val_nll 1.6181 (60s)
+C8-wd2-d3-mtp2-cap30 1250: loss 1.5893 val_nll 1.6243 (71s)
+C8-wd2-d3-mtp2-cap30 1500: loss 1.5834 val_nll 1.6111 (83s)
+C8-wd2-d3-mtp2-cap30 1750: loss 1.6263 val_nll 1.6309 (94s)
+C8-wd2-d3-mtp2-cap30 2000: loss 1.6012 val_nll 1.6357 (106s)
+C8-wd2-d3-mtp2-cap30 2250: loss 1.5595 val_nll 1.6285 (117s)
+C8-wd2-d3-mtp2-cap30 2500: loss 1.5610 val_nll 1.6149 (129s)
+C8-wd2-d3-mtp2-cap30 2750: loss 1.5786 val_nll 1.6156 (140s)
+C8-wd2-d3-mtp2-cap30 3000: loss 1.5625 val_nll 1.6158 (152s)
+C8-wd2-d3-mtp2-cap30 3250: loss 1.5489 val_nll 1.6085 (163s)
+C8-wd2-d3-mtp2-cap30 3500: loss 1.5464 val_nll 1.6137 (175s)
+C8-wd2-d3-mtp2-cap30 3750: loss 1.5634 val_nll 1.5933 (186s)
+C8-wd2-d3-mtp2-cap30 4000: loss 1.5938 val_nll 1.6048 (198s)
+C8-wd2-d3-mtp2-cap30 4250: loss 1.5499 val_nll 1.5983 (209s)
+C8-wd2-d3-mtp2-cap30 4500: loss 1.5591 val_nll 1.5988 (221s)
+C8-wd2-d3-mtp2-cap30 4750: loss 1.5537 val_nll 1.5868 (232s)
+C8-wd2-d3-mtp2-cap30 5000: loss 1.5505 val_nll 1.6069 (244s)
+C8-wd2-d3-mtp2-cap30 5250: loss 1.5609 val_nll 1.6261 (255s)
+C8-wd2-d3-mtp2-cap30 5500: loss 1.5448 val_nll 1.6171 (267s)
+C8-wd2-d3-mtp2-cap30 5750: loss 1.5434 val_nll 1.5821 (278s)
+C8-wd2-d3-mtp2-cap30 6000: loss 1.5476 val_nll 1.5839 (290s)
+C8-wd2-d3-mtp2-cap30 6250: loss 1.5351 val_nll 1.5947 (301s)
+C8-wd2-d3-mtp2-cap30 6500: loss 1.5701 val_nll 1.5936 (313s)
+C8-wd2-d3-mtp2-cap30 6750: loss 1.5161 val_nll 1.5839 (324s)
+C8-wd2-d3-mtp2-cap30 7000: loss 1.5397 val_nll 1.6027 (335s)
+C8-wd2-d3-mtp2-cap30 7250: loss 1.5547 val_nll 1.5906 (347s)
+C8-wd2-d3-mtp2-cap30 7500: loss 1.4943 val_nll 1.5775 (358s)
+C8-wd2-d3-mtp2-cap30 7750: loss 1.5133 val_nll 1.5664 (370s)
+C8-wd2-d3-mtp2-cap30 8000: loss 1.4636 val_nll 1.5405 (381s)
+C8-wd2-d3-mtp2-cap30 8250: loss 1.4642 val_nll 1.5391 (393s)
+C8-wd2-d3-mtp2-cap30 8500: loss 1.4591 val_nll 1.5387 (404s)
+C8-wd2-d3-mtp2-cap30 8750: loss 1.4574 val_nll 1.5150 (416s)
+C8-wd2-d3-mtp2-cap30 9000: loss 1.4221 val_nll 1.5085 (427s)
+C8-wd2-d3-mtp2-cap30 9250: loss 1.4041 val_nll 1.4865 (439s)
+C8-wd2-d3-mtp2-cap30 9500: loss 1.4038 val_nll 1.4681 (450s)
+C8-wd2-d3-mtp2-cap30 9750: loss 1.3693 val_nll 1.4507 (460s)
+C8-wd2-d3-mtp2-cap30 10000: loss 1.3092 val_nll 1.4243 (469s)
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▄▄▅▅▅▅▅▆▆▇▇▇▇▇▇▇██
+wandb:  grad_norm ▆▅▆▄▄▆▇▃▃▃▆▄▄▄█▄▃▃▇▂▃▅▂▃▂▁▁▁▃▄▄▂▄▂▂▁▂▂▃▄
+wandb:    lr_mult ▁▅███████████████████████████▇▆▆▅▄▄▃▃▂▁▁
+wandb: total_loss ██▇▆▅▇▅▆▆▆▆▅▆▆▅▅▆▆▆▆▆▅▅▆▆▅▄▇▅▅▅▆▅▅▄▄▃▃▃▁
+wandb: train_loss █▇▇▄▄▅▄▄▄▃▄▄▄▄▄▃▃▃▃▃▃▄▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▁
+wandb:    val_nll █▆▆▅▅▅▅▅▅▅▅▅▅▅▄▅▅▅▄▅▅▅▄▄▄▄▄▅▄▄▄▃▃▃▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 468.96512
+wandb: final_val_nll 1.42426
+wandb:     grad_norm 1.33599
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.66088
+wandb:    train_loss 1.30924
+wandb:       val_nll 1.42426
+wandb: 
+wandb: 🚀 View run C8-wd2-d3-mtp2-cap30 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/4ju466ve
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_212008-4ju466ve/logs

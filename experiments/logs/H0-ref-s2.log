@@ -1,0 +1,75 @@
+H0-ref-s2: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_220532-pfevoy8f
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run H0-ref-s2
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/pfevoy8f
+H0-ref-s2 250: loss 1.5541 val_nll 1.6464 (5s)
+H0-ref-s2 500: loss 1.4337 val_nll 1.5675 (9s)
+H0-ref-s2 750: loss 1.4560 val_nll 1.5400 (14s)
+H0-ref-s2 1000: loss 1.3916 val_nll 1.5331 (20s)
+H0-ref-s2 1250: loss 1.3964 val_nll 1.5235 (26s)
+H0-ref-s2 1500: loss 1.3837 val_nll 1.5231 (36s)
+H0-ref-s2 1750: loss 1.4063 val_nll 1.5063 (46s)
+H0-ref-s2 2000: loss 1.3940 val_nll 1.5080 (56s)
+H0-ref-s2 2250: loss 1.4001 val_nll 1.4985 (67s)
+H0-ref-s2 2500: loss 1.3568 val_nll 1.5120 (77s)
+H0-ref-s2 2750: loss 1.3865 val_nll 1.5096 (88s)
+H0-ref-s2 3000: loss 1.3616 val_nll 1.5013 (98s)
+H0-ref-s2 3250: loss 1.3718 val_nll 1.5018 (109s)
+H0-ref-s2 3500: loss 1.3547 val_nll 1.4857 (119s)
+H0-ref-s2 3750: loss 1.3549 val_nll 1.5052 (129s)
+H0-ref-s2 4000: loss 1.3885 val_nll 1.4820 (140s)
+H0-ref-s2 4250: loss 1.3667 val_nll 1.5049 (150s)
+H0-ref-s2 4500: loss 1.3818 val_nll 1.4943 (161s)
+H0-ref-s2 4750: loss 1.3906 val_nll 1.4933 (172s)
+H0-ref-s2 5000: loss 1.3562 val_nll 1.4967 (183s)
+H0-ref-s2 5250: loss 1.3615 val_nll 1.4917 (197s)
+H0-ref-s2 5500: loss 1.3896 val_nll 1.5100 (210s)
+H0-ref-s2 5750: loss 1.3528 val_nll 1.4954 (223s)
+H0-ref-s2 6000: loss 1.3826 val_nll 1.4948 (237s)
+H0-ref-s2 6250: loss 1.3600 val_nll 1.5027 (250s)
+H0-ref-s2 6500: loss 1.3479 val_nll 1.5048 (263s)
+H0-ref-s2 6750: loss 1.3839 val_nll 1.5066 (277s)
+H0-ref-s2 7000: loss 1.3862 val_nll 1.4832 (290s)
+H0-ref-s2 7250: loss 1.3621 val_nll 1.4836 (303s)
+H0-ref-s2 7500: loss 1.3508 val_nll 1.4885 (317s)
+H0-ref-s2 7750: loss 1.3764 val_nll 1.4625 (330s)
+H0-ref-s2 8000: loss 1.3290 val_nll 1.4740 (343s)
+H0-ref-s2 8250: loss 1.2958 val_nll 1.4597 (357s)
+H0-ref-s2 8500: loss 1.2613 val_nll 1.4629 (370s)
+H0-ref-s2 8750: loss 1.2925 val_nll 1.4385 (383s)
+H0-ref-s2 9000: loss 1.2443 val_nll 1.4254 (397s)
+H0-ref-s2 9250: loss 1.2277 val_nll 1.4043 (410s)
+H0-ref-s2 9500: loss 1.1830 val_nll 1.3931 (423s)
+H0-ref-s2 9750: loss 1.1617 val_nll 1.3824 (437s)
+H0-ref-s2 10000: loss 1.1108 val_nll 1.3600 (450s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▃▃▃▃▃▃▃▄▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇█████
+wandb:  grad_norm █▅▂▂▂▁▂▂▂▁▂▂▂▂▂▂▂▁▂▂▂▂▂▁▁▂▂▂▂▂▁▁▁▂▁▃▃▃▄▅
+wandb:    lr_mult ▂██████████████████████████████▇▇▇▆▅▄▄▃▁
+wandb: total_loss █▄▃▃▃▃▃▂▃▃▂▂▃▃▃▃▂▂▂▂▂▂▃▂▂▂▂▃▂▂▂▂▂▂▂▂▂▁▁▁
+wandb: train_loss █▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁
+wandb:    val_nll █▆▅▅▅▅▅▅▄▅▅▄▄▄▅▄▅▄▄▄▄▅▄▄▄▅▅▄▄▄▄▄▃▄▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 449.23005
+wandb: final_val_nll 1.35999
+wandb:     grad_norm 1.22838
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.33776
+wandb:    train_loss 1.11079
+wandb:       val_nll 1.35999
+wandb: 
+wandb: 🚀 View run H0-ref-s2 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/pfevoy8f
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_220532-pfevoy8f/logs

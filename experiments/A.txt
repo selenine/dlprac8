@@ -1,0 +1,6 @@
+A-muon02-wsd
+A-muon04-wsd --lr 0.04
+A-muon01-wsd --lr 0.01
+A-muon02-cos --schedule cos
+A-muon02-lin --schedule lin
+A-adamw-cos --opt adamw --adam_lr 0.003 --schedule cos --wd 0.1

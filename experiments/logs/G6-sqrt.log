@@ -1,0 +1,74 @@
+G6-sqrt: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_215653-8kzjc3ro
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run G6-sqrt
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/8kzjc3ro
+G6-sqrt 250: loss 1.5545 val_nll 1.6422 (12s)
+G6-sqrt 500: loss 1.4409 val_nll 1.5543 (23s)
+G6-sqrt 750: loss 1.3769 val_nll 1.5244 (34s)
+G6-sqrt 1000: loss 1.4384 val_nll 1.5093 (46s)
+G6-sqrt 1250: loss 1.3960 val_nll 1.5125 (57s)
+G6-sqrt 1500: loss 1.4020 val_nll 1.5076 (69s)
+G6-sqrt 1750: loss 1.4199 val_nll 1.5054 (80s)
+G6-sqrt 2000: loss 1.3914 val_nll 1.5070 (92s)
+G6-sqrt 2250: loss 1.3750 val_nll 1.5074 (103s)
+G6-sqrt 2500: loss 1.3970 val_nll 1.5064 (115s)
+G6-sqrt 2750: loss 1.3910 val_nll 1.5102 (126s)
+G6-sqrt 3000: loss 1.3813 val_nll 1.4923 (138s)
+G6-sqrt 3250: loss 1.3955 val_nll 1.5122 (149s)
+G6-sqrt 3500: loss 1.3617 val_nll 1.5032 (161s)
+G6-sqrt 3750: loss 1.3830 val_nll 1.5015 (172s)
+G6-sqrt 4000: loss 1.4186 val_nll 1.5180 (184s)
+G6-sqrt 4250: loss 1.3732 val_nll 1.4938 (195s)
+G6-sqrt 4500: loss 1.3870 val_nll 1.5152 (206s)
+G6-sqrt 4750: loss 1.3752 val_nll 1.4931 (218s)
+G6-sqrt 5000: loss 1.3942 val_nll 1.5136 (229s)
+G6-sqrt 5250: loss 1.4080 val_nll 1.5231 (241s)
+G6-sqrt 5500: loss 1.3816 val_nll 1.5176 (252s)
+G6-sqrt 5750: loss 1.3736 val_nll 1.4918 (264s)
+G6-sqrt 6000: loss 1.3795 val_nll 1.4999 (275s)
+G6-sqrt 6250: loss 1.3664 val_nll 1.4984 (287s)
+G6-sqrt 6500: loss 1.3943 val_nll 1.4965 (298s)
+G6-sqrt 6750: loss 1.3581 val_nll 1.4846 (310s)
+G6-sqrt 7000: loss 1.3718 val_nll 1.5074 (321s)
+G6-sqrt 7250: loss 1.3644 val_nll 1.4668 (333s)
+G6-sqrt 7500: loss 1.2959 val_nll 1.4556 (344s)
+G6-sqrt 7750: loss 1.3007 val_nll 1.4471 (356s)
+G6-sqrt 8000: loss 1.2647 val_nll 1.4368 (367s)
+G6-sqrt 8250: loss 1.2396 val_nll 1.4351 (379s)
+G6-sqrt 8500: loss 1.2422 val_nll 1.4235 (390s)
+G6-sqrt 8750: loss 1.2343 val_nll 1.4095 (402s)
+G6-sqrt 9000: loss 1.1917 val_nll 1.4016 (413s)
+G6-sqrt 9250: loss 1.1806 val_nll 1.3872 (425s)
+G6-sqrt 9500: loss 1.1858 val_nll 1.3850 (436s)
+G6-sqrt 9750: loss 1.1471 val_nll 1.3813 (448s)
+G6-sqrt 10000: loss 1.1004 val_nll 1.3710 (459s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▃▃▄▄▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇█
+wandb:  grad_norm ▃▃▄▅▂▂▃▃▆▃▂▁▅▃▄▂▂▂▂▃▃▂▂▂▂▁▂▁▂▁▁▃▁▂▃▅▅▆▆█
+wandb:    lr_mult ▁▂▅▆███████████████████████▇▆▆▄▂▂▂▂▂▁▁▁▁
+wandb: total_loss █▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▁▁▁
+wandb: train_loss ████▇▆▇▆▆▇▆▆▇▆▆▇▇▆▇▇▆▇▆▆▆▆▇▆▆▆▅▃▄▄▃▃▂▃▂▁
+wandb:    val_nll █▆▅▅▅▅▄▅▅▄▅▄▅▄▄▅▄▅▄▅▅▅▄▄▄▄▄▅▃▃▃▃▃▂▂▂▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 458.77704
+wandb: final_val_nll 1.37098
+wandb:     grad_norm 1.50045
+wandb:       lr_mult 0.00017
+wandb:    total_loss 2.31213
+wandb:    train_loss 1.10044
+wandb:       val_nll 1.37098
+wandb: 
+wandb: 🚀 View run G6-sqrt at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/8kzjc3ro
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_215653-8kzjc3ro/logs

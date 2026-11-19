@@ -1,0 +1,8 @@
+R-drop1 --dropout 0.1 --eval_every 250
+R-drop2 --dropout 0.2 --eval_every 250
+R-drop3 --dropout 0.3 --eval_every 250
+R-wd05 --wd 0.5 --eval_every 250
+R-wd2 --wd 2.0 --eval_every 250
+R-steps2k --steps 2000 --eval_every 250
+R-drop2-mtp2 --dropout 0.2 --mtp 2 --eval_every 250
+R-drop2-ema --dropout 0.2 --ema 0.999 --eval_every 250

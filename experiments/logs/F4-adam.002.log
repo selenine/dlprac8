@@ -1,0 +1,75 @@
+F4-adam.002: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_214807-vourvij2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run F4-adam.002
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/vourvij2
+F4-adam.002 250: loss 1.5920 val_nll 1.6570 (13s)
+F4-adam.002 500: loss 1.4540 val_nll 1.5580 (25s)
+F4-adam.002 750: loss 1.3889 val_nll 1.5330 (36s)
+F4-adam.002 1000: loss 1.4418 val_nll 1.5078 (48s)
+F4-adam.002 1250: loss 1.3950 val_nll 1.5221 (60s)
+F4-adam.002 1500: loss 1.4058 val_nll 1.5180 (71s)
+F4-adam.002 1750: loss 1.4178 val_nll 1.5165 (83s)
+F4-adam.002 2000: loss 1.4043 val_nll 1.5179 (95s)
+F4-adam.002 2250: loss 1.3886 val_nll 1.5188 (106s)
+F4-adam.002 2500: loss 1.3914 val_nll 1.5006 (118s)
+F4-adam.002 2750: loss 1.3824 val_nll 1.5051 (130s)
+F4-adam.002 3000: loss 1.3772 val_nll 1.4920 (142s)
+F4-adam.002 3250: loss 1.3882 val_nll 1.4978 (153s)
+F4-adam.002 3500: loss 1.3655 val_nll 1.5040 (165s)
+F4-adam.002 3750: loss 1.3743 val_nll 1.4970 (177s)
+F4-adam.002 4000: loss 1.4256 val_nll 1.5193 (188s)
+F4-adam.002 4250: loss 1.3659 val_nll 1.4899 (200s)
+F4-adam.002 4500: loss 1.3915 val_nll 1.5022 (212s)
+F4-adam.002 4750: loss 1.3793 val_nll 1.4848 (224s)
+F4-adam.002 5000: loss 1.3940 val_nll 1.5065 (235s)
+F4-adam.002 5250: loss 1.4017 val_nll 1.5075 (247s)
+F4-adam.002 5500: loss 1.3869 val_nll 1.5086 (259s)
+F4-adam.002 5750: loss 1.3790 val_nll 1.4929 (270s)
+F4-adam.002 6000: loss 1.3738 val_nll 1.4888 (282s)
+F4-adam.002 6250: loss 1.3690 val_nll 1.4938 (294s)
+F4-adam.002 6500: loss 1.3913 val_nll 1.5092 (306s)
+F4-adam.002 6750: loss 1.3585 val_nll 1.4884 (317s)
+F4-adam.002 7000: loss 1.3730 val_nll 1.4963 (329s)
+F4-adam.002 7250: loss 1.3829 val_nll 1.4895 (341s)
+F4-adam.002 7500: loss 1.3272 val_nll 1.4826 (352s)
+F4-adam.002 7750: loss 1.3436 val_nll 1.4706 (364s)
+F4-adam.002 8000: loss 1.3035 val_nll 1.4563 (376s)
+F4-adam.002 8250: loss 1.2978 val_nll 1.4543 (388s)
+F4-adam.002 8500: loss 1.2781 val_nll 1.4588 (399s)
+F4-adam.002 8750: loss 1.2989 val_nll 1.4374 (411s)
+F4-adam.002 9000: loss 1.2486 val_nll 1.4309 (423s)
+F4-adam.002 9250: loss 1.2336 val_nll 1.4089 (435s)
+F4-adam.002 9500: loss 1.2301 val_nll 1.3902 (446s)
+F4-adam.002 9750: loss 1.1878 val_nll 1.3788 (458s)
+F4-adam.002 10000: loss 1.1211 val_nll 1.3604 (470s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: uploading history steps 1027-1039, summary, console lines 39-39
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▆▆▆▆▆▇▇▇▇▇▇▇▇██
+wandb:  grad_norm █▄▃▃▂▅▅▂▂▃▂▄▃▄▂▁▃▃▃▅▃▄▃▃▃▃▂▃▃▃▃▂▃▄▂▅▅▅▅▇
+wandb:    lr_mult ██████████████████████████████▇▇▆▆▆▄▄▃▃▁
+wandb: total_loss █▇▅▅▅▄▄▄▄▄▄▄▄▄▄▃▄▄▄▄▄▄▄▄▃▄▄▄▃▄▃▃▂▂▃▂▂▂▁▁
+wandb: train_loss █▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▂▂▁▁
+wandb:    val_nll █▆▅▄▅▅▅▅▅▄▄▄▄▄▄▅▄▄▄▄▄▄▄▄▄▅▄▄▄▄▄▃▃▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 469.17108
+wandb: final_val_nll 1.36039
+wandb:     grad_norm 1.23273
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.34594
+wandb:    train_loss 1.12112
+wandb:       val_nll 1.36039
+wandb: 
+wandb: 🚀 View run F4-adam.002 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/vourvij2
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_214807-vourvij2/logs

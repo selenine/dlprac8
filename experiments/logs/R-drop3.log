@@ -1,0 +1,75 @@
+R-drop3: params 813760 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run 33zgd7bk
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_211110-33zgd7bk
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run R-drop3
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/33zgd7bk
+R-drop3 250: loss 1.7466 val_nll 1.7704 (27s)
+R-drop3 500: loss 1.4923 val_nll 1.5763 (38s)
+R-drop3 750: loss 1.4183 val_nll 1.5221 (49s)
+R-drop3 1000: loss 1.3975 val_nll 1.4959 (59s)
+R-drop3 1250: loss 1.3683 val_nll 1.4754 (70s)
+R-drop3 1500: loss 1.3573 val_nll 1.4707 (80s)
+R-drop3 1750: loss 1.2994 val_nll 1.4648 (89s)
+R-drop3 2000: loss 1.3096 val_nll 1.4589 (99s)
+R-drop3 2250: loss 1.3065 val_nll 1.4596 (108s)
+R-drop3 2500: loss 1.2939 val_nll 1.4516 (117s)
+R-drop3 2750: loss 1.2669 val_nll 1.4481 (127s)
+R-drop3 3000: loss 1.2912 val_nll 1.4511 (136s)
+R-drop3 3250: loss 1.2615 val_nll 1.4501 (146s)
+R-drop3 3500: loss 1.2762 val_nll 1.4444 (155s)
+R-drop3 3750: loss 1.2648 val_nll 1.4475 (164s)
+R-drop3 4000: loss 1.2877 val_nll 1.4399 (174s)
+R-drop3 4250: loss 1.2755 val_nll 1.4399 (183s)
+R-drop3 4500: loss 1.2793 val_nll 1.4367 (193s)
+R-drop3 4750: loss 1.2702 val_nll 1.4398 (202s)
+R-drop3 5000: loss 1.2520 val_nll 1.4354 (212s)
+R-drop3 5250: loss 1.2275 val_nll 1.4343 (221s)
+R-drop3 5500: loss 1.2621 val_nll 1.4324 (230s)
+R-drop3 5750: loss 1.2219 val_nll 1.4327 (240s)
+R-drop3 6000: loss 1.2601 val_nll 1.4346 (249s)
+R-drop3 6250: loss 1.2284 val_nll 1.4293 (259s)
+R-drop3 6500: loss 1.2416 val_nll 1.4336 (268s)
+R-drop3 6750: loss 1.2374 val_nll 1.4292 (278s)
+R-drop3 7000: loss 1.2139 val_nll 1.4315 (287s)
+R-drop3 7250: loss 1.2098 val_nll 1.4323 (296s)
+R-drop3 7500: loss 1.2047 val_nll 1.4298 (306s)
+R-drop3 7750: loss 1.2111 val_nll 1.4278 (315s)
+R-drop3 8000: loss 1.2228 val_nll 1.4232 (325s)
+R-drop3 8250: loss 1.1885 val_nll 1.4216 (334s)
+R-drop3 8500: loss 1.1822 val_nll 1.4288 (343s)
+R-drop3 8750: loss 1.1955 val_nll 1.4246 (353s)
+R-drop3 9000: loss 1.1634 val_nll 1.4237 (362s)
+R-drop3 9250: loss 1.1959 val_nll 1.4235 (372s)
+R-drop3 9500: loss 1.2003 val_nll 1.4189 (378s)
+R-drop3 9750: loss 1.1794 val_nll 1.4198 (385s)
+R-drop3 10000: loss 1.1788 val_nll 1.4198 (392s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▂▂▃▃▃▃▃▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇██
+wandb:  grad_norm █▇▆▅▅▄▄▄▄▃▃▃▃▂▂▂▃▂▃▂▁▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▂▁▁
+wandb:    lr_mult ███████████████████████████████▇▇▆▆▄▃▃▃▁
+wandb: total_loss █▆▄▄▃▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▂▂▂▂▂▂▂▁▁▂▂▁▁▂▁▁▁▂▁▁
+wandb: train_loss █▃▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▄▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 391.42165
+wandb: final_val_nll 1.41976
+wandb:     grad_norm 0.06768
+wandb:       lr_mult 0.00034
+wandb:    total_loss 1.17876
+wandb:    train_loss 1.17876
+wandb:       val_nll 1.41976
+wandb: 
+wandb: 🚀 View run R-drop3 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/33zgd7bk
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_211110-33zgd7bk/logs

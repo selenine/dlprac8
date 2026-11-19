@@ -1,0 +1,75 @@
+D8-wd2-d2-mtp2-ad1: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run 5uvkc8nx
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_213000-5uvkc8nx
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run D8-wd2-d2-mtp2-ad1
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/5uvkc8nx
+D8-wd2-d2-mtp2-ad1 250: loss 1.7329 val_nll 1.7363 (23s)
+D8-wd2-d2-mtp2-ad1 500: loss 1.6110 val_nll 1.6461 (34s)
+D8-wd2-d2-mtp2-ad1 750: loss 1.5314 val_nll 1.6286 (46s)
+D8-wd2-d2-mtp2-ad1 1000: loss 1.6002 val_nll 1.6163 (58s)
+D8-wd2-d2-mtp2-ad1 1250: loss 1.5575 val_nll 1.6054 (70s)
+D8-wd2-d2-mtp2-ad1 1500: loss 1.5742 val_nll 1.6055 (82s)
+D8-wd2-d2-mtp2-ad1 1750: loss 1.5831 val_nll 1.6210 (94s)
+D8-wd2-d2-mtp2-ad1 2000: loss 1.5933 val_nll 1.6195 (105s)
+D8-wd2-d2-mtp2-ad1 2250: loss 1.5630 val_nll 1.6168 (117s)
+D8-wd2-d2-mtp2-ad1 2500: loss 1.5573 val_nll 1.6053 (129s)
+D8-wd2-d2-mtp2-ad1 2750: loss 1.5588 val_nll 1.6096 (141s)
+D8-wd2-d2-mtp2-ad1 3000: loss 1.5465 val_nll 1.6012 (153s)
+D8-wd2-d2-mtp2-ad1 3250: loss 1.5514 val_nll 1.6014 (165s)
+D8-wd2-d2-mtp2-ad1 3500: loss 1.5455 val_nll 1.6014 (177s)
+D8-wd2-d2-mtp2-ad1 3750: loss 1.5522 val_nll 1.5870 (189s)
+D8-wd2-d2-mtp2-ad1 4000: loss 1.5975 val_nll 1.6203 (200s)
+D8-wd2-d2-mtp2-ad1 4250: loss 1.5489 val_nll 1.5859 (212s)
+D8-wd2-d2-mtp2-ad1 4500: loss 1.5725 val_nll 1.5917 (224s)
+D8-wd2-d2-mtp2-ad1 4750: loss 1.5429 val_nll 1.5804 (236s)
+D8-wd2-d2-mtp2-ad1 5000: loss 1.5561 val_nll 1.6141 (248s)
+D8-wd2-d2-mtp2-ad1 5250: loss 1.5627 val_nll 1.6224 (260s)
+D8-wd2-d2-mtp2-ad1 5500: loss 1.5425 val_nll 1.6123 (272s)
+D8-wd2-d2-mtp2-ad1 5750: loss 1.5449 val_nll 1.6001 (284s)
+D8-wd2-d2-mtp2-ad1 6000: loss 1.5457 val_nll 1.6034 (295s)
+D8-wd2-d2-mtp2-ad1 6250: loss 1.5333 val_nll 1.5839 (307s)
+D8-wd2-d2-mtp2-ad1 6500: loss 1.5716 val_nll 1.5924 (319s)
+D8-wd2-d2-mtp2-ad1 6750: loss 1.5225 val_nll 1.5883 (331s)
+D8-wd2-d2-mtp2-ad1 7000: loss 1.5458 val_nll 1.5902 (343s)
+D8-wd2-d2-mtp2-ad1 7250: loss 1.5541 val_nll 1.5854 (355s)
+D8-wd2-d2-mtp2-ad1 7500: loss 1.4921 val_nll 1.5585 (367s)
+D8-wd2-d2-mtp2-ad1 7750: loss 1.5065 val_nll 1.5564 (379s)
+D8-wd2-d2-mtp2-ad1 8000: loss 1.4698 val_nll 1.5444 (390s)
+D8-wd2-d2-mtp2-ad1 8250: loss 1.4748 val_nll 1.5439 (402s)
+D8-wd2-d2-mtp2-ad1 8500: loss 1.4607 val_nll 1.5296 (414s)
+D8-wd2-d2-mtp2-ad1 8750: loss 1.4625 val_nll 1.5213 (426s)
+D8-wd2-d2-mtp2-ad1 9000: loss 1.4142 val_nll 1.5088 (438s)
+D8-wd2-d2-mtp2-ad1 9250: loss 1.4020 val_nll 1.4783 (450s)
+D8-wd2-d2-mtp2-ad1 9500: loss 1.4064 val_nll 1.4611 (462s)
+D8-wd2-d2-mtp2-ad1 9750: loss 1.3701 val_nll 1.4411 (470s)
+D8-wd2-d2-mtp2-ad1 10000: loss 1.3092 val_nll 1.4093 (476s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇█████
+wandb:  grad_norm █▂▃▄▃▃▃▃▃▃▂▃▃▂▃▃▁▃▃▂▄▄▁▂▄▃▃▂▁▂▂▄▃▂▁▁▁▂▂▄
+wandb:    lr_mult ▄██████████████████████████████▇▅▅▅▄▄▄▃▁
+wandb: total_loss █▂▂▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss ███▇▆▆▆▆▇▇▆▇▇▆▇▆▆▇▆▆▆▆▆▆▇▆▇▆▆▆▆▄▅▅▄▃▄▄▃▁
+wandb:    val_nll █▆▆▅▅▅▆▆▅▅▅▅▅▅▅▆▅▅▅▅▆▅▅▅▅▅▅▅▅▄▄▄▄▄▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 475.42749
+wandb: final_val_nll 1.40927
+wandb:     grad_norm 1.33546
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.65799
+wandb:    train_loss 1.30919
+wandb:       val_nll 1.40927
+wandb: 
+wandb: 🚀 View run D8-wd2-d2-mtp2-ad1 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/5uvkc8nx
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_213000-5uvkc8nx/logs

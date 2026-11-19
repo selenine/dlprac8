@@ -1,0 +1,45 @@
+K-LG-w128-s1: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run x5tj89we
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_224345-x5tj89we
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run K-LG-w128-s1
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/x5tj89we
+K-LG-w128-s1 250: loss 1.5689 val_nll 1.6480 (55s)
+K-LG-w128-s1 500: loss 1.4566 val_nll 1.5617 (71s)
+K-LG-w128-s1 750: loss 1.4310 val_nll 1.5520 (87s)
+K-LG-w128-s1 1000: loss 1.4145 val_nll 1.5337 (103s)
+K-LG-w128-s1 1250: loss 1.3921 val_nll 1.5229 (119s)
+K-LG-w128-s1 1500: loss 1.3765 val_nll 1.5203 (135s)
+K-LG-w128-s1 1750: loss 1.4060 val_nll 1.5159 (151s)
+K-LG-w128-s1 2000: loss 1.3893 val_nll 1.5116 (167s)
+K-LG-w128-s1 2250: loss 1.3769 val_nll 1.5097 (183s)
+K-LG-w128-s1 2500: loss 1.3718 val_nll 1.5250 (199s)
+K-LG-w128-s1 2750: loss 1.3490 val_nll 1.5003 (214s)
+K-LG-w128-s1 3000: loss 1.3858 val_nll 1.5084 (230s)
+K-LG-w128-s1 3250: loss 1.4099 val_nll 1.4975 (246s)
+K-LG-w128-s1 3500: loss 1.4163 val_nll 1.5053 (262s)
+K-LG-w128-s1 3750: loss 1.3904 val_nll 1.5402 (278s)
+K-LG-w128-s1 4000: loss 1.3850 val_nll 1.5236 (294s)
+K-LG-w128-s1 4250: loss 1.3971 val_nll 1.4982 (310s)
+K-LG-w128-s1 4500: loss 1.3840 val_nll 1.5117 (326s)
+K-LG-w128-s1 4750: loss 1.3726 val_nll 1.4814 (342s)
+K-LG-w128-s1 5000: loss 1.3532 val_nll 1.4983 (358s)
+K-LG-w128-s1 5250: loss 1.3773 val_nll 1.5034 (374s)
+K-LG-w128-s1 5500: loss 1.3633 val_nll 1.4963 (390s)
+K-LG-w128-s1 5750: loss 1.3729 val_nll 1.4860 (406s)
+K-LG-w128-s1 6000: loss 1.3742 val_nll 1.4836 (422s)
+K-LG-w128-s1 6250: loss 1.3947 val_nll 1.4897 (438s)
+K-LG-w128-s1 6500: loss 1.3648 val_nll 1.5108 (454s)
+K-LG-w128-s1 6750: loss 1.3760 val_nll 1.5037 (470s)
+K-LG-w128-s1 7000: loss 1.3717 val_nll 1.4987 (485s)
+K-LG-w128-s1 7250: loss 1.3725 val_nll 1.4913 (501s)
+K-LG-w128-s1 7500: loss 1.3497 val_nll 1.4881 (517s)
+K-LG-w128-s1 7750: loss 1.3453 val_nll 1.4796 (533s)
+K-LG-w128-s1 8000: loss 1.3203 val_nll 1.4785 (549s)
+K-LG-w128-s1 8250: loss 1.3294 val_nll 1.4703 (565s)
+K-LG-w128-s1 8500: loss 1.2921 val_nll 1.4458 (581s)

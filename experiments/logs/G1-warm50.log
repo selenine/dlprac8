@@ -1,0 +1,74 @@
+G1-warm50: params 846784 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_215653-wlh70y0r
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run G1-warm50
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/wlh70y0r
+G1-warm50 250: loss 1.5155 val_nll 1.6001 (12s)
+G1-warm50 500: loss 1.4373 val_nll 1.5583 (23s)
+G1-warm50 750: loss 1.3821 val_nll 1.5386 (34s)
+G1-warm50 1000: loss 1.4381 val_nll 1.5166 (46s)
+G1-warm50 1250: loss 1.3944 val_nll 1.5152 (57s)
+G1-warm50 1500: loss 1.3990 val_nll 1.5182 (69s)
+G1-warm50 1750: loss 1.4154 val_nll 1.5279 (80s)
+G1-warm50 2000: loss 1.4113 val_nll 1.5088 (92s)
+G1-warm50 2250: loss 1.3887 val_nll 1.5107 (103s)
+G1-warm50 2500: loss 1.3809 val_nll 1.5135 (115s)
+G1-warm50 2750: loss 1.3902 val_nll 1.5007 (126s)
+G1-warm50 3000: loss 1.3821 val_nll 1.5000 (138s)
+G1-warm50 3250: loss 1.3899 val_nll 1.4896 (149s)
+G1-warm50 3500: loss 1.3645 val_nll 1.4976 (161s)
+G1-warm50 3750: loss 1.3779 val_nll 1.4932 (172s)
+G1-warm50 4000: loss 1.4235 val_nll 1.5315 (184s)
+G1-warm50 4250: loss 1.3762 val_nll 1.4985 (195s)
+G1-warm50 4500: loss 1.3923 val_nll 1.5048 (207s)
+G1-warm50 4750: loss 1.3740 val_nll 1.5002 (218s)
+G1-warm50 5000: loss 1.3999 val_nll 1.5123 (229s)
+G1-warm50 5250: loss 1.4084 val_nll 1.5017 (241s)
+G1-warm50 5500: loss 1.3942 val_nll 1.5064 (252s)
+G1-warm50 5750: loss 1.3813 val_nll 1.4832 (264s)
+G1-warm50 6000: loss 1.3744 val_nll 1.5039 (275s)
+G1-warm50 6250: loss 1.3738 val_nll 1.4901 (287s)
+G1-warm50 6500: loss 1.3901 val_nll 1.5011 (298s)
+G1-warm50 6750: loss 1.3581 val_nll 1.4815 (310s)
+G1-warm50 7000: loss 1.3682 val_nll 1.5060 (321s)
+G1-warm50 7250: loss 1.3751 val_nll 1.4958 (333s)
+G1-warm50 7500: loss 1.3281 val_nll 1.4781 (344s)
+G1-warm50 7750: loss 1.3402 val_nll 1.4693 (356s)
+G1-warm50 8000: loss 1.2991 val_nll 1.4569 (367s)
+G1-warm50 8250: loss 1.2931 val_nll 1.4576 (379s)
+G1-warm50 8500: loss 1.2880 val_nll 1.4436 (390s)
+G1-warm50 8750: loss 1.2911 val_nll 1.4321 (402s)
+G1-warm50 9000: loss 1.2463 val_nll 1.4266 (413s)
+G1-warm50 9250: loss 1.2345 val_nll 1.3983 (425s)
+G1-warm50 9500: loss 1.2280 val_nll 1.3937 (436s)
+G1-warm50 9750: loss 1.1860 val_nll 1.3844 (448s)
+G1-warm50 10000: loss 1.1199 val_nll 1.3640 (459s)
+wandb: updating run metadata
+wandb: uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▇▇▇██
+wandb:  grad_norm █▇▄▄▃▅▃▂▁▄▂▂▃▂▂▁▃▃▃▂▂▁▂▄▁▂▂▃▂▄▃▄▃▂▂▄▅▇▆▆
+wandb:    lr_mult ██████████████████████████████▇▇▆▆▆▄▃▃▂▁
+wandb: total_loss █▄▂▂▂▂▂▂▂▁▁▂▁▂▁▂▂▁▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss █▇▆▆▆▆▆▅▆▅▆▅▆▆▆▆▆▅▅▆▆▆▅▆▆▅▅▆▅▅▅▅▄▄▃▄▃▁▁▁
+wandb:    val_nll █▇▆▆▅▆▆▅▅▅▅▅▅▅▅▆▅▅▅▅▅▅▅▅▅▅▄▅▅▄▄▄▄▃▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 458.84556
+wandb: final_val_nll 1.36398
+wandb:     grad_norm 1.28439
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.34705
+wandb:    train_loss 1.11991
+wandb:       val_nll 1.36398
+wandb: 
+wandb: 🚀 View run G1-warm50 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/wlh70y0r
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_215653-wlh70y0r/logs

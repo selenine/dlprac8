@@ -1,0 +1,5 @@
+__pycache__/
+data/
+wandb/
+lab-08-*/
+lab-08-*.zip

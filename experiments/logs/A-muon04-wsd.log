@@ -1,0 +1,18 @@
+A-muon04-wsd: params 813760 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run hmxeqs5s
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_210819-hmxeqs5s
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run A-muon04-wsd
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/hmxeqs5s
+A-muon04-wsd 500: loss 1.2013 val_nll 1.4901 (37s)
+A-muon04-wsd 1000: loss 1.0664 val_nll 1.5583 (52s)
+A-muon04-wsd 1500: loss 0.9494 val_nll 1.6906 (67s)
+A-muon04-wsd 2000: loss 0.8578 val_nll 1.8348 (83s)
+A-muon04-wsd 2500: loss 0.7908 val_nll 1.9876 (99s)
+A-muon04-wsd 3000: loss 0.7037 val_nll 2.1661 (116s)
+A-muon04-wsd 3500: loss 0.6779 val_nll 2.2978 (131s)

@@ -1,0 +1,77 @@
+R-drop2-ema: params 813760 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_211110-1hzz775i
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run R-drop2-ema
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/1hzz775i
+R-drop2-ema 250: loss 1.6557 val_nll 1.7020 val_nll_ema 3.2042 (26s)
+R-drop2-ema 500: loss 1.4163 val_nll 1.5252 val_nll_ema 2.5814 (37s)
+R-drop2-ema 750: loss 1.3577 val_nll 1.4809 val_nll_ema 2.0876 (48s)
+R-drop2-ema 1000: loss 1.3302 val_nll 1.4656 val_nll_ema 1.7038 (60s)
+R-drop2-ema 1250: loss 1.2992 val_nll 1.4487 val_nll_ema 1.5529 (71s)
+R-drop2-ema 1500: loss 1.2916 val_nll 1.4362 val_nll_ema 1.4869 (81s)
+R-drop2-ema 1750: loss 1.2341 val_nll 1.4385 val_nll_ema 1.4522 (91s)
+R-drop2-ema 2000: loss 1.2420 val_nll 1.4381 val_nll_ema 1.4342 (101s)
+R-drop2-ema 2250: loss 1.2345 val_nll 1.4295 val_nll_ema 1.4220 (111s)
+R-drop2-ema 2500: loss 1.2234 val_nll 1.4267 val_nll_ema 1.4133 (121s)
+R-drop2-ema 2750: loss 1.1946 val_nll 1.4194 val_nll_ema 1.4090 (131s)
+R-drop2-ema 3000: loss 1.2139 val_nll 1.4276 val_nll_ema 1.4065 (141s)
+R-drop2-ema 3250: loss 1.1839 val_nll 1.4248 val_nll_ema 1.4039 (151s)
+R-drop2-ema 3500: loss 1.2015 val_nll 1.4216 val_nll_ema 1.4024 (161s)
+R-drop2-ema 3750: loss 1.1941 val_nll 1.4239 val_nll_ema 1.4023 (171s)
+R-drop2-ema 4000: loss 1.2038 val_nll 1.4165 val_nll_ema 1.4025 (181s)
+R-drop2-ema 4250: loss 1.2031 val_nll 1.4225 val_nll_ema 1.4026 (191s)
+R-drop2-ema 4500: loss 1.2004 val_nll 1.4210 val_nll_ema 1.4026 (200s)
+R-drop2-ema 4750: loss 1.1903 val_nll 1.4240 val_nll_ema 1.4033 (210s)
+R-drop2-ema 5000: loss 1.1655 val_nll 1.4263 val_nll_ema 1.4045 (220s)
+R-drop2-ema 5250: loss 1.1447 val_nll 1.4332 val_nll_ema 1.4054 (230s)
+R-drop2-ema 5500: loss 1.1904 val_nll 1.4255 val_nll_ema 1.4066 (240s)
+R-drop2-ema 5750: loss 1.1505 val_nll 1.4242 val_nll_ema 1.4069 (250s)
+R-drop2-ema 6000: loss 1.1770 val_nll 1.4235 val_nll_ema 1.4071 (260s)
+R-drop2-ema 6250: loss 1.1618 val_nll 1.4187 val_nll_ema 1.4081 (270s)
+R-drop2-ema 6500: loss 1.1599 val_nll 1.4331 val_nll_ema 1.4093 (280s)
+R-drop2-ema 6750: loss 1.1557 val_nll 1.4326 val_nll_ema 1.4104 (290s)
+R-drop2-ema 7000: loss 1.1316 val_nll 1.4287 val_nll_ema 1.4111 (300s)
+R-drop2-ema 7250: loss 1.1328 val_nll 1.4296 val_nll_ema 1.4120 (310s)
+R-drop2-ema 7500: loss 1.1212 val_nll 1.4323 val_nll_ema 1.4135 (320s)
+R-drop2-ema 7750: loss 1.1277 val_nll 1.4284 val_nll_ema 1.4146 (330s)
+R-drop2-ema 8000: loss 1.1370 val_nll 1.4336 val_nll_ema 1.4157 (340s)
+R-drop2-ema 8250: loss 1.1068 val_nll 1.4360 val_nll_ema 1.4178 (350s)
+R-drop2-ema 8500: loss 1.1013 val_nll 1.4388 val_nll_ema 1.4195 (360s)
+R-drop2-ema 8750: loss 1.1144 val_nll 1.4368 val_nll_ema 1.4210 (370s)
+R-drop2-ema 9000: loss 1.0781 val_nll 1.4363 val_nll_ema 1.4229 (377s)
+R-drop2-ema 9250: loss 1.1102 val_nll 1.4393 val_nll_ema 1.4250 (384s)
+R-drop2-ema 9500: loss 1.1126 val_nll 1.4366 val_nll_ema 1.4268 (392s)
+R-drop2-ema 9750: loss 1.0987 val_nll 1.4363 val_nll_ema 1.4284 (394s)
+R-drop2-ema 10000: loss 1.0915 val_nll 1.4364 val_nll_ema 1.4299 (396s)
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading config.yaml; uploading output.log
+wandb: 
+wandb: Run history:
+wandb:     elapsed ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▆▆▆▆▇▇▇▇█████
+wandb:   grad_norm ██▄▄▄▃▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     lr_mult ▆███████████████████████████████▇▇▆▅▅▄▂▁
+wandb:  total_loss █▄▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:  train_loss █▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     val_nll █▄▃▂▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▂▁▁▁
+wandb: val_nll_ema █▆▄▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 396.42724
+wandb: final_val_nll 1.42989
+wandb:     grad_norm 0.07198
+wandb:       lr_mult 0.00034
+wandb:    total_loss 1.0915
+wandb:    train_loss 1.0915
+wandb:       val_nll 1.43639
+wandb:   val_nll_ema 1.42989
+wandb: 
+wandb: 🚀 View run R-drop2-ema at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/1hzz775i
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_211110-1hzz775i/logs
