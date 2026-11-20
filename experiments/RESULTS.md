@@ -67,3 +67,21 @@ Note 2026-11-20: container memory limit 29.2 GB; 16 random-depth runs OOM-killed
 **Best: 1.3519 (8 seeds)** — 120-wide, prelude 1 + core 3 + coda 1, core input re-added each pass, random training depth (mean 2.5, grad through last 2), eval depth 4; GQA h4/kv2, SwiGLU 352, Muon .02, wd 1, dropout .1, MTP 2. Ties within noise: wd .6 ± dropout .15 (1.3503–1.3508), width 144 + 4 blocks (1.3506).
 Real gains this round: recurrent depth (−.007 vs 1.3615) and random-depth training + deeper eval (another ≈ −.003 to −.004 on 8-seed means).
 No gain: local/global attention, position variants, value embeddings, smear, bigram, U-net, head routing, parallax, attnres, gdn2, untied head, iteration embeddings, per-iteration LoRA, embedding wd, late dropout, z-loss.
+
+### V — random-depth tuning (4 seeds, base = current best, eval depth 4)
+| config | val NLL | NLL at eval depth 1..6 |
+|---|---|---|
+| rand 2.5, bptt 3 | **1.3491** | 1.3742 1.3552 1.3492 1.3490 1.3522 1.3573 |
+| rand 3, bptt 3 | 1.3514 | 1.3792 1.3593 1.3527 1.3514 1.3532 1.3567 |
+| rand 3, bptt 2 | 1.3575 | 1.3797 1.3655 1.3588 1.3575 1.3598 1.3646 |
+| rand 2, bptt 2 | 1.3581 | 1.3770 1.3610 1.3559 1.3581 1.3649 1.3749 |
+| rand 3.5, bptt 2 | 1.3670 | 1.3939 1.3769 1.3695 1.3671 1.3682 1.3717 |
+Gradient through 3 passes helps (~0.005 vs ref); raising the mean depth with bptt 2 hurts. Eval depth 3–4 is best in every config.
+
+### W — 8-seed confirm of tied candidates (seeds 101–108, same batch)
+| config | val NLL (8 seeds) | pooled with earlier seeds |
+|---|---|---|
+| wd .6, dropout .15 | **1.3497** | 1.3499 (12) |
+| width 144, 4 blocks (994k) | 1.3526 | 1.3519 (12) |
+| ref (wd 1, dropout .1) | 1.3557 | 1.3538 (16) |
+wd .6 + dropout .15 is confirmed as ~0.004 better than ref; the width trade is not a clear win.
