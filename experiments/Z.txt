@@ -1,0 +1,16 @@
+Z-fast-s1 --seed 1 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250 --compile_opt true --compile_mode reduce-overhead
+Z-default-s1 --seed 1 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+Z-fast-s2 --seed 2 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250 --compile_opt true --compile_mode reduce-overhead
+Z-default-s2 --seed 2 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+Z-fast-s3 --seed 3 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250 --compile_opt true --compile_mode reduce-overhead
+Z-default-s3 --seed 3 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+Z-fast-s4 --seed 4 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250 --compile_opt true --compile_mode reduce-overhead
+Z-default-s4 --seed 4 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+Z-fast-s5 --seed 5 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250 --compile_opt true --compile_mode reduce-overhead
+Z-default-s5 --seed 5 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+Z-fast-s6 --seed 6 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250 --compile_opt true --compile_mode reduce-overhead
+Z-default-s6 --seed 6 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+Z-fast-s7 --seed 7 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250 --compile_opt true --compile_mode reduce-overhead
+Z-default-s7 --seed 7 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+Z-fast-s3801 --seed 3801 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250 --compile_opt true --compile_mode reduce-overhead
+Z-default-s3801 --seed 3801 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250

@@ -9,3 +9,67 @@ wandb: Run `wandb offline` to turn off syncing.
 wandb: Syncing run K-GL-w64-s1
 wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
 wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/kcekh189
+K-GL-w64-s1 250: loss 1.5827 val_nll 1.6631 (19s)
+K-GL-w64-s1 500: loss 1.4745 val_nll 1.5715 (35s)
+K-GL-w64-s1 750: loss 1.4350 val_nll 1.5565 (51s)
+K-GL-w64-s1 1000: loss 1.4273 val_nll 1.5437 (67s)
+K-GL-w64-s1 1250: loss 1.4084 val_nll 1.5174 (83s)
+K-GL-w64-s1 1500: loss 1.3900 val_nll 1.5142 (92s)
+K-GL-w64-s1 1750: loss 1.4153 val_nll 1.5227 (95s)
+K-GL-w64-s1 2000: loss 1.4165 val_nll 1.5123 (98s)
+K-GL-w64-s1 2250: loss 1.3928 val_nll 1.5306 (100s)
+K-GL-w64-s1 2500: loss 1.3853 val_nll 1.5225 (103s)
+K-GL-w64-s1 2750: loss 1.3759 val_nll 1.5121 (106s)
+K-GL-w64-s1 3000: loss 1.3942 val_nll 1.5308 (111s)
+K-GL-w64-s1 3250: loss 1.4161 val_nll 1.5131 (117s)
+K-GL-w64-s1 3500: loss 1.4273 val_nll 1.5212 (122s)
+K-GL-w64-s1 3750: loss 1.3974 val_nll 1.5469 (128s)
+K-GL-w64-s1 4000: loss 1.3974 val_nll 1.5317 (133s)
+K-GL-w64-s1 4250: loss 1.4136 val_nll 1.5151 (139s)
+K-GL-w64-s1 4500: loss 1.4018 val_nll 1.5272 (144s)
+K-GL-w64-s1 4750: loss 1.3832 val_nll 1.4999 (150s)
+K-GL-w64-s1 5000: loss 1.3891 val_nll 1.5232 (155s)
+K-GL-w64-s1 5250: loss 1.3894 val_nll 1.5131 (161s)
+K-GL-w64-s1 5500: loss 1.3783 val_nll 1.5148 (166s)
+K-GL-w64-s1 5750: loss 1.3951 val_nll 1.4991 (172s)
+K-GL-w64-s1 6000: loss 1.4014 val_nll 1.4974 (177s)
+K-GL-w64-s1 6250: loss 1.4107 val_nll 1.5181 (183s)
+K-GL-w64-s1 6500: loss 1.3828 val_nll 1.5099 (188s)
+K-GL-w64-s1 6750: loss 1.3967 val_nll 1.5373 (194s)
+K-GL-w64-s1 7000: loss 1.3802 val_nll 1.5126 (199s)
+K-GL-w64-s1 7250: loss 1.3853 val_nll 1.5013 (205s)
+K-GL-w64-s1 7500: loss 1.3580 val_nll 1.4957 (210s)
+K-GL-w64-s1 7750: loss 1.3684 val_nll 1.4900 (216s)
+K-GL-w64-s1 8000: loss 1.3329 val_nll 1.4743 (221s)
+K-GL-w64-s1 8250: loss 1.3469 val_nll 1.4847 (227s)
+K-GL-w64-s1 8500: loss 1.3205 val_nll 1.4515 (232s)
+K-GL-w64-s1 8750: loss 1.3117 val_nll 1.4351 (237s)
+K-GL-w64-s1 9000: loss 1.2935 val_nll 1.4435 (243s)
+K-GL-w64-s1 9250: loss 1.2642 val_nll 1.4263 (248s)
+K-GL-w64-s1 9500: loss 1.2388 val_nll 1.4101 (254s)
+K-GL-w64-s1 9750: loss 1.1829 val_nll 1.3982 (259s)
+K-GL-w64-s1 10000: loss 1.1568 val_nll 1.3748 (265s)
+wandb: updating run metadata
+wandb: uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇█████
+wandb:  grad_norm █▆▃▄▂▃▂▂▂▂▂▁▃▃▃▂▄▃▂▄▂█▂▁▃▂▂▃▂▁▁▂▂▄▃▂▄▆▆▇
+wandb:    lr_mult █████████████████████████████████▆▅▃▃▃▃▁
+wandb: total_loss █▇▆▆▅▅▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▅▅▅▅▅▅▅▄▄▅▄▄▄▃▃▂▁▁
+wandb: train_loss █▄▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁
+wandb:    val_nll █▆▅▅▄▄▅▄▅▅▄▅▄▅▅▅▄▅▄▅▄▄▄▄▄▄▅▄▄▄▄▃▄▃▂▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 264.67839
+wandb: final_val_nll 1.37479
+wandb:     grad_norm 1.2449
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.41861
+wandb:    train_loss 1.15675
+wandb:       val_nll 1.37479
+wandb: 
+wandb: 🚀 View run K-GL-w64-s1 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/kcekh189
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_225330-kcekh189/logs

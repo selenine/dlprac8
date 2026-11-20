@@ -1,0 +1,38 @@
+O-p1c3r2k1-add-s15: params 912740 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_155930-idyz0qna
+wandb: View this run in the terminal with `wandb leet`
+O-p1c3r2k1-add-s15 250: loss 1.5275 val_nll 1.6518 (10s)
+O-p1c3r2k1-add-s15 500: loss 1.4458 val_nll 1.5537 (16s)
+O-p1c3r2k1-add-s15 750: loss 1.3650 val_nll 1.5285 (21s)
+O-p1c3r2k1-add-s15 1000: loss 1.3936 val_nll 1.5242 (27s)
+O-p1c3r2k1-add-s15 1250: loss 1.4073 val_nll 1.4989 (33s)
+O-p1c3r2k1-add-s15 1500: loss 1.3812 val_nll 1.5059 (53s)
+O-p1c3r2k1-add-s15 1750: loss 1.3918 val_nll 1.4917 (79s)
+O-p1c3r2k1-add-s15 2000: loss 1.3561 val_nll 1.5008 (105s)
+O-p1c3r2k1-add-s15 2250: loss 1.3605 val_nll 1.4879 (132s)
+O-p1c3r2k1-add-s15 2500: loss 1.3336 val_nll 1.5285 (158s)
+O-p1c3r2k1-add-s15 2750: loss 1.3823 val_nll 1.5256 (184s)
+O-p1c3r2k1-add-s15 3000: loss 1.3387 val_nll 1.5143 (210s)
+O-p1c3r2k1-add-s15 3250: loss 1.3602 val_nll 1.5033 (237s)
+O-p1c3r2k1-add-s15 3500: loss 1.3496 val_nll 1.4877 (263s)
+O-p1c3r2k1-add-s15 3750: loss 1.3634 val_nll 1.4900 (289s)
+O-p1c3r2k1-add-s15 4000: loss 1.3593 val_nll 1.4940 (315s)
+O-p1c3r2k1-add-s15 4250: loss 1.3645 val_nll 1.5010 (342s)
+O-p1c3r2k1-add-s15 4500: loss 1.3549 val_nll 1.4813 (368s)
+O-p1c3r2k1-add-s15 4750: loss 1.3645 val_nll 1.4893 (394s)
+O-p1c3r2k1-add-s15 5000: loss 1.3403 val_nll 1.4921 (420s)
+O-p1c3r2k1-add-s15 5250: loss 1.3500 val_nll 1.4905 (446s)
+O-p1c3r2k1-add-s15 5500: loss 1.3241 val_nll 1.4899 (473s)
+O-p1c3r2k1-add-s15 5750: loss 1.3635 val_nll 1.4794 (499s)
+O-p1c3r2k1-add-s15 6000: loss 1.3652 val_nll 1.4889 (525s)
+O-p1c3r2k1-add-s15 6250: loss 1.3292 val_nll 1.4858 (552s)
+O-p1c3r2k1-add-s15 6500: loss 1.3522 val_nll 1.4787 (578s)
+O-p1c3r2k1-add-s15 6750: loss 1.3471 val_nll 1.4863 (604s)
+O-p1c3r2k1-add-s15 7000: loss 1.3528 val_nll 1.4804 (630s)
+O-p1c3r2k1-add-s15 7250: loss 1.3696 val_nll 1.4821 (657s)
+O-p1c3r2k1-add-s15 7500: loss 1.3649 val_nll 1.4711 (683s)
+O-p1c3r2k1-add-s15 7750: loss 1.3202 val_nll 1.4629 (709s)
+O-p1c3r2k1-add-s15 8000: loss 1.2975 val_nll 1.4606 (736s)

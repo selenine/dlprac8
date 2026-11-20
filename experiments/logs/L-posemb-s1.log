@@ -1,0 +1,67 @@
+L-posemb-s1: params 943460 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_140845-btwj4c5m
+wandb: View this run in the terminal with `wandb leet`
+L-posemb-s1 250: loss 1.5728 val_nll 1.6473 (56s)
+L-posemb-s1 500: loss 1.4680 val_nll 1.5702 (72s)
+L-posemb-s1 750: loss 1.4296 val_nll 1.5424 (87s)
+L-posemb-s1 1000: loss 1.4241 val_nll 1.5322 (103s)
+L-posemb-s1 1250: loss 1.4064 val_nll 1.5217 (118s)
+L-posemb-s1 1500: loss 1.3883 val_nll 1.5176 (134s)
+L-posemb-s1 1750: loss 1.4172 val_nll 1.5084 (149s)
+L-posemb-s1 2000: loss 1.3999 val_nll 1.5077 (165s)
+L-posemb-s1 2250: loss 1.3763 val_nll 1.5179 (181s)
+L-posemb-s1 2500: loss 1.3687 val_nll 1.5203 (196s)
+L-posemb-s1 2750: loss 1.3618 val_nll 1.5101 (212s)
+L-posemb-s1 3000: loss 1.3871 val_nll 1.5180 (227s)
+L-posemb-s1 3250: loss 1.4072 val_nll 1.5021 (243s)
+L-posemb-s1 3500: loss 1.4040 val_nll 1.4990 (258s)
+L-posemb-s1 3750: loss 1.3899 val_nll 1.5375 (274s)
+L-posemb-s1 4000: loss 1.3721 val_nll 1.5253 (290s)
+L-posemb-s1 4250: loss 1.3904 val_nll 1.4952 (305s)
+L-posemb-s1 4500: loss 1.3752 val_nll 1.5071 (321s)
+L-posemb-s1 4750: loss 1.3738 val_nll 1.4850 (336s)
+L-posemb-s1 5000: loss 1.3593 val_nll 1.4884 (352s)
+L-posemb-s1 5250: loss 1.3707 val_nll 1.4977 (367s)
+L-posemb-s1 5500: loss 1.3504 val_nll 1.5032 (383s)
+L-posemb-s1 5750: loss 1.3723 val_nll 1.4878 (399s)
+L-posemb-s1 6000: loss 1.3684 val_nll 1.4853 (414s)
+L-posemb-s1 6250: loss 1.3885 val_nll 1.4893 (430s)
+L-posemb-s1 6500: loss 1.3575 val_nll 1.4951 (445s)
+L-posemb-s1 6750: loss 1.3677 val_nll 1.4922 (461s)
+L-posemb-s1 7000: loss 1.3667 val_nll 1.4815 (477s)
+L-posemb-s1 7250: loss 1.3638 val_nll 1.4822 (492s)
+L-posemb-s1 7500: loss 1.3377 val_nll 1.4924 (508s)
+L-posemb-s1 7750: loss 1.3382 val_nll 1.4662 (523s)
+L-posemb-s1 8000: loss 1.3043 val_nll 1.4669 (539s)
+L-posemb-s1 8250: loss 1.3094 val_nll 1.4755 (554s)
+L-posemb-s1 8500: loss 1.2841 val_nll 1.4436 (570s)
+L-posemb-s1 8750: loss 1.2809 val_nll 1.4215 (586s)
+L-posemb-s1 9000: loss 1.2582 val_nll 1.4270 (601s)
+L-posemb-s1 9250: loss 1.2222 val_nll 1.4002 (617s)
+L-posemb-s1 9500: loss 1.1964 val_nll 1.3952 (632s)
+L-posemb-s1 9750: loss 1.1423 val_nll 1.3782 (648s)
+L-posemb-s1 10000: loss 1.1010 val_nll 1.3582 (660s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▇▇████
+wandb:  grad_norm █▂▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂
+wandb:    lr_mult ██████████████████████████████▇▇▇▇▇▅▃▃▂▁
+wandb: total_loss █▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▄▅▅▅▅▄▄▅▄▄▄▄▅▅▄▄▄▄▃▄▂▃▁
+wandb: train_loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▆▅▅▅▅▅▅▅▅▅▅▄▄▅▅▄▅▄▄▄▅▄▄▄▄▄▄▄▄▄▄▄▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 659.44494
+wandb: final_val_nll 1.35819
+wandb:     grad_norm 1.24989
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.32018
+wandb:    train_loss 1.10101
+wandb:       val_nll 1.35819
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_140845-btwj4c5m
+wandb: Find logs at: ./wandb/offline-run-20261120_140845-btwj4c5m/logs

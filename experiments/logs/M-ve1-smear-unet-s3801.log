@@ -1,0 +1,67 @@
+M-ve1-smear-unet-s3801: params 928223 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_152127-fgasv3gm
+wandb: View this run in the terminal with `wandb leet`
+M-ve1-smear-unet-s3801 250: loss 1.5223 val_nll 1.6368 (65s)
+M-ve1-smear-unet-s3801 500: loss 1.4159 val_nll 1.5424 (81s)
+M-ve1-smear-unet-s3801 750: loss 1.3529 val_nll 1.5175 (96s)
+M-ve1-smear-unet-s3801 1000: loss 1.4206 val_nll 1.4891 (112s)
+M-ve1-smear-unet-s3801 1250: loss 1.3760 val_nll 1.4924 (128s)
+M-ve1-smear-unet-s3801 1500: loss 1.3755 val_nll 1.5015 (143s)
+M-ve1-smear-unet-s3801 1750: loss 1.3896 val_nll 1.4975 (159s)
+M-ve1-smear-unet-s3801 2000: loss 1.3774 val_nll 1.5098 (175s)
+M-ve1-smear-unet-s3801 2250: loss 1.3636 val_nll 1.4996 (190s)
+M-ve1-smear-unet-s3801 2500: loss 1.3605 val_nll 1.4827 (206s)
+M-ve1-smear-unet-s3801 2750: loss 1.3598 val_nll 1.5024 (221s)
+M-ve1-smear-unet-s3801 3000: loss 1.3552 val_nll 1.4854 (236s)
+M-ve1-smear-unet-s3801 3250: loss 1.3724 val_nll 1.4822 (251s)
+M-ve1-smear-unet-s3801 3500: loss 1.3294 val_nll 1.4826 (266s)
+M-ve1-smear-unet-s3801 3750: loss 1.3456 val_nll 1.4798 (282s)
+M-ve1-smear-unet-s3801 4000: loss 1.3856 val_nll 1.5148 (298s)
+M-ve1-smear-unet-s3801 4250: loss 1.3479 val_nll 1.4858 (313s)
+M-ve1-smear-unet-s3801 4500: loss 1.3568 val_nll 1.4931 (329s)
+M-ve1-smear-unet-s3801 4750: loss 1.3457 val_nll 1.4762 (344s)
+M-ve1-smear-unet-s3801 5000: loss 1.3673 val_nll 1.5033 (360s)
+M-ve1-smear-unet-s3801 5250: loss 1.3761 val_nll 1.4966 (375s)
+M-ve1-smear-unet-s3801 5500: loss 1.3587 val_nll 1.4970 (390s)
+M-ve1-smear-unet-s3801 5750: loss 1.3431 val_nll 1.4766 (406s)
+M-ve1-smear-unet-s3801 6000: loss 1.3575 val_nll 1.4868 (422s)
+M-ve1-smear-unet-s3801 6250: loss 1.3464 val_nll 1.4767 (437s)
+M-ve1-smear-unet-s3801 6500: loss 1.3589 val_nll 1.4851 (452s)
+M-ve1-smear-unet-s3801 6750: loss 1.3344 val_nll 1.4781 (468s)
+M-ve1-smear-unet-s3801 7000: loss 1.3426 val_nll 1.5119 (483s)
+M-ve1-smear-unet-s3801 7250: loss 1.3589 val_nll 1.4830 (498s)
+M-ve1-smear-unet-s3801 7500: loss 1.3051 val_nll 1.4707 (514s)
+M-ve1-smear-unet-s3801 7750: loss 1.3142 val_nll 1.4636 (529s)
+M-ve1-smear-unet-s3801 8000: loss 1.2758 val_nll 1.4481 (543s)
+M-ve1-smear-unet-s3801 8250: loss 1.2743 val_nll 1.4458 (556s)
+M-ve1-smear-unet-s3801 8500: loss 1.2704 val_nll 1.4446 (569s)
+M-ve1-smear-unet-s3801 8750: loss 1.2674 val_nll 1.4324 (581s)
+M-ve1-smear-unet-s3801 9000: loss 1.2195 val_nll 1.4267 (594s)
+M-ve1-smear-unet-s3801 9250: loss 1.2108 val_nll 1.4140 (607s)
+M-ve1-smear-unet-s3801 9500: loss 1.2052 val_nll 1.4020 (619s)
+M-ve1-smear-unet-s3801 9750: loss 1.1521 val_nll 1.3854 (626s)
+M-ve1-smear-unet-s3801 10000: loss 1.0675 val_nll 1.3744 (629s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▃▃▃▃▃▃▃▃▃▃▃▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇████
+wandb:  grad_norm ▅▄▃▄▂▅▃▃▅▄▇▂▄▆▁▄▄▃▄▂▂▄▄▃▆▃▃▃▃▃▃▃▇▄▄▆█▅▇█
+wandb:    lr_mult ▅████████████████████████▇▇▆▆▆▄▄▃▃▃▂▂▂▂▁
+wandb: total_loss █▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▁▁▁
+wandb: train_loss █▆▇▆▆▆▆▆▅▆▆▅▆▅▆▅▅▅▅▆▅▅▅▆▅▅▅▅▅▅▅▅▅▄▃▃▄▃▂▁
+wandb:    val_nll █▅▅▄▄▄▄▅▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▄▄▄▄▅▄▄▃▃▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 629.3983
+wandb: final_val_nll 1.37442
+wandb:     grad_norm 1.41484
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.25754
+wandb:    train_loss 1.06753
+wandb:       val_nll 1.37442
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_152127-fgasv3gm
+wandb: Find logs at: ./wandb/offline-run-20261120_152127-fgasv3gm/logs

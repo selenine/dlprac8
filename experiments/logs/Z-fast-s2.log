@@ -1,0 +1,67 @@
+Z-fast-s2: params 912740 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_153227-rf3r7vt3
+wandb: View this run in the terminal with `wandb leet`
+Z-fast-s2 250: loss 1.5180 val_nll 1.6168 (16s)
+Z-fast-s2 500: loss 1.4288 val_nll 1.5425 (28s)
+Z-fast-s2 750: loss 1.4429 val_nll 1.5383 (41s)
+Z-fast-s2 1000: loss 1.3780 val_nll 1.5331 (54s)
+Z-fast-s2 1250: loss 1.3806 val_nll 1.5043 (67s)
+Z-fast-s2 1500: loss 1.3708 val_nll 1.5045 (80s)
+Z-fast-s2 1750: loss 1.3882 val_nll 1.5005 (93s)
+Z-fast-s2 2000: loss 1.3757 val_nll 1.4926 (106s)
+Z-fast-s2 2250: loss 1.3982 val_nll 1.4939 (119s)
+Z-fast-s2 2500: loss 1.3392 val_nll 1.5124 (132s)
+Z-fast-s2 2750: loss 1.3767 val_nll 1.5022 (145s)
+Z-fast-s2 3000: loss 1.3588 val_nll 1.4982 (158s)
+Z-fast-s2 3250: loss 1.3503 val_nll 1.5001 (171s)
+Z-fast-s2 3500: loss 1.3393 val_nll 1.4886 (184s)
+Z-fast-s2 3750: loss 1.3407 val_nll 1.5118 (197s)
+Z-fast-s2 4000: loss 1.3728 val_nll 1.4917 (210s)
+Z-fast-s2 4250: loss 1.3496 val_nll 1.4923 (222s)
+Z-fast-s2 4500: loss 1.3629 val_nll 1.4890 (235s)
+Z-fast-s2 4750: loss 1.3893 val_nll 1.4899 (248s)
+Z-fast-s2 5000: loss 1.3476 val_nll 1.4977 (261s)
+Z-fast-s2 5250: loss 1.3544 val_nll 1.5124 (274s)
+Z-fast-s2 5500: loss 1.3737 val_nll 1.4975 (287s)
+Z-fast-s2 5750: loss 1.3546 val_nll 1.4952 (301s)
+Z-fast-s2 6000: loss 1.3875 val_nll 1.4875 (314s)
+Z-fast-s2 6250: loss 1.3609 val_nll 1.5054 (327s)
+Z-fast-s2 6500: loss 1.3262 val_nll 1.5044 (340s)
+Z-fast-s2 6750: loss 1.3702 val_nll 1.4839 (352s)
+Z-fast-s2 7000: loss 1.3877 val_nll 1.4884 (365s)
+Z-fast-s2 7250: loss 1.3561 val_nll 1.4793 (379s)
+Z-fast-s2 7500: loss 1.3527 val_nll 1.4846 (391s)
+Z-fast-s2 7750: loss 1.3792 val_nll 1.4560 (405s)
+Z-fast-s2 8000: loss 1.3229 val_nll 1.4661 (418s)
+Z-fast-s2 8250: loss 1.2795 val_nll 1.4436 (431s)
+Z-fast-s2 8500: loss 1.2615 val_nll 1.4482 (444s)
+Z-fast-s2 8750: loss 1.2967 val_nll 1.4272 (457s)
+Z-fast-s2 9000: loss 1.2272 val_nll 1.4137 (470s)
+Z-fast-s2 9250: loss 1.2120 val_nll 1.4006 (483s)
+Z-fast-s2 9500: loss 1.1724 val_nll 1.3918 (496s)
+Z-fast-s2 9750: loss 1.1424 val_nll 1.3762 (509s)
+Z-fast-s2 10000: loss 1.0957 val_nll 1.3624 (519s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▂▃▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇▇██
+wandb:  grad_norm ▃▃▃▃▃▂▂▃▂▃▂▁▃▂▂▂▃▃▂▃▂▃▂▃▁▂▄▂▂▂▁▁▂▃▄▄▆█▇▇
+wandb:    lr_mult ███████████████████████████▇▇▇▅▅▅▄▄▃▃▂▂▁
+wandb: total_loss █▆▆▄▃▃▃▃▂▃▂▂▂▂▂▂▂▃▂▂▂▂▂▂▃▂▂▂▂▂▂▂▂▂▂▁▂▂▁▁
+wandb: train_loss █▇▆▇▆▇▇▇▆▆█▆▆▆▆▇▇▆▆▆▆▆▆▇▆▅▆▆▅▆▅▆▆▅▅▄▄▃▂▁
+wandb:    val_nll █▆▆▆▅▅▅▅▅▅▅▅▅▄▅▅▅▄▅▅▅▅▅▄▅▅▄▄▄▄▄▄▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 518.85938
+wandb: final_val_nll 1.36238
+wandb:     grad_norm 1.32371
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.30015
+wandb:    train_loss 1.09572
+wandb:       val_nll 1.36238
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_153227-rf3r7vt3
+wandb: Find logs at: ./wandb/offline-run-20261120_153227-rf3r7vt3/logs

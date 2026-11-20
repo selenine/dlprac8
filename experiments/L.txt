@@ -1,0 +1,8 @@
+L-LGrope-w32-s1 --seed 1 --pattern LG --window 32 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+L-rb1k-s1 --seed 1 --rope_base 1000 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+L-rb100k-s1 --seed 1 --rope_base 100000 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+L-posemb-s1 --seed 1 --pos_emb true --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+L-LGrope-w32-s3801 --seed 3801 --pattern LG --window 32 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+L-rb1k-s3801 --seed 3801 --rope_base 1000 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+L-rb100k-s3801 --seed 3801 --rope_base 100000 --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250
+L-posemb-s3801 --seed 3801 --pos_emb true --width 120 --core 5 --heads 4 --kv_heads 2 --mlp_hidden 352 --wd 1 --dropout 0.1 --mtp 2 --mtp_decay false --eval_every 250

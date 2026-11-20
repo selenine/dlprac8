@@ -1,0 +1,67 @@
+L-rb1k-s1: params 912740 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_140845-22sycyyh
+wandb: View this run in the terminal with `wandb leet`
+L-rb1k-s1 250: loss 1.5600 val_nll 1.6316 (44s)
+L-rb1k-s1 500: loss 1.4425 val_nll 1.5502 (59s)
+L-rb1k-s1 750: loss 1.4070 val_nll 1.5371 (75s)
+L-rb1k-s1 1000: loss 1.4002 val_nll 1.5350 (90s)
+L-rb1k-s1 1250: loss 1.3847 val_nll 1.5044 (106s)
+L-rb1k-s1 1500: loss 1.3526 val_nll 1.5107 (121s)
+L-rb1k-s1 1750: loss 1.3968 val_nll 1.5083 (137s)
+L-rb1k-s1 2000: loss 1.3847 val_nll 1.4986 (152s)
+L-rb1k-s1 2250: loss 1.3559 val_nll 1.5193 (168s)
+L-rb1k-s1 2500: loss 1.3585 val_nll 1.5143 (184s)
+L-rb1k-s1 2750: loss 1.3390 val_nll 1.5114 (199s)
+L-rb1k-s1 3000: loss 1.3697 val_nll 1.5088 (215s)
+L-rb1k-s1 3250: loss 1.3860 val_nll 1.5006 (230s)
+L-rb1k-s1 3500: loss 1.3972 val_nll 1.4916 (246s)
+L-rb1k-s1 3750: loss 1.3781 val_nll 1.5241 (261s)
+L-rb1k-s1 4000: loss 1.3541 val_nll 1.5003 (277s)
+L-rb1k-s1 4250: loss 1.3823 val_nll 1.5030 (293s)
+L-rb1k-s1 4500: loss 1.3669 val_nll 1.5019 (308s)
+L-rb1k-s1 4750: loss 1.3591 val_nll 1.4759 (324s)
+L-rb1k-s1 5000: loss 1.3425 val_nll 1.4903 (339s)
+L-rb1k-s1 5250: loss 1.3594 val_nll 1.4967 (355s)
+L-rb1k-s1 5500: loss 1.3453 val_nll 1.5025 (371s)
+L-rb1k-s1 5750: loss 1.3624 val_nll 1.4798 (386s)
+L-rb1k-s1 6000: loss 1.3647 val_nll 1.4909 (402s)
+L-rb1k-s1 6250: loss 1.3779 val_nll 1.4885 (417s)
+L-rb1k-s1 6500: loss 1.3595 val_nll 1.4955 (433s)
+L-rb1k-s1 6750: loss 1.3675 val_nll 1.4932 (448s)
+L-rb1k-s1 7000: loss 1.3558 val_nll 1.4845 (464s)
+L-rb1k-s1 7250: loss 1.3591 val_nll 1.4805 (480s)
+L-rb1k-s1 7500: loss 1.3312 val_nll 1.4815 (495s)
+L-rb1k-s1 7750: loss 1.3378 val_nll 1.4628 (511s)
+L-rb1k-s1 8000: loss 1.2995 val_nll 1.4595 (526s)
+L-rb1k-s1 8250: loss 1.3150 val_nll 1.4545 (542s)
+L-rb1k-s1 8500: loss 1.2778 val_nll 1.4359 (557s)
+L-rb1k-s1 8750: loss 1.2708 val_nll 1.4248 (573s)
+L-rb1k-s1 9000: loss 1.2588 val_nll 1.4197 (589s)
+L-rb1k-s1 9250: loss 1.2220 val_nll 1.4017 (604s)
+L-rb1k-s1 9500: loss 1.1904 val_nll 1.3917 (620s)
+L-rb1k-s1 9750: loss 1.1345 val_nll 1.3782 (635s)
+L-rb1k-s1 10000: loss 1.0862 val_nll 1.3620 (651s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▄▅▅▅▅▅▅▅▅▆▆▇▇▇▇▇▇▇▇█████
+wandb:  grad_norm ▄▄▃▃▅▅▃▄▂▂▃▄▄▃▄▃▄▁▃▂▃▃▂▄▆▆▂▄▃▂▂▄▄▂▃▆▅▆▇█
+wandb:    lr_mult ██████████████████████████████▇▅▅▄▄▄▃▃▂▁
+wandb: total_loss █▇▂▂▂▁▂▂▂▂▂▂▁▁▂▂▂▂▂▁▁▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss █▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▆▆▅▅▅▅▅▅▅▅▅▅▄▅▅▅▅▄▄▄▅▄▄▄▄▄▄▄▄▄▄▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 650.09092
+wandb: final_val_nll 1.36198
+wandb:     grad_norm 1.30636
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.28885
+wandb:    train_loss 1.08624
+wandb:       val_nll 1.36198
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_140845-22sycyyh
+wandb: Find logs at: ./wandb/offline-run-20261120_140845-22sycyyh/logs

@@ -1,0 +1,67 @@
+N-c5r2-s11: params 912740 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_154234-ofqxpwfc
+wandb: View this run in the terminal with `wandb leet`
+N-c5r2-s11 250: loss 1.5452 val_nll 1.6524 (84s)
+N-c5r2-s11 500: loss 1.4379 val_nll 1.5510 (108s)
+N-c5r2-s11 750: loss 1.4036 val_nll 1.5240 (132s)
+N-c5r2-s11 1000: loss 1.3787 val_nll 1.5275 (155s)
+N-c5r2-s11 1250: loss 1.3795 val_nll 1.5159 (179s)
+N-c5r2-s11 1500: loss 1.4388 val_nll 1.5088 (203s)
+N-c5r2-s11 1750: loss 1.3617 val_nll 1.5070 (227s)
+N-c5r2-s11 2000: loss 1.3809 val_nll 1.5105 (250s)
+N-c5r2-s11 2250: loss 1.3670 val_nll 1.5009 (275s)
+N-c5r2-s11 2500: loss 1.3926 val_nll 1.4960 (298s)
+N-c5r2-s11 2750: loss 1.3562 val_nll 1.4931 (322s)
+N-c5r2-s11 3000: loss 1.3738 val_nll 1.5014 (346s)
+N-c5r2-s11 3250: loss 1.3740 val_nll 1.5016 (369s)
+N-c5r2-s11 3500: loss 1.3402 val_nll 1.4826 (393s)
+N-c5r2-s11 3750: loss 1.3774 val_nll 1.4836 (417s)
+N-c5r2-s11 4000: loss 1.3660 val_nll 1.4790 (440s)
+N-c5r2-s11 4250: loss 1.3526 val_nll 1.4899 (464s)
+N-c5r2-s11 4500: loss 1.3354 val_nll 1.4889 (488s)
+N-c5r2-s11 4750: loss 1.3296 val_nll 1.4840 (511s)
+N-c5r2-s11 5000: loss 1.3217 val_nll 1.4900 (535s)
+N-c5r2-s11 5250: loss 1.3670 val_nll 1.5002 (558s)
+N-c5r2-s11 5500: loss 1.3396 val_nll 1.4896 (582s)
+N-c5r2-s11 5750: loss 1.3608 val_nll 1.4933 (605s)
+N-c5r2-s11 6000: loss 1.3459 val_nll 1.4946 (629s)
+N-c5r2-s11 6250: loss 1.3538 val_nll 1.4817 (653s)
+N-c5r2-s11 6500: loss 1.3387 val_nll 1.5059 (677s)
+N-c5r2-s11 6750: loss 1.3284 val_nll 1.4828 (700s)
+N-c5r2-s11 7000: loss 1.3574 val_nll 1.4984 (724s)
+N-c5r2-s11 7250: loss 1.3440 val_nll 1.5002 (748s)
+N-c5r2-s11 7500: loss 1.3295 val_nll 1.4638 (772s)
+N-c5r2-s11 7750: loss 1.2956 val_nll 1.4659 (795s)
+N-c5r2-s11 8000: loss 1.2810 val_nll 1.4533 (819s)
+N-c5r2-s11 8250: loss 1.3019 val_nll 1.4446 (842s)
+N-c5r2-s11 8500: loss 1.2831 val_nll 1.4336 (866s)
+N-c5r2-s11 8750: loss 1.2365 val_nll 1.4249 (890s)
+N-c5r2-s11 9000: loss 1.2194 val_nll 1.4025 (914s)
+N-c5r2-s11 9250: loss 1.1954 val_nll 1.3998 (937s)
+N-c5r2-s11 9500: loss 1.1639 val_nll 1.3877 (951s)
+N-c5r2-s11 9750: loss 1.1365 val_nll 1.3662 (960s)
+N-c5r2-s11 10000: loss 1.0658 val_nll 1.3568 (966s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▇▇▇▇▇▇█████
+wandb:  grad_norm █▄▂▁▄▁▂▄▃▃▃▃▂▄▁▂▂▂▂▄▃▃▃▂▂▄▂▂▃▂▂▅▁▁▂▃▃▂▄█
+wandb:    lr_mult ▁███████████████████████▇▆▅▅▅▅▄▄▄▃▃▂▂▂▂▁
+wandb: total_loss █▅▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁
+wandb: train_loss █▃▃▂▃▂▂▂▃▂▂▂▃▂▂▂▂▃▂▂▃▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▁
+wandb:    val_nll █▆▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▅▄▄▄▄▄▃▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 965.94423
+wandb: final_val_nll 1.35677
+wandb:     grad_norm 1.40807
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.25264
+wandb:    train_loss 1.06578
+wandb:       val_nll 1.35677
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_154234-ofqxpwfc
+wandb: Find logs at: ./wandb/offline-run-20261120_154234-ofqxpwfc/logs

@@ -1,0 +1,67 @@
+N-p1c3r2k1-adapt-s12: params 941540 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_154234-0wh2q73w
+wandb: View this run in the terminal with `wandb leet`
+N-p1c3r2k1-adapt-s12 250: loss 1.5409 val_nll 1.6573 (87s)
+N-p1c3r2k1-adapt-s12 500: loss 1.4549 val_nll 1.5711 (109s)
+N-p1c3r2k1-adapt-s12 750: loss 1.4408 val_nll 1.5374 (132s)
+N-p1c3r2k1-adapt-s12 1000: loss 1.3970 val_nll 1.5183 (154s)
+N-p1c3r2k1-adapt-s12 1250: loss 1.3926 val_nll 1.5145 (176s)
+N-p1c3r2k1-adapt-s12 1500: loss 1.4107 val_nll 1.5096 (199s)
+N-p1c3r2k1-adapt-s12 1750: loss 1.4034 val_nll 1.4994 (221s)
+N-p1c3r2k1-adapt-s12 2000: loss 1.3751 val_nll 1.4982 (244s)
+N-p1c3r2k1-adapt-s12 2250: loss 1.3675 val_nll 1.5065 (267s)
+N-p1c3r2k1-adapt-s12 2500: loss 1.3618 val_nll 1.4994 (289s)
+N-p1c3r2k1-adapt-s12 2750: loss 1.3587 val_nll 1.4927 (312s)
+N-p1c3r2k1-adapt-s12 3000: loss 1.3579 val_nll 1.4971 (334s)
+N-p1c3r2k1-adapt-s12 3250: loss 1.3884 val_nll 1.4868 (357s)
+N-p1c3r2k1-adapt-s12 3500: loss 1.3911 val_nll 1.4846 (379s)
+N-p1c3r2k1-adapt-s12 3750: loss 1.4070 val_nll 1.4919 (402s)
+N-p1c3r2k1-adapt-s12 4000: loss 1.3719 val_nll 1.5064 (425s)
+N-p1c3r2k1-adapt-s12 4250: loss 1.3606 val_nll 1.5109 (447s)
+N-p1c3r2k1-adapt-s12 4500: loss 1.3621 val_nll 1.4974 (469s)
+N-p1c3r2k1-adapt-s12 4750: loss 1.3563 val_nll 1.4833 (492s)
+N-p1c3r2k1-adapt-s12 5000: loss 1.3762 val_nll 1.4875 (514s)
+N-p1c3r2k1-adapt-s12 5250: loss 1.3665 val_nll 1.4853 (537s)
+N-p1c3r2k1-adapt-s12 5500: loss 1.3512 val_nll 1.5014 (559s)
+N-p1c3r2k1-adapt-s12 5750: loss 1.3546 val_nll 1.4955 (582s)
+N-p1c3r2k1-adapt-s12 6000: loss 1.3650 val_nll 1.5016 (604s)
+N-p1c3r2k1-adapt-s12 6250: loss 1.3505 val_nll 1.4968 (627s)
+N-p1c3r2k1-adapt-s12 6500: loss 1.3543 val_nll 1.4959 (649s)
+N-p1c3r2k1-adapt-s12 6750: loss 1.3605 val_nll 1.4843 (671s)
+N-p1c3r2k1-adapt-s12 7000: loss 1.3664 val_nll 1.4979 (694s)
+N-p1c3r2k1-adapt-s12 7250: loss 1.3698 val_nll 1.4819 (716s)
+N-p1c3r2k1-adapt-s12 7500: loss 1.3370 val_nll 1.4743 (739s)
+N-p1c3r2k1-adapt-s12 7750: loss 1.3425 val_nll 1.4732 (761s)
+N-p1c3r2k1-adapt-s12 8000: loss 1.3058 val_nll 1.4544 (784s)
+N-p1c3r2k1-adapt-s12 8250: loss 1.3128 val_nll 1.4434 (806s)
+N-p1c3r2k1-adapt-s12 8500: loss 1.2810 val_nll 1.4307 (829s)
+N-p1c3r2k1-adapt-s12 8750: loss 1.2772 val_nll 1.4391 (851s)
+N-p1c3r2k1-adapt-s12 9000: loss 1.2407 val_nll 1.4280 (874s)
+N-p1c3r2k1-adapt-s12 9250: loss 1.2026 val_nll 1.4085 (897s)
+N-p1c3r2k1-adapt-s12 9500: loss 1.1875 val_nll 1.3918 (919s)
+N-p1c3r2k1-adapt-s12 9750: loss 1.1326 val_nll 1.3828 (941s)
+N-p1c3r2k1-adapt-s12 10000: loss 1.0725 val_nll 1.3755 (952s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▄▅▅▅▆▆▆▆▇▇▇▇██████
+wandb:  grad_norm █▁▂▁▁▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▂▁▂▃▂▂▃
+wandb:    lr_mult ▇█████████████████████████▆▆▆▅▃▃▃▃▃▂▂▂▂▁
+wandb: total_loss ██▅▄▄▄▄▃▃▃▄▃▃▃▃▃▃▄▃▃▄▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▁▁
+wandb: train_loss █▇▄▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▄▃▃▃▂▂▂▁
+wandb:    val_nll █▆▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▂▃▂▂▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 951.98728
+wandb: final_val_nll 1.37553
+wandb:     grad_norm 2.45782
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.25417
+wandb:    train_loss 1.07246
+wandb:       val_nll 1.37553
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_154234-0wh2q73w
+wandb: Find logs at: ./wandb/offline-run-20261120_154234-0wh2q73w/logs

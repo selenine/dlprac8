@@ -1,0 +1,67 @@
+L-LGrope-w32-s3801: params 912740 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_140845-gq50eubn
+wandb: View this run in the terminal with `wandb leet`
+L-LGrope-w32-s3801 250: loss 1.5261 val_nll 1.6124 (63s)
+L-LGrope-w32-s3801 500: loss 1.4303 val_nll 1.5398 (78s)
+L-LGrope-w32-s3801 750: loss 1.3652 val_nll 1.5113 (94s)
+L-LGrope-w32-s3801 1000: loss 1.4304 val_nll 1.4911 (109s)
+L-LGrope-w32-s3801 1250: loss 1.3752 val_nll 1.5021 (125s)
+L-LGrope-w32-s3801 1500: loss 1.3794 val_nll 1.4964 (140s)
+L-LGrope-w32-s3801 1750: loss 1.3935 val_nll 1.5069 (156s)
+L-LGrope-w32-s3801 2000: loss 1.3952 val_nll 1.5084 (171s)
+L-LGrope-w32-s3801 2250: loss 1.3690 val_nll 1.5147 (187s)
+L-LGrope-w32-s3801 2500: loss 1.3687 val_nll 1.4951 (203s)
+L-LGrope-w32-s3801 2750: loss 1.3708 val_nll 1.4981 (218s)
+L-LGrope-w32-s3801 3000: loss 1.3670 val_nll 1.4907 (234s)
+L-LGrope-w32-s3801 3250: loss 1.3692 val_nll 1.4773 (249s)
+L-LGrope-w32-s3801 3500: loss 1.3505 val_nll 1.4888 (265s)
+L-LGrope-w32-s3801 3750: loss 1.3667 val_nll 1.4885 (281s)
+L-LGrope-w32-s3801 4000: loss 1.3947 val_nll 1.5082 (296s)
+L-LGrope-w32-s3801 4250: loss 1.3623 val_nll 1.4874 (312s)
+L-LGrope-w32-s3801 4500: loss 1.3761 val_nll 1.4926 (327s)
+L-LGrope-w32-s3801 4750: loss 1.3627 val_nll 1.4777 (343s)
+L-LGrope-w32-s3801 5000: loss 1.3828 val_nll 1.5097 (358s)
+L-LGrope-w32-s3801 5250: loss 1.4024 val_nll 1.5063 (374s)
+L-LGrope-w32-s3801 5500: loss 1.3695 val_nll 1.4939 (390s)
+L-LGrope-w32-s3801 5750: loss 1.3533 val_nll 1.4993 (405s)
+L-LGrope-w32-s3801 6000: loss 1.3704 val_nll 1.4868 (421s)
+L-LGrope-w32-s3801 6250: loss 1.3511 val_nll 1.4861 (436s)
+L-LGrope-w32-s3801 6500: loss 1.3839 val_nll 1.5093 (452s)
+L-LGrope-w32-s3801 6750: loss 1.3497 val_nll 1.4808 (467s)
+L-LGrope-w32-s3801 7000: loss 1.3600 val_nll 1.5021 (483s)
+L-LGrope-w32-s3801 7250: loss 1.3685 val_nll 1.4828 (499s)
+L-LGrope-w32-s3801 7500: loss 1.3222 val_nll 1.4676 (514s)
+L-LGrope-w32-s3801 7750: loss 1.3205 val_nll 1.4652 (530s)
+L-LGrope-w32-s3801 8000: loss 1.2836 val_nll 1.4460 (545s)
+L-LGrope-w32-s3801 8250: loss 1.2831 val_nll 1.4468 (561s)
+L-LGrope-w32-s3801 8500: loss 1.2736 val_nll 1.4518 (576s)
+L-LGrope-w32-s3801 8750: loss 1.2713 val_nll 1.4275 (592s)
+L-LGrope-w32-s3801 9000: loss 1.2284 val_nll 1.4304 (608s)
+L-LGrope-w32-s3801 9250: loss 1.2194 val_nll 1.4050 (623s)
+L-LGrope-w32-s3801 9500: loss 1.2101 val_nll 1.3947 (639s)
+L-LGrope-w32-s3801 9750: loss 1.1567 val_nll 1.3852 (654s)
+L-LGrope-w32-s3801 10000: loss 1.0903 val_nll 1.3678 (662s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:  grad_norm ▁▅▇▄▄▄▅▅▄▄▃▃▄▃▃▄▄▄▃▅▃▃▄▄▃▄▃▄▃▄▅▄▄▄▄▅▄▅▅█
+wandb:    lr_mult ██████████████████████████████▇▇▆▆▆▃▃▃▂▁
+wandb: total_loss █▆▇▅▇▆▆▆▇▆▆▇▆▆▆▆▇▅▅▆▅▆▅▆▆▆▅▆▅▅▆▅▅▅▃▃▂▃▂▁
+wandb: train_loss █▇▆▅▅▅▅▅▄▅▅▅▅▅▅▄▅▅▅▅▅▆▅▅▄▅▅▄▅▄▄▄▄▄▃▃▃▂▂▁
+wandb:    val_nll █▆▅▅▅▅▅▅▅▅▅▅▄▄▄▅▄▅▄▅▅▅▅▄▄▅▄▅▄▄▄▃▃▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 661.50495
+wandb: final_val_nll 1.36782
+wandb:     grad_norm 1.35954
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.28716
+wandb:    train_loss 1.09028
+wandb:       val_nll 1.36782
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_140845-gq50eubn
+wandb: Find logs at: ./wandb/offline-run-20261120_140845-gq50eubn/logs

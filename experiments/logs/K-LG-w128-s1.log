@@ -43,3 +43,33 @@ K-LG-w128-s1 7750: loss 1.3453 val_nll 1.4796 (533s)
 K-LG-w128-s1 8000: loss 1.3203 val_nll 1.4785 (549s)
 K-LG-w128-s1 8250: loss 1.3294 val_nll 1.4703 (565s)
 K-LG-w128-s1 8500: loss 1.2921 val_nll 1.4458 (581s)
+K-LG-w128-s1 8750: loss 1.2940 val_nll 1.4297 (596s)
+K-LG-w128-s1 9000: loss 1.2726 val_nll 1.4351 (612s)
+K-LG-w128-s1 9250: loss 1.2344 val_nll 1.4158 (628s)
+K-LG-w128-s1 9500: loss 1.2161 val_nll 1.4071 (644s)
+K-LG-w128-s1 9750: loss 1.1620 val_nll 1.3810 (660s)
+K-LG-w128-s1 10000: loss 1.1159 val_nll 1.3699 (676s)
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇████████
+wandb:  grad_norm ▂▅▃▅▂▂▃▄▃▄▃▄▁▃▃▁▃▂█▃▂▅▄▁▂▃▃▂█▂▃▂▃▄▂▂▂▄▆▇
+wandb:    lr_mult ▁█████████████████████████▇▆▆▅▅▄▄▄▄▃▂▂▁▁
+wandb: total_loss █▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▂▁▂▁▁▁▁
+wandb: train_loss █▆▆▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▆▅▄▅▅▅▅▅▅▆▄▄▄▄▄▄▃▃▃▂▁
+wandb:    val_nll █▆▆▅▅▅▅▅▅▅▄▄▄▄▅▅▄▅▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 675.11135
+wandb: final_val_nll 1.36985
+wandb:     grad_norm 1.30606
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.33959
+wandb:    train_loss 1.11587
+wandb:       val_nll 1.36985
+wandb: 
+wandb: 🚀 View run K-LG-w128-s1 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/x5tj89we
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_224345-x5tj89we/logs

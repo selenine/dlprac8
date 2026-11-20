@@ -1,0 +1,67 @@
+N-p1c3r2k1-add-s14: params 912740 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_154234-dxi6v1pb
+wandb: View this run in the terminal with `wandb leet`
+N-p1c3r2k1-add-s14 250: loss 1.5488 val_nll 1.6447 (84s)
+N-p1c3r2k1-add-s14 500: loss 1.4210 val_nll 1.5567 (106s)
+N-p1c3r2k1-add-s14 750: loss 1.4203 val_nll 1.5317 (127s)
+N-p1c3r2k1-add-s14 1000: loss 1.3767 val_nll 1.5178 (149s)
+N-p1c3r2k1-add-s14 1250: loss 1.3929 val_nll 1.5116 (171s)
+N-p1c3r2k1-add-s14 1500: loss 1.3989 val_nll 1.5165 (194s)
+N-p1c3r2k1-add-s14 1750: loss 1.3339 val_nll 1.5004 (216s)
+N-p1c3r2k1-add-s14 2000: loss 1.3409 val_nll 1.5131 (238s)
+N-p1c3r2k1-add-s14 2250: loss 1.3591 val_nll 1.4969 (260s)
+N-p1c3r2k1-add-s14 2500: loss 1.3291 val_nll 1.4989 (282s)
+N-p1c3r2k1-add-s14 2750: loss 1.3986 val_nll 1.5030 (304s)
+N-p1c3r2k1-add-s14 3000: loss 1.3545 val_nll 1.5086 (326s)
+N-p1c3r2k1-add-s14 3250: loss 1.3918 val_nll 1.4847 (349s)
+N-p1c3r2k1-add-s14 3500: loss 1.3812 val_nll 1.4942 (371s)
+N-p1c3r2k1-add-s14 3750: loss 1.3776 val_nll 1.4891 (393s)
+N-p1c3r2k1-add-s14 4000: loss 1.2989 val_nll 1.4941 (415s)
+N-p1c3r2k1-add-s14 4250: loss 1.3561 val_nll 1.4849 (437s)
+N-p1c3r2k1-add-s14 4500: loss 1.3364 val_nll 1.4992 (459s)
+N-p1c3r2k1-add-s14 4750: loss 1.3536 val_nll 1.5022 (481s)
+N-p1c3r2k1-add-s14 5000: loss 1.3263 val_nll 1.4979 (503s)
+N-p1c3r2k1-add-s14 5250: loss 1.3761 val_nll 1.4955 (525s)
+N-p1c3r2k1-add-s14 5500: loss 1.3598 val_nll 1.4967 (547s)
+N-p1c3r2k1-add-s14 5750: loss 1.3623 val_nll 1.5078 (569s)
+N-p1c3r2k1-add-s14 6000: loss 1.3308 val_nll 1.4897 (591s)
+N-p1c3r2k1-add-s14 6250: loss 1.3527 val_nll 1.4994 (613s)
+N-p1c3r2k1-add-s14 6500: loss 1.3417 val_nll 1.4935 (635s)
+N-p1c3r2k1-add-s14 6750: loss 1.3376 val_nll 1.4990 (657s)
+N-p1c3r2k1-add-s14 7000: loss 1.3294 val_nll 1.4852 (679s)
+N-p1c3r2k1-add-s14 7250: loss 1.3015 val_nll 1.4773 (701s)
+N-p1c3r2k1-add-s14 7500: loss 1.3120 val_nll 1.4808 (723s)
+N-p1c3r2k1-add-s14 7750: loss 1.3208 val_nll 1.4646 (745s)
+N-p1c3r2k1-add-s14 8000: loss 1.3475 val_nll 1.4487 (767s)
+N-p1c3r2k1-add-s14 8250: loss 1.2982 val_nll 1.4410 (789s)
+N-p1c3r2k1-add-s14 8500: loss 1.2699 val_nll 1.4525 (811s)
+N-p1c3r2k1-add-s14 8750: loss 1.2492 val_nll 1.4372 (833s)
+N-p1c3r2k1-add-s14 9000: loss 1.2045 val_nll 1.4077 (856s)
+N-p1c3r2k1-add-s14 9250: loss 1.1768 val_nll 1.4032 (878s)
+N-p1c3r2k1-add-s14 9500: loss 1.1848 val_nll 1.3853 (900s)
+N-p1c3r2k1-add-s14 9750: loss 1.1287 val_nll 1.3771 (921s)
+N-p1c3r2k1-add-s14 10000: loss 1.0738 val_nll 1.3540 (942s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▂▄▄▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇██
+wandb:  grad_norm ▄▃▄▂▃▃▃▄▃▂▁▂▃▃▂▅▅▅▇▂▁▁▂▂▅▄▁▃▅▅▁▄▂▁▂▂▂▃▄█
+wandb:    lr_mult ▃▇▇█████████████████████████████▇▇▅▄▃▃▃▁
+wandb: total_loss █▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁
+wandb: train_loss █▇███▇▇▇▇▇█▇▇▇▇▇███▇▇█▇██▇▇▇▇▇▆▅▅▆▅▅▄▃▃▁
+wandb:    val_nll █▆▅▅▅▅▅▅▄▄▅▅▄▄▄▄▄▄▅▄▄▄▅▄▅▄▄▄▄▄▄▃▃▃▃▂▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 942.00431
+wandb: final_val_nll 1.35398
+wandb:     grad_norm 1.36739
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.26965
+wandb:    train_loss 1.07383
+wandb:       val_nll 1.35398
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_154234-dxi6v1pb
+wandb: Find logs at: ./wandb/offline-run-20261120_154234-dxi6v1pb/logs

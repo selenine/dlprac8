@@ -1,0 +1,67 @@
+M-bigram512-s3801: params 974180 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_152127-pfi7zqpf
+wandb: View this run in the terminal with `wandb leet`
+M-bigram512-s3801 250: loss 1.4700 val_nll 1.5981 (43s)
+M-bigram512-s3801 500: loss 1.3690 val_nll 1.5355 (57s)
+M-bigram512-s3801 750: loss 1.3225 val_nll 1.5147 (73s)
+M-bigram512-s3801 1000: loss 1.3832 val_nll 1.4889 (88s)
+M-bigram512-s3801 1250: loss 1.3352 val_nll 1.4914 (104s)
+M-bigram512-s3801 1500: loss 1.3393 val_nll 1.4925 (120s)
+M-bigram512-s3801 1750: loss 1.3655 val_nll 1.5016 (135s)
+M-bigram512-s3801 2000: loss 1.3569 val_nll 1.5123 (151s)
+M-bigram512-s3801 2250: loss 1.3241 val_nll 1.5025 (166s)
+M-bigram512-s3801 2500: loss 1.3298 val_nll 1.4899 (182s)
+M-bigram512-s3801 2750: loss 1.3377 val_nll 1.4882 (198s)
+M-bigram512-s3801 3000: loss 1.3360 val_nll 1.4919 (213s)
+M-bigram512-s3801 3250: loss 1.3347 val_nll 1.4973 (228s)
+M-bigram512-s3801 3500: loss 1.3064 val_nll 1.5016 (243s)
+M-bigram512-s3801 3750: loss 1.3229 val_nll 1.4783 (258s)
+M-bigram512-s3801 4000: loss 1.3544 val_nll 1.5170 (274s)
+M-bigram512-s3801 4250: loss 1.3209 val_nll 1.4947 (290s)
+M-bigram512-s3801 4500: loss 1.3463 val_nll 1.4935 (305s)
+M-bigram512-s3801 4750: loss 1.3320 val_nll 1.4899 (321s)
+M-bigram512-s3801 5000: loss 1.3464 val_nll 1.4923 (336s)
+M-bigram512-s3801 5250: loss 1.3601 val_nll 1.5008 (352s)
+M-bigram512-s3801 5500: loss 1.3359 val_nll 1.5001 (367s)
+M-bigram512-s3801 5750: loss 1.3283 val_nll 1.4927 (382s)
+M-bigram512-s3801 6000: loss 1.3224 val_nll 1.4916 (398s)
+M-bigram512-s3801 6250: loss 1.3053 val_nll 1.4844 (414s)
+M-bigram512-s3801 6500: loss 1.3276 val_nll 1.4977 (429s)
+M-bigram512-s3801 6750: loss 1.3154 val_nll 1.4767 (445s)
+M-bigram512-s3801 7000: loss 1.3171 val_nll 1.5053 (460s)
+M-bigram512-s3801 7250: loss 1.3331 val_nll 1.4899 (476s)
+M-bigram512-s3801 7500: loss 1.2876 val_nll 1.4844 (491s)
+M-bigram512-s3801 7750: loss 1.2829 val_nll 1.4746 (506s)
+M-bigram512-s3801 8000: loss 1.2482 val_nll 1.4580 (521s)
+M-bigram512-s3801 8250: loss 1.2417 val_nll 1.4571 (536s)
+M-bigram512-s3801 8500: loss 1.2391 val_nll 1.4415 (550s)
+M-bigram512-s3801 8750: loss 1.2188 val_nll 1.4452 (563s)
+M-bigram512-s3801 9000: loss 1.1842 val_nll 1.4316 (575s)
+M-bigram512-s3801 9250: loss 1.1722 val_nll 1.4168 (588s)
+M-bigram512-s3801 9500: loss 1.1627 val_nll 1.4097 (601s)
+M-bigram512-s3801 9750: loss 1.1082 val_nll 1.4074 (614s)
+M-bigram512-s3801 10000: loss 1.0336 val_nll 1.4013 (624s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▆▆▆▆▇▇▇▇▇▇▇▇▇▇█████
+wandb:  grad_norm ▅▃▂▅▂▃▁▅▂▂▂▄▃▂▁▃▂▁▁▃▆▁▂▃▂▁▂▅▃▄▃▃▂▄▂▃▃▃▅█
+wandb:    lr_mult ▆███████████████████████████▇▇▅▅▄▄▃▂▂▂▂▁
+wandb: total_loss ███▇▇▆▆▇▇▇▆▆▆▆▆▇▆▆▆▆▅▆▆▅▆▆▆▅▆▆▅▅▅▄▄▃▃▂▁▁
+wandb: train_loss █▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁
+wandb:    val_nll █▆▅▄▄▄▅▅▅▄▄▄▄▅▄▅▄▄▄▄▅▅▄▄▄▄▄▅▄▄▄▃▃▂▃▂▂▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 623.75099
+wandb: final_val_nll 1.40132
+wandb:     grad_norm 1.33945
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.19884
+wandb:    train_loss 1.03364
+wandb:       val_nll 1.40132
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_152127-pfi7zqpf
+wandb: Find logs at: ./wandb/offline-run-20261120_152127-pfi7zqpf/logs

@@ -1,0 +1,75 @@
+K-allnope-s1: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /workspace/dlprac8/wandb/run-20261119_225508-jg0c7xmn
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run K-allnope-s1
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/jg0c7xmn
+K-allnope-s1 250: loss 2.2455 val_nll 2.3078 (15s)
+K-allnope-s1 500: loss 1.9199 val_nll 1.9346 (20s)
+K-allnope-s1 750: loss 1.8471 val_nll 1.8888 (26s)
+K-allnope-s1 1000: loss 1.7928 val_nll 1.8298 (31s)
+K-allnope-s1 1250: loss 1.7589 val_nll 1.7929 (37s)
+K-allnope-s1 1500: loss 1.7117 val_nll 1.7917 (42s)
+K-allnope-s1 1750: loss 1.7248 val_nll 1.7804 (48s)
+K-allnope-s1 2000: loss 1.7284 val_nll 1.7508 (53s)
+K-allnope-s1 2250: loss 1.7092 val_nll 1.7611 (59s)
+K-allnope-s1 2500: loss 1.6984 val_nll 1.7729 (64s)
+K-allnope-s1 2750: loss 1.7160 val_nll 1.7561 (70s)
+K-allnope-s1 3000: loss 1.6914 val_nll 1.7640 (75s)
+K-allnope-s1 3250: loss 1.7295 val_nll 1.7408 (81s)
+K-allnope-s1 3500: loss 1.7099 val_nll 1.7395 (86s)
+K-allnope-s1 3750: loss 1.6812 val_nll 1.7789 (91s)
+K-allnope-s1 4000: loss 1.6979 val_nll 1.7217 (97s)
+K-allnope-s1 4250: loss 1.6953 val_nll 1.7197 (102s)
+K-allnope-s1 4500: loss 1.6922 val_nll 1.7347 (108s)
+K-allnope-s1 4750: loss 1.6644 val_nll 1.7124 (113s)
+K-allnope-s1 5000: loss 1.6803 val_nll 1.7296 (119s)
+K-allnope-s1 5250: loss 1.6578 val_nll 1.7184 (124s)
+K-allnope-s1 5500: loss 1.6276 val_nll 1.7034 (130s)
+K-allnope-s1 5750: loss 1.6603 val_nll 1.7049 (135s)
+K-allnope-s1 6000: loss 1.6618 val_nll 1.7170 (141s)
+K-allnope-s1 6250: loss 1.6444 val_nll 1.7031 (146s)
+K-allnope-s1 6500: loss 1.6607 val_nll 1.7199 (152s)
+K-allnope-s1 6750: loss 1.6585 val_nll 1.7249 (157s)
+K-allnope-s1 7000: loss 1.6471 val_nll 1.6963 (163s)
+K-allnope-s1 7250: loss 1.6161 val_nll 1.6897 (168s)
+K-allnope-s1 7500: loss 1.6076 val_nll 1.6819 (171s)
+K-allnope-s1 7750: loss 1.5805 val_nll 1.6438 (175s)
+K-allnope-s1 8000: loss 1.5443 val_nll 1.6186 (178s)
+K-allnope-s1 8250: loss 1.5592 val_nll 1.6278 (182s)
+K-allnope-s1 8500: loss 1.4956 val_nll 1.5785 (186s)
+K-allnope-s1 8750: loss 1.4845 val_nll 1.5692 (189s)
+K-allnope-s1 9000: loss 1.4568 val_nll 1.5457 (193s)
+K-allnope-s1 9250: loss 1.4119 val_nll 1.5230 (196s)
+K-allnope-s1 9500: loss 1.3994 val_nll 1.4979 (200s)
+K-allnope-s1 9750: loss 1.3349 val_nll 1.4714 (203s)
+K-allnope-s1 10000: loss 1.3213 val_nll 1.4396 (207s)
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 945-1039, summary, console lines 36-39
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▁▂▂▃▃▃▃▃▃▃▃▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇█████
+wandb:  grad_norm ▂▁▅▆▇▆▄█▅▃▅▆▄▇▃▅▅▄▄▅▅▇▇▄▃▄▄▇▃▃▂▄▆▃▄▄▄▆▅▅
+wandb:    lr_mult ██████████████████████████████████▅▅▄▄▂▁
+wandb: total_loss █▇▆▅▅▅▅▅▅▅▄▅▅▄▅▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▄▄▃▃▂▂▁▁▁▁
+wandb: train_loss █▆▆▆▅▄▄▄▄▄▃▃▃▃▃▃▃▃▄▃▃▃▄▃▃▃▃▃▃▃▃▃▂▂▂▂▁▁▁▁
+wandb:    val_nll █▅▅▄▄▄▄▄▄▄▄▄▃▃▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▃▂▂▂▂▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 206.64263
+wandb: final_val_nll 1.4396
+wandb:     grad_norm 2.19147
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.70562
+wandb:    train_loss 1.32129
+wandb:       val_nll 1.4396
+wandb: 
+wandb: 🚀 View run K-allnope-s1 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/jg0c7xmn
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261119_225508-jg0c7xmn/logs

@@ -47,6 +47,10 @@ class Cfg:
     res_v: str = "identity"      # identity | proj
     res_gate: str = "head"       # head | channel
     tie: bool = True
+    value_embed: int = 0         # value-embedding tables (U-net paired: table j used by block j and block n-1-j)
+    smear: bool = False          # gated add of previous token's embedding (1-token look-back)
+    bigram: int = 0              # hashed (prev, cur) byte-pair embedding buckets, 0 disables
+    unet: bool = False           # learned-scalar skips from first half of blocks to mirrored second half
     dropout: float = 0.0
     attn_dropout: float = 0.0
     layer_drop: float = 0.0      # stochastic depth per sublayer (add residual only)
@@ -73,6 +77,8 @@ class Cfg:
     eval_every: int = 500
     log_every: int = 10
     compile: bool = True
+    compile_mode: str = "default"  # torch.compile mode for the loss fn: default | reduce-overhead | max-autotune-no-cudagraphs
+    compile_opt: bool = False      # compile the Newton-Schulz orthogonalisation in Muon
     project: str = "dlprac8"
 
 
@@ -133,11 +139,13 @@ class Attention(nn.Module):
         shared = torch.ones(*p.shape[:-1], c.shared_heads, device=p.device)
         return torch.cat([shared, gate], -1)
 
-    def forward(self, x):
+    def forward(self, x, ve=None):
         B, T, _ = x.shape
         H, G, hd = self.H, self.G, self.hd
         q = self.q(x).view(B, T, H, hd).transpose(1, 2)
         k, v = self.kv(x).view(B, T, 2, G, hd).permute(2, 0, 3, 1, 4)
+        if ve is not None:
+            v = v + ve.view(B, T, G, hd).transpose(1, 2)
         if self.c.qk_norm:
             q, k = F.rms_norm(q, (hd,)) * self.qg, F.rms_norm(k, (hd,)) * self.kg
         if self.rope:
@@ -233,8 +241,8 @@ class Block(nn.Module):
         if c.residual == "attnres":
             self.qa, self.qm = nn.Parameter(torch.zeros(c.width)), nn.Parameter(torch.zeros(c.width))
 
-    def sub_attn(self, h):
-        return self.drop(self.attn(self.n1(h)))
+    def sub_attn(self, h, ve=None):
+        return self.drop(self.attn(self.n1(h), ve))
 
     def sub_mlp(self, h):
         return self.drop(self.mlp(self.n2(h)))
@@ -264,9 +272,20 @@ class Model(nn.Module):
             self.w0 = DepthGDN2(c)
         if c.residual == "attnres":
             self.qf = nn.Parameter(torch.zeros(c.width))
+        kvd = (c.kv_heads or c.heads) * (c.head_dim or c.width // c.heads)
+        self.value_embed = nn.ModuleList(nn.Embedding(256, kvd) for _ in range(c.value_embed))
+        if c.smear:
+            self.smear_gate = nn.Linear(c.width, 1, bias=False)
+            self.smear_lambda = nn.Parameter(torch.zeros(1))
+        if c.bigram:
+            self.bigram_embed = nn.Embedding(c.bigram, c.width)
+        if c.unet:
+            self.unet_lambda = nn.Parameter(torch.zeros(len(self.order) // 2))
         self.mtp = nn.ModuleList(nn.Linear(c.width, c.width, bias=False) for _ in range(c.mtp))
         self.mtp_norm = nn.ModuleList(nn.RMSNorm(c.width) for _ in range(c.mtp))
         self.apply(self._init)
+        if c.bigram:
+            nn.init.zeros_(self.bigram_embed.weight)
 
     def _init(self, m):
         if isinstance(m, nn.Linear):
@@ -299,10 +318,29 @@ class Model(nn.Module):
         x = self.token(tokens)
         if self.position is not None:
             x = x + self.position(torch.arange(tokens.size(1), device=tokens.device))
+        if c.bigram:
+            prev = F.pad(tokens[:, :-1], (1, 0))
+            x = x + self.bigram_embed((prev * 1031 + tokens * 7) % c.bigram)
+        if c.smear:
+            xp = F.pad(x[:, :-1], (0, 0, 1, 0))
+            x = x + self.smear_lambda * torch.sigmoid(self.smear_gate(x)) * xp
+        L = len(self.order)
+        ves = [None] * L
+        for j, emb in enumerate(self.value_embed):
+            ve = emb(tokens)
+            ves[j] = ve
+            if L - 1 - j != j:
+                ves[L - 1 - j] = ve
         core_start = c.prelude
         if c.residual == "add":
             h, e = x, None
+            skips = []
             for i, bi in enumerate(self.order):
+                if c.unet:
+                    if i < L // 2:
+                        skips.append(h)
+                    elif i >= L - L // 2:
+                        h = h + self.unet_lambda[L - 1 - i] * skips[L - 1 - i]
                 if bi == core_start and i >= c.prelude and c.repeats > 1 and c.inject != "none":
                     if e is None:
                         e = h
@@ -311,19 +349,19 @@ class Model(nn.Module):
                     else:
                         h = self.adapter(torch.cat([h, e], -1))
                 blk = self.blocks[bi]
-                h = h + self.skip(blk.sub_attn(h))
+                h = h + self.skip(blk.sub_attn(h, ves[i]))
                 h = h + self.skip(blk.sub_mlp(h))
         elif c.residual == "gdn2":
             S, h = self.w0(None, x)
-            for bi in self.order:
+            for i, bi in enumerate(self.order):
                 blk = self.blocks[bi]
-                S, h = blk.wa(S, blk.sub_attn(h))
+                S, h = blk.wa(S, blk.sub_attn(h, ves[i]))
                 S, h = blk.wm(S, blk.sub_mlp(h))
         else:  # attnres
             vals = [x]
-            for bi in self.order:
+            for i, bi in enumerate(self.order):
                 blk = self.blocks[bi]
-                vals.append(blk.sub_attn(attnres_mix(blk.qa, vals)))
+                vals.append(blk.sub_attn(attnres_mix(blk.qa, vals), ves[i]))
                 vals.append(blk.sub_mlp(attnres_mix(blk.qm, vals)))
             h = attnres_mix(self.qf, vals)
         return self.norm(h)
@@ -376,7 +414,8 @@ class Muon(torch.optim.Optimizer):
 def optimisers(model, c):
     mat, other = [], []
     for n, p in model.named_parameters():
-        (mat if p.ndim == 2 and "token" not in n and "position" not in n and n != "head.weight" else other).append(p)
+        emb = any(k in n for k in ("token", "position", "embed", "smear"))
+        (mat if p.ndim == 2 and not emb and n != "head.weight" else other).append(p)
     if c.opt == "adamw":
         decay = [p for p in mat]
         return [torch.optim.AdamW([dict(params=decay, weight_decay=c.wd), dict(params=other, weight_decay=0.0)],
@@ -477,7 +516,10 @@ def train(c, name):
             total = total + c.balance * model.aux_loss()
         return total, loss
 
-    step_fn = torch.compile(loss_fn) if c.compile else loss_fn
+    step_fn = torch.compile(loss_fn, mode=c.compile_mode) if c.compile else loss_fn
+    if c.compile_opt:
+        global newton_schulz
+        newton_schulz = torch.compile(newton_schulz, dynamic=False)
     gen = torch.Generator(device=device).manual_seed(c.seed)
     best, t0 = None, time.time()
     for step in range(c.steps):

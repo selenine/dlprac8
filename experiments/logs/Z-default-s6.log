@@ -1,0 +1,67 @@
+Z-default-s6: params 912740 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_153227-45lhw7mz
+wandb: View this run in the terminal with `wandb leet`
+Z-default-s6 250: loss 1.5504 val_nll 1.6190 (18s)
+Z-default-s6 500: loss 1.4378 val_nll 1.5545 (34s)
+Z-default-s6 750: loss 1.4060 val_nll 1.5186 (50s)
+Z-default-s6 1000: loss 1.4360 val_nll 1.5117 (67s)
+Z-default-s6 1250: loss 1.3899 val_nll 1.5176 (83s)
+Z-default-s6 1500: loss 1.3542 val_nll 1.5101 (99s)
+Z-default-s6 1750: loss 1.3898 val_nll 1.5059 (115s)
+Z-default-s6 2000: loss 1.3261 val_nll 1.5148 (131s)
+Z-default-s6 2250: loss 1.4027 val_nll 1.5018 (147s)
+Z-default-s6 2500: loss 1.4121 val_nll 1.4902 (164s)
+Z-default-s6 2750: loss 1.3626 val_nll 1.5121 (180s)
+Z-default-s6 3000: loss 1.3700 val_nll 1.4863 (196s)
+Z-default-s6 3250: loss 1.3972 val_nll 1.4963 (212s)
+Z-default-s6 3500: loss 1.3900 val_nll 1.4932 (228s)
+Z-default-s6 3750: loss 1.3505 val_nll 1.4862 (244s)
+Z-default-s6 4000: loss 1.3710 val_nll 1.4917 (261s)
+Z-default-s6 4250: loss 1.3742 val_nll 1.5085 (277s)
+Z-default-s6 4500: loss 1.3381 val_nll 1.4950 (293s)
+Z-default-s6 4750: loss 1.3602 val_nll 1.4950 (309s)
+Z-default-s6 5000: loss 1.3966 val_nll 1.4824 (326s)
+Z-default-s6 5250: loss 1.3390 val_nll 1.4944 (342s)
+Z-default-s6 5500: loss 1.3766 val_nll 1.4691 (358s)
+Z-default-s6 5750: loss 1.3860 val_nll 1.4792 (374s)
+Z-default-s6 6000: loss 1.3366 val_nll 1.5216 (391s)
+Z-default-s6 6250: loss 1.3975 val_nll 1.4987 (407s)
+Z-default-s6 6500: loss 1.3507 val_nll 1.4816 (423s)
+Z-default-s6 6750: loss 1.3583 val_nll 1.4840 (440s)
+Z-default-s6 7000: loss 1.3489 val_nll 1.5291 (456s)
+Z-default-s6 7250: loss 1.3726 val_nll 1.4758 (472s)
+Z-default-s6 7500: loss 1.3399 val_nll 1.4617 (488s)
+Z-default-s6 7750: loss 1.3129 val_nll 1.4606 (504s)
+Z-default-s6 8000: loss 1.3275 val_nll 1.4592 (518s)
+Z-default-s6 8250: loss 1.2999 val_nll 1.4583 (526s)
+Z-default-s6 8500: loss 1.3173 val_nll 1.4333 (533s)
+Z-default-s6 8750: loss 1.2511 val_nll 1.4354 (541s)
+Z-default-s6 9000: loss 1.2704 val_nll 1.4017 (548s)
+Z-default-s6 9250: loss 1.2155 val_nll 1.3983 (555s)
+Z-default-s6 9500: loss 1.2077 val_nll 1.3850 (563s)
+Z-default-s6 9750: loss 1.1377 val_nll 1.3705 (570s)
+Z-default-s6 10000: loss 1.1094 val_nll 1.3530 (575s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:  grad_norm ▃█▅▅▅▄▃▂▄▂▂▄▃▄▄▃▃▂▄▂▄▁▅▃▃▂▁▂▃▂▃▂▂▄▂▇▆▆▅▇
+wandb:    lr_mult ▅████████████████████████████▇▇▆▆▆▅▄▄▂▂▁
+wandb: total_loss ██▇▆▅▆▆▆▅▆▅▅▆▆▆▆▆▆▅▆▅▆▅▆▅▅▅▆▆▄▅▅▄▅▅▅▄▄▃▁
+wandb: train_loss █▄▃▄▃▄▃▃▃▃▂▂▃▃▄▂▃▃▃▂▂▂▂▂▂▂▁▂▂▃▂▂▃▂▁▂▂▁▂▁
+wandb:    val_nll █▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▅▄▄▅▅▄▄▆▄▄▄▄▄▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 574.79625
+wandb: final_val_nll 1.35303
+wandb:     grad_norm 1.29132
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.33122
+wandb:    train_loss 1.10938
+wandb:       val_nll 1.35303
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_153227-45lhw7mz
+wandb: Find logs at: ./wandb/offline-run-20261120_153227-45lhw7mz/logs

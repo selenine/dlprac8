@@ -1,0 +1,67 @@
+M-unet-s1: params 912742 buffers 0
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/wandb/offline-run-20261120_152127-bh6blbfa
+wandb: View this run in the terminal with `wandb leet`
+M-unet-s1 250: loss 1.5679 val_nll 1.6525 (53s)
+M-unet-s1 500: loss 1.4495 val_nll 1.5530 (68s)
+M-unet-s1 750: loss 1.4099 val_nll 1.5454 (84s)
+M-unet-s1 1000: loss 1.3984 val_nll 1.5392 (99s)
+M-unet-s1 1250: loss 1.3787 val_nll 1.5110 (114s)
+M-unet-s1 1500: loss 1.3597 val_nll 1.5034 (130s)
+M-unet-s1 1750: loss 1.3908 val_nll 1.5061 (145s)
+M-unet-s1 2000: loss 1.3900 val_nll 1.4990 (160s)
+M-unet-s1 2250: loss 1.3667 val_nll 1.5078 (176s)
+M-unet-s1 2500: loss 1.3607 val_nll 1.5141 (191s)
+M-unet-s1 2750: loss 1.3427 val_nll 1.4943 (207s)
+M-unet-s1 3000: loss 1.3762 val_nll 1.5223 (222s)
+M-unet-s1 3250: loss 1.3823 val_nll 1.4797 (237s)
+M-unet-s1 3500: loss 1.3826 val_nll 1.4890 (252s)
+M-unet-s1 3750: loss 1.3722 val_nll 1.5165 (267s)
+M-unet-s1 4000: loss 1.3498 val_nll 1.4943 (282s)
+M-unet-s1 4250: loss 1.3779 val_nll 1.4913 (298s)
+M-unet-s1 4500: loss 1.3665 val_nll 1.4919 (313s)
+M-unet-s1 4750: loss 1.3558 val_nll 1.4767 (328s)
+M-unet-s1 5000: loss 1.3596 val_nll 1.4839 (343s)
+M-unet-s1 5250: loss 1.3574 val_nll 1.4932 (359s)
+M-unet-s1 5500: loss 1.3469 val_nll 1.4849 (374s)
+M-unet-s1 5750: loss 1.3591 val_nll 1.4770 (389s)
+M-unet-s1 6000: loss 1.3652 val_nll 1.4846 (404s)
+M-unet-s1 6250: loss 1.3783 val_nll 1.4821 (419s)
+M-unet-s1 6500: loss 1.3600 val_nll 1.5013 (435s)
+M-unet-s1 6750: loss 1.3694 val_nll 1.5060 (450s)
+M-unet-s1 7000: loss 1.3517 val_nll 1.4757 (465s)
+M-unet-s1 7250: loss 1.3597 val_nll 1.4931 (481s)
+M-unet-s1 7500: loss 1.3289 val_nll 1.4788 (495s)
+M-unet-s1 7750: loss 1.3346 val_nll 1.4592 (510s)
+M-unet-s1 8000: loss 1.3060 val_nll 1.4587 (525s)
+M-unet-s1 8250: loss 1.3208 val_nll 1.4562 (539s)
+M-unet-s1 8500: loss 1.2825 val_nll 1.4335 (553s)
+M-unet-s1 8750: loss 1.2775 val_nll 1.4135 (565s)
+M-unet-s1 9000: loss 1.2561 val_nll 1.4188 (578s)
+M-unet-s1 9250: loss 1.2250 val_nll 1.4057 (590s)
+M-unet-s1 9500: loss 1.1918 val_nll 1.3887 (603s)
+M-unet-s1 9750: loss 1.1321 val_nll 1.3749 (616s)
+M-unet-s1 10000: loss 1.0853 val_nll 1.3602 (624s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇█████
+wandb:  grad_norm ▅▄▃▂▃▂▁▁▁▂▂▂▂▃▅▃▃▂▃▁▂▂▃▂▆▁▁▃▃▂▂▃▃▃▄▅▇▆▆█
+wandb:    lr_mult ▁▄▄███████████████████████████▇▇▇▆▅▄▃▃▃▂
+wandb: total_loss █▇▆▆▅▅▅▅▅▅▅▅▅▄▅▅▄▅▅▅▆▅▅▅▅▄▅▅▅▄▅▄▄▃▃▃▃▃▂▁
+wandb: train_loss ███▇▆▆▅▆▅▅▅▅▅▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▄▄▄▄▃▃▂▂▁
+wandb:    val_nll █▆▅▅▅▄▄▄▅▅▄▅▄▄▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▂▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 623.94518
+wandb: final_val_nll 1.36022
+wandb:     grad_norm 1.42353
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.28707
+wandb:    train_loss 1.08527
+wandb:       val_nll 1.36022
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_152127-bh6blbfa
+wandb: Find logs at: ./wandb/offline-run-20261120_152127-bh6blbfa/logs
