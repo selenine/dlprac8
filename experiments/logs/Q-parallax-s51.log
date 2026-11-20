@@ -1,0 +1,81 @@
+Q-parallax-s51: params 984890 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run ks2qng9w
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_180753-ks2qng9w
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run Q-parallax-s51
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/ks2qng9w
+Q-parallax-s51 250: loss 1.5367 val_nll 1.6474 (143s)
+Q-parallax-s51 500: loss 1.5312 val_nll 1.6026 (165s)
+Q-parallax-s51 750: loss 1.4017 val_nll 1.5675 (187s)
+Q-parallax-s51 1000: loss 1.4712 val_nll 1.6086 (209s)
+Q-parallax-s51 1250: loss 1.4489 val_nll 1.5630 (231s)
+Q-parallax-s51 1500: loss 1.4092 val_nll 1.5670 (252s)
+Q-parallax-s51 1750: loss 1.3977 val_nll 1.5429 (274s)
+Q-parallax-s51 2000: loss 1.3918 val_nll 1.5276 (296s)
+Q-parallax-s51 2250: loss 1.4031 val_nll 1.5263 (318s)
+Q-parallax-s51 2500: loss 1.3856 val_nll 1.5391 (340s)
+Q-parallax-s51 2750: loss 1.4274 val_nll 1.5356 (361s)
+Q-parallax-s51 3000: loss 1.4073 val_nll 1.5126 (383s)
+Q-parallax-s51 3250: loss 1.4260 val_nll 1.5387 (405s)
+Q-parallax-s51 3500: loss 1.3769 val_nll 1.5246 (427s)
+Q-parallax-s51 3750: loss 1.3808 val_nll 1.5336 (449s)
+Q-parallax-s51 4000: loss 1.3713 val_nll 1.4961 (470s)
+Q-parallax-s51 4250: loss 1.4084 val_nll 1.5304 (492s)
+Q-parallax-s51 4500: loss 1.4447 val_nll 1.5421 (514s)
+Q-parallax-s51 4750: loss 1.3939 val_nll 1.5222 (536s)
+Q-parallax-s51 5000: loss 1.3687 val_nll 1.5001 (557s)
+Q-parallax-s51 5250: loss 1.3838 val_nll 1.5258 (579s)
+Q-parallax-s51 5500: loss 1.4003 val_nll 1.5279 (601s)
+Q-parallax-s51 5750: loss 1.4077 val_nll 1.5103 (623s)
+Q-parallax-s51 6000: loss 1.4074 val_nll 1.5130 (645s)
+Q-parallax-s51 6250: loss 1.3626 val_nll 1.5298 (666s)
+Q-parallax-s51 6500: loss 1.3746 val_nll 1.5078 (688s)
+Q-parallax-s51 6750: loss 1.4342 val_nll 1.5134 (710s)
+Q-parallax-s51 7000: loss 1.3902 val_nll 1.5237 (732s)
+Q-parallax-s51 7250: loss 1.4035 val_nll 1.5193 (753s)
+Q-parallax-s51 7500: loss 1.3736 val_nll 1.4934 (775s)
+Q-parallax-s51 7750: loss 1.3649 val_nll 1.4753 (797s)
+Q-parallax-s51 8000: loss 1.3775 val_nll 1.4913 (819s)
+Q-parallax-s51 8250: loss 1.2879 val_nll 1.4672 (841s)
+Q-parallax-s51 8500: loss 1.3127 val_nll 1.4604 (863s)
+Q-parallax-s51 8750: loss 1.2753 val_nll 1.4547 (884s)
+Q-parallax-s51 9000: loss 1.2582 val_nll 1.4353 (901s)
+Q-parallax-s51 9250: loss 1.2549 val_nll 1.4168 (917s)
+Q-parallax-s51 9500: loss 1.2158 val_nll 1.4135 (932s)
+Q-parallax-s51 9750: loss 1.1702 val_nll 1.3770 (942s)
+Q-parallax-s51 10000: loss 1.0829 val_nll 1.3629 (952s)
+Q-parallax-s51 depth_nll 1:1.3819 2:1.3734 3:1.3670 4:1.3629 5:1.3624 6:1.3652
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 1018-1039, summary, console lines 39-40
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▅▅▅▆▆▆▆▆▇▇▇▇▇▇███
+wandb:  grad_norm █▆▄▁▁▁▁▂▂▁▁▁▂▂▂▂▂▁▂▁▂▂▂▁▁▂▂▂▂▂▁▂▂▂▁▁▂▂▂▃
+wandb:    lr_mult ▄███████████████████████████████▇▇▆▄▂▂▂▁
+wandb: total_loss █▂▂▂▂▂▂▂▂▂▂▂▁▂▂▂▂▂▂▂▁▂▁▂▁▁▂▁▂▂▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss █▇▆▇▇▇▇▇▇█▇▆▆▆▇▇▆▆▇▆▆▇▇▆▆▆▆▆▆▆▆▅▆▅▆▄▄▅▃▁
+wandb:    val_nll █▇▆▇▆▆▅▅▅▅▅▅▅▅▅▄▅▅▅▄▅▅▅▅▅▅▅▅▅▄▄▄▄▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.38189
+wandb:   depth_nll/2 1.37343
+wandb:   depth_nll/3 1.36698
+wandb:   depth_nll/4 1.36295
+wandb:   depth_nll/5 1.36242
+wandb:   depth_nll/6 1.36524
+wandb:       elapsed 951.13701
+wandb: final_val_nll 1.36295
+wandb:     grad_norm 0.63502
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run Q-parallax-s51 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/ks2qng9w
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_180753-ks2qng9w/logs

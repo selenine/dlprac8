@@ -1,0 +1,81 @@
+R2-attnres-s64: params 914060 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_182421-lcmnemll
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run R2-attnres-s64
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/lcmnemll
+R2-attnres-s64 250: loss 1.5998 val_nll 1.6964 (501s)
+R2-attnres-s64 500: loss 1.5076 val_nll 1.5896 (508s)
+R2-attnres-s64 750: loss 1.4315 val_nll 1.5444 (514s)
+R2-attnres-s64 1000: loss 1.4772 val_nll 1.5755 (521s)
+R2-attnres-s64 1250: loss 1.4195 val_nll 1.4992 (528s)
+R2-attnres-s64 1500: loss 1.3819 val_nll 1.5212 (535s)
+R2-attnres-s64 1750: loss 1.3729 val_nll 1.4915 (542s)
+R2-attnres-s64 2000: loss 1.3335 val_nll 1.5062 (549s)
+R2-attnres-s64 2250: loss 1.3684 val_nll 1.4948 (556s)
+R2-attnres-s64 2500: loss 1.4076 val_nll 1.5141 (563s)
+R2-attnres-s64 2750: loss 1.3816 val_nll 1.4870 (570s)
+R2-attnres-s64 3000: loss 1.3454 val_nll 1.4967 (577s)
+R2-attnres-s64 3250: loss 1.3915 val_nll 1.5131 (584s)
+R2-attnres-s64 3500: loss 1.3668 val_nll 1.4931 (591s)
+R2-attnres-s64 3750: loss 1.3795 val_nll 1.4892 (598s)
+R2-attnres-s64 4000: loss 1.3472 val_nll 1.5011 (605s)
+R2-attnres-s64 4250: loss 1.3293 val_nll 1.5011 (611s)
+R2-attnres-s64 4500: loss 1.3826 val_nll 1.5238 (619s)
+R2-attnres-s64 4750: loss 1.4269 val_nll 1.4951 (625s)
+R2-attnres-s64 5000: loss 1.3818 val_nll 1.4705 (632s)
+R2-attnres-s64 5250: loss 1.3950 val_nll 1.5071 (639s)
+R2-attnres-s64 5500: loss 1.3518 val_nll 1.4851 (646s)
+R2-attnres-s64 5750: loss 1.4034 val_nll 1.4844 (653s)
+R2-attnres-s64 6000: loss 1.3543 val_nll 1.5413 (659s)
+R2-attnres-s64 6250: loss 1.3295 val_nll 1.4844 (667s)
+R2-attnres-s64 6500: loss 1.3674 val_nll 1.5169 (674s)
+R2-attnres-s64 6750: loss 1.3726 val_nll 1.4816 (681s)
+R2-attnres-s64 7000: loss 1.3382 val_nll 1.5071 (687s)
+R2-attnres-s64 7250: loss 1.3512 val_nll 1.4942 (694s)
+R2-attnres-s64 7500: loss 1.3512 val_nll 1.4649 (702s)
+R2-attnres-s64 7750: loss 1.2830 val_nll 1.4744 (708s)
+R2-attnres-s64 8000: loss 1.3314 val_nll 1.4538 (715s)
+R2-attnres-s64 8250: loss 1.3177 val_nll 1.4432 (720s)
+R2-attnres-s64 8500: loss 1.3011 val_nll 1.4803 (724s)
+R2-attnres-s64 8750: loss 1.2935 val_nll 1.4680 (729s)
+R2-attnres-s64 9000: loss 1.2710 val_nll 1.4377 (734s)
+R2-attnres-s64 9250: loss 1.2298 val_nll 1.4181 (738s)
+R2-attnres-s64 9500: loss 1.1672 val_nll 1.3985 (743s)
+R2-attnres-s64 9750: loss 1.1380 val_nll 1.3902 (748s)
+R2-attnres-s64 10000: loss 1.0926 val_nll 1.3750 (752s)
+R2-attnres-s64 depth_nll 1:1.3716 2:1.3719 3:1.3737 4:1.3750 5:1.3757 6:1.3761
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading config.yaml; uploading output.log
+wandb: uploading history steps 1017-1039, summary, console lines 39-40
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▂▂▃▃▃▃▃▃▃▃▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▇▇▇▇▇█████
+wandb:  grad_norm ▂▄▂▃▁▃▂▂▄▃▂▂▃▃▁▃▂▃▁▃▃▁▂▂▃▃▃▁▂▅▂▂▃▁▃▃▄▄▆█
+wandb:    lr_mult ███████████████████████████████▇▇▆▄▄▃▃▃▁
+wandb: total_loss █▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss ▇▇▆█▆▇▆▆▆▆▅▆▅▆▇▆▆▆▅▆▆▅▅▆▆▆▅▆▆▅▅▅▅▅▅▄▄▄▂▁
+wandb:    val_nll █▆▅▅▄▄▄▄▄▄▃▄▄▄▃▄▄▄▄▃▄▃▃▅▃▄▃▄▄▃▃▃▂▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.37157
+wandb:   depth_nll/2 1.37189
+wandb:   depth_nll/3 1.37368
+wandb:   depth_nll/4 1.37498
+wandb:   depth_nll/5 1.37568
+wandb:   depth_nll/6 1.37608
+wandb:       elapsed 752.12078
+wandb: final_val_nll 1.37498
+wandb:     grad_norm 1.73927
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run R2-attnres-s64 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/lcmnemll
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_182421-lcmnemll/logs

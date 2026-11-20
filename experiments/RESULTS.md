@@ -58,3 +58,12 @@ From M on, every sweep re-runs the ref with the fast compile flags (numerics dif
 
 Note 2026-11-20: container memory limit 29.2 GB; 16 random-depth runs OOM-killed 5 runs silently (S + P-rand s23, re-run). Random-depth sweeps use 12 jobs.
 | T | ref 1.3530 → **pooled with P-rand: base = 1.3519 (8 seeds)**. width144 + 4 unique blocks (p1c2k1, mlp384, 994k) 1.3506 (−.001, noise); z-loss 1e-4 1.3554 (worse). Keep base. |
+| Q | head router topk(2 shared+1) 1.3544, dense 1.3553, parallax 1.3624 (+72k params) → none beat base 1.3519. |
+| R2 | untied head 1.3623 (worse); attnres 1.3750 (1 seed, others GPU-OOM at depth ≤6; +.023 → dropped); gdn2 (dk8) diverged ~step 5000 (1.84 → 2.49), dropped. NB both lose inject/bptt (add-path only). |
+| U1 | wd .6 1.3508 (≈ base), dropout .05 1.3583 (worse), wd 1.5 1.3635 (worse). |
+| U2 | wd .6 + dropout .15 1.3503, dropout .15 1.3542, wd .4 1.3605 (worse). Flat basin wd .6–1 × dropout .1–.15 (1.350–1.352, all within noise) → regularisation already near-optimal for the recurrent model. |
+
+### Status after L–U (2026-11-20)
+**Best: 1.3519 (8 seeds)** — 120-wide, prelude 1 + core 3 + coda 1, core input re-added each pass, random training depth (mean 2.5, grad through last 2), eval depth 4; GQA h4/kv2, SwiGLU 352, Muon .02, wd 1, dropout .1, MTP 2. Ties within noise: wd .6 ± dropout .15 (1.3503–1.3508), width 144 + 4 blocks (1.3506).
+Real gains this round: recurrent depth (−.007 vs 1.3615) and random-depth training + deeper eval (another ≈ −.003 to −.004 on 8-seed means).
+No gain: local/global attention, position variants, value embeddings, smear, bigram, U-net, head routing, parallax, attnres, gdn2, untied head, iteration embeddings, per-iteration LoRA, embedding wd, late dropout, z-loss.

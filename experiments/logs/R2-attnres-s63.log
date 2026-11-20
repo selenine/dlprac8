@@ -1,0 +1,77 @@
+R2-attnres-s63: params 914060 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_182421-silvkscb
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run R2-attnres-s63
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/silvkscb
+[W1120 18:25:21.108218762 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 182452224 bytes (free: 141099008, total: 33668726784).
+[W1120 18:25:21.108348987 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 182452224 bytes (free: 141099008, total: 33668726784).
+Traceback (most recent call last):
+  File "/workspace/experiments/lab.py", line 700, in <module>
+    train(c, a.name)
+  File "/workspace/experiments/lab.py", line 632, in train
+    total, loss = step_fn(x, ys, torch.tensor(mtp_w, device=device))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1261, in compile_wrapper
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/experiments/lab.py", line 574, in loss_fn
+    def loss_fn(x, ys, mtp_w):
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1548, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_functorch/aot_autograd.py", line 1289, in forward
+    return compiled_fn(full_args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 1189, in runtime_wrapper
+    result = _codegen_runtime_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/codegen.py:codegen(runtime_wrapper_orchestration)", line 12, in _runtime_wrapper
+  File "/venv/main/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/utils.py", line 118, in g
+    return f(*args)
+           ^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 3521, in forward
+    return CompiledFunction._fwd_fn(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/codegen.py:codegen(compiled_function_forward)", line 3, in _compiled_forward
+  File "/venv/main/lib/python3.12/site-packages/torch/_inductor/output_code.py", line 828, in __call__
+    return self.current_callable(inputs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/torchinductor_root/66/c66d4mo6zgackbyw5li3v2ld2qsp2hmzzpt3sdlo2iuykm7jtfu6.py", line 12403, in call
+    (buf0, buf2, buf4, buf6, buf8, buf7, buf9, buf10, buf11, buf13, buf15, buf18, buf19, buf20, buf22, buf23, buf24, buf25, buf27, buf28, buf32, buf35, buf37, buf39, buf41, buf43, buf42, buf44, buf45, buf46, buf49, buf53, buf55, buf57, buf60, buf62, buf61, buf63, buf64, buf65, buf67, buf69, buf72, buf73, buf74, buf76, buf77, buf78, buf79, buf81, buf82, buf85, buf90, buf92, buf94, buf97, buf99, buf98, buf100, buf101, buf102, buf105, buf111, buf113, buf115, buf118, buf119, buf121, buf120, buf122, buf123, buf124, buf126, buf128, buf131, buf132, buf133, buf135, buf136, buf137, buf138, buf140, buf141, buf144, buf151, buf153, buf155, buf158, buf159, buf161, buf160, buf162, buf163, buf164, buf167, buf175, buf177, buf180, buf183, buf184, buf186, buf185, buf187, buf188, buf189, buf191, buf193, buf196, buf197, buf198, buf200, buf201, buf202, buf203, buf205, buf206, buf209, buf218, buf220, buf224, buf227, buf228, buf230, buf229, buf231, buf232, buf233, buf236, buf246, buf248, buf252, buf255, buf256, buf257, buf258, buf259, buf261, buf263, buf266, buf267, buf268, buf270, buf271, buf272, buf273, buf275, buf278, buf289, buf291, buf295, buf298, buf299, buf300, buf301, buf302, buf305, buf317, buf319, buf323, buf326, buf327, buf328, buf329, buf330, buf332, buf334, buf337, buf338, buf339, buf341, buf342, buf343, buf344, buf346, buf349, buf362, buf364, buf368, buf371, buf372, buf373, buf374, buf375, buf378, buf392, buf394, buf398, buf401, buf402, buf403, buf404, buf405, buf407, buf409, buf412, buf413, buf414, buf416, buf417, buf418, buf419, buf421, buf424, buf439, buf441, buf445, buf448, buf449, buf450, buf451, buf452, buf455, buf471, buf473, buf477, buf480, buf481, buf482, buf483, buf484, buf486, buf488, buf491, buf492, buf493, buf495, buf496, buf497, buf498, buf500, buf503, buf520, buf522, buf526, buf529, buf530, buf531, buf532, buf533, buf536, buf554, buf556, buf560, buf563, buf564, buf565, buf566, buf567, buf569, buf571, buf574, buf575, buf576, buf578, buf579, buf580, buf581, buf583, buf586, buf605, buf607, buf611, buf614, buf615, buf616, buf617, buf618, buf621, buf641, buf643, buf647, buf650, buf651, buf652, buf653, buf654, buf656, buf658, buf661, buf662, buf663, buf665, buf666, buf667, buf668, buf670, buf673, buf694, buf696, buf700, buf703, buf704, buf705, buf706, buf707, buf710, buf732, buf734, buf738, buf741, buf742, buf744, buf743, buf745, buf746, buf747, buf749, buf751, buf754, buf755, buf756, buf758, buf759, buf760, buf761, buf763, buf764, buf767, buf790, buf792, buf796, buf799, buf800, buf802, buf801, buf803, buf804, buf805, buf808, buf832, buf834, buf838, buf841, buf842, buf844, buf843, buf845, buf846, buf848, buf853, buf854, buf856, buf857, buf858, buf859, buf861, buf865, buf866, buf868, buf869, buf870, buf871, buf873, buf850, buf852, buf863, buf875, buf877, primals_2, primals_3, primals_4, primals_7, primals_8, primals_10, primals_11, primals_13, primals_15, primals_16, primals_19, primals_20, primals_22, primals_23, primals_25, primals_27, primals_28, primals_31, primals_32, primals_34, primals_35, primals_37, primals_39, primals_40, primals_43, primals_44, primals_46, primals_47, primals_49, primals_51, primals_52, primals_55, primals_56, primals_58, primals_59, primals_61, primals_63, primals_64, primals_67, primals_71, primals_72, primals_68, primals_65, primals_69) = self.partitions[0](partition0_args)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 2086, in run
+    return compiled_fn(new_inputs)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_inductor/cudagraph_trees.py", line 479, in deferred_cudagraphify
+    fn, out = cudagraphify(model, inputs, new_static_input_idxs, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_inductor/cudagraph_trees.py", line 542, in cudagraphify
+    return manager.add_function(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_inductor/cudagraph_trees.py", line 2782, in add_function
+    return fn, fn(inputs)
+               ^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_inductor/cudagraph_trees.py", line 2406, in run
+    out = self._run(new_inputs, function_id)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_inductor/cudagraph_trees.py", line 2522, in _run
+    return self.run_eager(new_inputs, function_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_inductor/cudagraph_trees.py", line 2725, in run_eager
+    result = node.run(new_inputs)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_inductor/cudagraph_trees.py", line 807, in run
+    out = self.wrapped_function.model(new_inputs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/torchinductor_root/66/c66d4mo6zgackbyw5li3v2ld2qsp2hmzzpt3sdlo2iuykm7jtfu6.py", line 10650, in partition_0
+    buf832 = empty_strided_cuda((1472, 256, 120), (30720, 120, 1), torch.float32)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 174.00 MiB. GPU 0 has a total capacity of 31.36 GiB of which 134.56 MiB is free. Process 7393 has 56.00 MiB memory in use. Process 36146 has 4.58 GiB memory in use. Process 36166 has 1.69 GiB memory in use. Process 36126 has 2.68 GiB memory in use. Including non-PyTorch memory, this process has 2.50 GiB memory in use. Process 36171 has 1.75 GiB memory in use. Process 36181 has 1.50 GiB memory in use. Process 36136 has 1.69 GiB memory in use. Process 36141 has 2.34 GiB memory in use. Process 36131 has 3.54 GiB memory in use. Process 36161 has 4.54 GiB memory in use. Process 36151 has 1.69 GiB memory in use. Process 36176 has 2.63 GiB memory in use. Of the allocated memory 1.85 GiB is allocated by PyTorch, with 18.50 MiB allocated in private pools (e.g., CUDA Graphs), and 13.57 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mR2-attnres-s63[0m at: [34mhttps://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/silvkscb[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20261120_182421-silvkscb/logs[0m

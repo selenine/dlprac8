@@ -1,0 +1,80 @@
+R2-untied-s63: params 943460 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_182421-7gknhluu
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run R2-untied-s63
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/7gknhluu
+R2-untied-s63 250: loss 1.6574 val_nll 1.7493 (80s)
+R2-untied-s63 500: loss 1.4709 val_nll 1.5974 (85s)
+R2-untied-s63 750: loss 1.4587 val_nll 1.5695 (93s)
+R2-untied-s63 1000: loss 1.4436 val_nll 1.5681 (98s)
+R2-untied-s63 1250: loss 1.4083 val_nll 1.5406 (103s)
+R2-untied-s63 1500: loss 1.3723 val_nll 1.5369 (109s)
+R2-untied-s63 1750: loss 1.4495 val_nll 1.5396 (114s)
+R2-untied-s63 2000: loss 1.4155 val_nll 1.5441 (119s)
+R2-untied-s63 2250: loss 1.4011 val_nll 1.5307 (125s)
+R2-untied-s63 2500: loss 1.4426 val_nll 1.5324 (130s)
+R2-untied-s63 2750: loss 1.3751 val_nll 1.5190 (136s)
+R2-untied-s63 3000: loss 1.4073 val_nll 1.5434 (141s)
+R2-untied-s63 3250: loss 1.3839 val_nll 1.5210 (146s)
+R2-untied-s63 3500: loss 1.4052 val_nll 1.5374 (151s)
+R2-untied-s63 3750: loss 1.3876 val_nll 1.5240 (157s)
+R2-untied-s63 4000: loss 1.4098 val_nll 1.5359 (162s)
+R2-untied-s63 4250: loss 1.4444 val_nll 1.5222 (175s)
+R2-untied-s63 4500: loss 1.4020 val_nll 1.5376 (181s)
+R2-untied-s63 4750: loss 1.3942 val_nll 1.5327 (186s)
+R2-untied-s63 5000: loss 1.4171 val_nll 1.5231 (192s)
+R2-untied-s63 5250: loss 1.4074 val_nll 1.5139 (199s)
+R2-untied-s63 5500: loss 1.3951 val_nll 1.5174 (204s)
+R2-untied-s63 5750: loss 1.3723 val_nll 1.5311 (209s)
+R2-untied-s63 6000: loss 1.3813 val_nll 1.5276 (214s)
+R2-untied-s63 6250: loss 1.3920 val_nll 1.5153 (220s)
+R2-untied-s63 6500: loss 1.3788 val_nll 1.5249 (225s)
+R2-untied-s63 6750: loss 1.3740 val_nll 1.5071 (230s)
+R2-untied-s63 7000: loss 1.4100 val_nll 1.5474 (235s)
+R2-untied-s63 7250: loss 1.4220 val_nll 1.5276 (241s)
+R2-untied-s63 7500: loss 1.3557 val_nll 1.5116 (247s)
+R2-untied-s63 7750: loss 1.3746 val_nll 1.5008 (261s)
+R2-untied-s63 8000: loss 1.3634 val_nll 1.4855 (269s)
+R2-untied-s63 8250: loss 1.3211 val_nll 1.4782 (276s)
+R2-untied-s63 8500: loss 1.3505 val_nll 1.4651 (284s)
+R2-untied-s63 8750: loss 1.2771 val_nll 1.4539 (291s)
+R2-untied-s63 9000: loss 1.2868 val_nll 1.4345 (299s)
+R2-untied-s63 9250: loss 1.2199 val_nll 1.4104 (309s)
+R2-untied-s63 9500: loss 1.2309 val_nll 1.4125 (317s)
+R2-untied-s63 9750: loss 1.2053 val_nll 1.3770 (324s)
+R2-untied-s63 10000: loss 1.1204 val_nll 1.3577 (331s)
+R2-untied-s63 depth_nll 1:1.3948 2:1.3669 3:1.3587 4:1.3577 5:1.3601 6:1.3638
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇███
+wandb:  grad_norm ▃▂▄▃▄▅▂▃▅▄▁▂█▃▂▅▂▅▅▅▄▅▄▃▂▅▄█▂▄▂▅▁▁▆▂▃▇▇▄
+wandb:    lr_mult ███████████████████████████▇▇▇▆▅▄▄▃▃▂▂▁▁
+wandb: total_loss █▆▆▆▅▅▆▅▅▅▅▆▅▅▅▅▅▆▅▅▅▅▅▅▄▆▅▄▄▄▅▄▃▂▂▂▁▂▁▁
+wandb: train_loss █▂▁▂▂▁▁▁▂▂▁▁▁▂▁▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.39483
+wandb:   depth_nll/2 1.36692
+wandb:   depth_nll/3 1.35869
+wandb:   depth_nll/4 1.35775
+wandb:   depth_nll/5 1.36006
+wandb:   depth_nll/6 1.36383
+wandb:       elapsed 330.86332
+wandb: final_val_nll 1.35775
+wandb:     grad_norm 1.07626
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run R2-untied-s63 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/7gknhluu
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_182421-7gknhluu/logs

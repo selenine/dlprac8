@@ -1,0 +1,79 @@
+Q-router-topk-s2k1-s54: params 913940 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_180754-4rtjqqn5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run Q-router-topk-s2k1-s54
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/4rtjqqn5
+Q-router-topk-s2k1-s54 250: loss 1.6350 val_nll 1.7146 (144s)
+Q-router-topk-s2k1-s54 500: loss 1.5165 val_nll 1.6203 (165s)
+Q-router-topk-s2k1-s54 750: loss 1.4854 val_nll 1.5844 (186s)
+Q-router-topk-s2k1-s54 1000: loss 1.4285 val_nll 1.5592 (206s)
+Q-router-topk-s2k1-s54 1250: loss 1.4621 val_nll 1.5959 (227s)
+Q-router-topk-s2k1-s54 1500: loss 1.4166 val_nll 1.5417 (247s)
+Q-router-topk-s2k1-s54 1750: loss 1.4491 val_nll 1.5608 (268s)
+Q-router-topk-s2k1-s54 2000: loss 1.3975 val_nll 1.5422 (289s)
+Q-router-topk-s2k1-s54 2250: loss 1.4449 val_nll 1.5562 (310s)
+Q-router-topk-s2k1-s54 2500: loss 1.4349 val_nll 1.5318 (330s)
+Q-router-topk-s2k1-s54 2750: loss 1.4318 val_nll 1.5400 (351s)
+Q-router-topk-s2k1-s54 3000: loss 1.4353 val_nll 1.5376 (372s)
+Q-router-topk-s2k1-s54 3250: loss 1.4086 val_nll 1.5812 (392s)
+Q-router-topk-s2k1-s54 3500: loss 1.4931 val_nll 1.5724 (413s)
+Q-router-topk-s2k1-s54 3750: loss 1.4019 val_nll 1.5370 (433s)
+Q-router-topk-s2k1-s54 4000: loss 1.4134 val_nll 1.5567 (454s)
+Q-router-topk-s2k1-s54 4250: loss 1.3815 val_nll 1.5451 (475s)
+Q-router-topk-s2k1-s54 4500: loss 1.4613 val_nll 1.5459 (495s)
+Q-router-topk-s2k1-s54 4750: loss 1.4321 val_nll 1.5325 (516s)
+Q-router-topk-s2k1-s54 5000: loss 1.4576 val_nll 1.5387 (537s)
+Q-router-topk-s2k1-s54 5250: loss 1.4474 val_nll 1.5523 (558s)
+Q-router-topk-s2k1-s54 5500: loss 1.4752 val_nll 1.5515 (578s)
+Q-router-topk-s2k1-s54 5750: loss 1.4541 val_nll 1.5416 (599s)
+Q-router-topk-s2k1-s54 6000: loss 1.4889 val_nll 1.5801 (619s)
+Q-router-topk-s2k1-s54 6250: loss 1.4609 val_nll 1.5272 (640s)
+Q-router-topk-s2k1-s54 6500: loss 1.4113 val_nll 1.5241 (661s)
+Q-router-topk-s2k1-s54 6750: loss 1.4105 val_nll 1.5690 (681s)
+Q-router-topk-s2k1-s54 7000: loss 1.4176 val_nll 1.5539 (702s)
+Q-router-topk-s2k1-s54 7250: loss 1.4187 val_nll 1.5444 (723s)
+Q-router-topk-s2k1-s54 7500: loss 1.3849 val_nll 1.5172 (743s)
+Q-router-topk-s2k1-s54 7750: loss 1.4129 val_nll 1.5455 (764s)
+Q-router-topk-s2k1-s54 8000: loss 1.3471 val_nll 1.5119 (785s)
+Q-router-topk-s2k1-s54 8250: loss 1.3564 val_nll 1.4982 (805s)
+Q-router-topk-s2k1-s54 8500: loss 1.3504 val_nll 1.4753 (826s)
+Q-router-topk-s2k1-s54 8750: loss 1.2892 val_nll 1.4517 (847s)
+Q-router-topk-s2k1-s54 9000: loss 1.2825 val_nll 1.4467 (867s)
+Q-router-topk-s2k1-s54 9250: loss 1.2490 val_nll 1.4323 (886s)
+Q-router-topk-s2k1-s54 9500: loss 1.2241 val_nll 1.4045 (901s)
+Q-router-topk-s2k1-s54 9750: loss 1.1883 val_nll 1.3828 (915s)
+Q-router-topk-s2k1-s54 10000: loss 1.1127 val_nll 1.3536 (929s)
+Q-router-topk-s2k1-s54 depth_nll 1:1.3720 2:1.3585 3:1.3528 4:1.3536 5:1.3589 6:1.3670
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▇▇▇▇▇█████
+wandb:  grad_norm █▅▄▂▂▂▂▂▂▁▁▃▁▁▂▂▁▁▂▂▁▃▂▂▁▂▂▁▂▂▂▂▂▁▁▁▁▂▃▁
+wandb:    lr_mult ▁▇███████████████████████████████▆▆▄▄▄▃▂
+wandb: total_loss █▇▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss ▇▆▇▆▇█▇▆▇▆▇▆▆▆▇▆▆▇▆▇▆▆▇▆█▅▆▆▅▆▆▄▄▄▃▃▃▁▁▁
+wandb:    val_nll █▆▅▅▆▅▅▅▅▄▅▅▅▅▅▅▅▅▄▅▅▅▅▅▄▄▅▅▅▄▅▄▄▃▃▃▃▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.37199
+wandb:   depth_nll/2 1.35848
+wandb:   depth_nll/3 1.35277
+wandb:   depth_nll/4 1.35359
+wandb:   depth_nll/5 1.35894
+wandb:   depth_nll/6 1.36699
+wandb:       elapsed 927.95037
+wandb: final_val_nll 1.35359
+wandb:     grad_norm 1.10265
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run Q-router-topk-s2k1-s54 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/4rtjqqn5
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_180754-4rtjqqn5/logs

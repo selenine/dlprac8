@@ -1,0 +1,80 @@
+Q-router-dense-s52: params 915140 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_180753-g9qttxcc
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run Q-router-dense-s52
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/g9qttxcc
+Q-router-dense-s52 250: loss 1.5751 val_nll 1.6799 (117s)
+Q-router-dense-s52 500: loss 1.5597 val_nll 1.6274 (130s)
+Q-router-dense-s52 750: loss 1.4491 val_nll 1.5743 (149s)
+Q-router-dense-s52 1000: loss 1.4389 val_nll 1.5751 (169s)
+Q-router-dense-s52 1250: loss 1.5626 val_nll 1.5948 (189s)
+Q-router-dense-s52 1500: loss 1.4028 val_nll 1.5237 (209s)
+Q-router-dense-s52 1750: loss 1.4154 val_nll 1.5567 (229s)
+Q-router-dense-s52 2000: loss 1.4071 val_nll 1.5443 (249s)
+Q-router-dense-s52 2250: loss 1.4176 val_nll 1.5497 (269s)
+Q-router-dense-s52 2500: loss 1.4013 val_nll 1.5348 (289s)
+Q-router-dense-s52 2750: loss 1.4379 val_nll 1.5617 (309s)
+Q-router-dense-s52 3000: loss 1.4093 val_nll 1.5163 (329s)
+Q-router-dense-s52 3250: loss 1.4083 val_nll 1.5269 (349s)
+Q-router-dense-s52 3500: loss 1.4553 val_nll 1.5522 (369s)
+Q-router-dense-s52 3750: loss 1.3892 val_nll 1.5309 (389s)
+Q-router-dense-s52 4000: loss 1.4333 val_nll 1.5425 (408s)
+Q-router-dense-s52 4250: loss 1.3938 val_nll 1.5118 (429s)
+Q-router-dense-s52 4500: loss 1.4221 val_nll 1.5256 (448s)
+Q-router-dense-s52 4750: loss 1.3642 val_nll 1.5356 (468s)
+Q-router-dense-s52 5000: loss 1.3867 val_nll 1.5493 (488s)
+Q-router-dense-s52 5250: loss 1.4446 val_nll 1.5334 (508s)
+Q-router-dense-s52 5500: loss 1.3986 val_nll 1.5375 (528s)
+Q-router-dense-s52 5750: loss 1.4068 val_nll 1.5365 (548s)
+Q-router-dense-s52 6000: loss 1.4203 val_nll 1.5156 (568s)
+Q-router-dense-s52 6250: loss 1.4071 val_nll 1.5224 (588s)
+Q-router-dense-s52 6500: loss 1.4043 val_nll 1.5232 (608s)
+Q-router-dense-s52 6750: loss 1.3925 val_nll 1.5386 (628s)
+Q-router-dense-s52 7000: loss 1.4381 val_nll 1.5332 (648s)
+Q-router-dense-s52 7250: loss 1.4071 val_nll 1.5725 (668s)
+Q-router-dense-s52 7500: loss 1.3949 val_nll 1.5036 (688s)
+Q-router-dense-s52 7750: loss 1.3739 val_nll 1.5094 (708s)
+Q-router-dense-s52 8000: loss 1.3782 val_nll 1.4932 (728s)
+Q-router-dense-s52 8250: loss 1.3466 val_nll 1.4900 (748s)
+Q-router-dense-s52 8500: loss 1.3260 val_nll 1.4657 (767s)
+Q-router-dense-s52 8750: loss 1.3111 val_nll 1.4749 (787s)
+Q-router-dense-s52 9000: loss 1.2878 val_nll 1.4344 (807s)
+Q-router-dense-s52 9250: loss 1.2474 val_nll 1.4192 (827s)
+Q-router-dense-s52 9500: loss 1.2242 val_nll 1.4029 (847s)
+Q-router-dense-s52 9750: loss 1.1757 val_nll 1.3780 (867s)
+Q-router-dense-s52 10000: loss 1.1247 val_nll 1.3495 (886s)
+Q-router-dense-s52 depth_nll 1:1.3736 2:1.3555 3:1.3490 4:1.3495 5:1.3546 6:1.3626
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 1035-1039, summary, console lines 39-40
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:  grad_norm █▃▃▁▂▂▁▃▁▁▂▃▁▃▁▂▁▂▁▁▃▂▄▃▁▃▃▁▂▃▁▃▂▂▂▂▁▂▂▂
+wandb:    lr_mult ██████████████████████████████▇▇▆▅▅▃▂▂▂▁
+wandb: total_loss ███▇▆▆▆▆▆▆▆▆▆▆▆▆▅▆▆▆▆▆▆▆▅▅▆▆▅▆▆▆▅▆▆▅▅▄▄▁
+wandb: train_loss █▇▇▇▇▆▇▆▇▇█▇▆▆▇▇▅▇▇▇▇▆▆▆▇▇▇▇▇▇▆▅▅▄▅▄▅▄▂▁
+wandb:    val_nll █▇▆▆▆▅▅▅▅▅▅▅▅▅▅▅▄▅▅▅▅▅▅▅▅▅▅▅▆▄▄▄▄▃▄▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.37357
+wandb:   depth_nll/2 1.35554
+wandb:   depth_nll/3 1.34901
+wandb:   depth_nll/4 1.34951
+wandb:   depth_nll/5 1.3546
+wandb:   depth_nll/6 1.36258
+wandb:       elapsed 885.7275
+wandb: final_val_nll 1.34951
+wandb:     grad_norm 0.66371
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run Q-router-dense-s52 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/g9qttxcc
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_180753-g9qttxcc/logs

@@ -1,0 +1,80 @@
+U1-wd.6-s71: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_183726-bc6uesni
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run U1-wd.6-s71
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/bc6uesni
+U1-wd.6-s71 250: loss 1.5741 val_nll 1.6996 (21s)
+U1-wd.6-s71 500: loss 1.3971 val_nll 1.5626 (32s)
+U1-wd.6-s71 750: loss 1.4546 val_nll 1.5531 (44s)
+U1-wd.6-s71 1000: loss 1.4156 val_nll 1.5194 (55s)
+U1-wd.6-s71 1250: loss 1.3774 val_nll 1.5218 (66s)
+U1-wd.6-s71 1500: loss 1.4114 val_nll 1.5115 (77s)
+U1-wd.6-s71 1750: loss 1.3972 val_nll 1.5316 (92s)
+U1-wd.6-s71 2000: loss 1.3261 val_nll 1.5011 (108s)
+U1-wd.6-s71 2250: loss 1.3651 val_nll 1.4973 (125s)
+U1-wd.6-s71 2500: loss 1.3982 val_nll 1.5269 (141s)
+U1-wd.6-s71 2750: loss 1.3580 val_nll 1.5276 (157s)
+U1-wd.6-s71 3000: loss 1.4140 val_nll 1.5126 (174s)
+U1-wd.6-s71 3250: loss 1.4214 val_nll 1.5205 (190s)
+U1-wd.6-s71 3500: loss 1.3530 val_nll 1.5122 (206s)
+U1-wd.6-s71 3750: loss 1.3717 val_nll 1.4937 (222s)
+U1-wd.6-s71 4000: loss 1.3406 val_nll 1.5039 (238s)
+U1-wd.6-s71 4250: loss 1.3237 val_nll 1.4842 (255s)
+U1-wd.6-s71 4500: loss 1.3864 val_nll 1.5163 (271s)
+U1-wd.6-s71 4750: loss 1.3845 val_nll 1.5008 (287s)
+U1-wd.6-s71 5000: loss 1.3565 val_nll 1.4970 (303s)
+U1-wd.6-s71 5250: loss 1.3473 val_nll 1.4672 (319s)
+U1-wd.6-s71 5500: loss 1.3736 val_nll 1.5126 (336s)
+U1-wd.6-s71 5750: loss 1.3309 val_nll 1.4778 (352s)
+U1-wd.6-s71 6000: loss 1.3703 val_nll 1.4998 (368s)
+U1-wd.6-s71 6250: loss 1.3843 val_nll 1.4886 (384s)
+U1-wd.6-s71 6500: loss 1.3957 val_nll 1.5046 (400s)
+U1-wd.6-s71 6750: loss 1.3220 val_nll 1.4839 (416s)
+U1-wd.6-s71 7000: loss 1.3658 val_nll 1.4994 (432s)
+U1-wd.6-s71 7250: loss 1.3827 val_nll 1.5061 (449s)
+U1-wd.6-s71 7500: loss 1.3300 val_nll 1.4608 (465s)
+U1-wd.6-s71 7750: loss 1.3033 val_nll 1.4743 (481s)
+U1-wd.6-s71 8000: loss 1.2982 val_nll 1.4654 (497s)
+U1-wd.6-s71 8250: loss 1.2672 val_nll 1.4367 (513s)
+U1-wd.6-s71 8500: loss 1.3376 val_nll 1.4309 (529s)
+U1-wd.6-s71 8750: loss 1.2696 val_nll 1.4356 (545s)
+U1-wd.6-s71 9000: loss 1.2350 val_nll 1.4194 (562s)
+U1-wd.6-s71 9250: loss 1.2188 val_nll 1.4080 (578s)
+U1-wd.6-s71 9500: loss 1.1549 val_nll 1.3819 (594s)
+U1-wd.6-s71 9750: loss 1.1183 val_nll 1.3638 (610s)
+U1-wd.6-s71 10000: loss 1.0883 val_nll 1.3431 (623s)
+U1-wd.6-s71 depth_nll 1:1.3662 2:1.3531 3:1.3446 4:1.3431 5:1.3469 6:1.3540
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: uploading history steps 1019-1039, summary, console lines 39-40
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▃▃▃▄▄▄▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇███
+wandb:  grad_norm ▅▇▅▇▅▅▅▁▄▂▂▄▆▅▁▁▅▅▅▄▂▆▄▂▅▂▄▂▄▅▃▅▅▂▂▆▃▇█▇
+wandb:    lr_mult ▃███████████████████████████████▅▅▅▄▃▃▁▁
+wandb: total_loss █▇▅▆▇▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▄▄▄▃▃▃▃▂▁
+wandb: train_loss █▆▄▃▃▃▂▂▃▂▂▂▂▂▃▃▂▂▂▂▂▂▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁
+wandb:    val_nll █▅▅▄▅▄▅▄▄▅▅▄▄▄▄▄▄▄▄▄▃▄▄▄▄▄▄▄▄▃▄▃▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.36617
+wandb:   depth_nll/2 1.35311
+wandb:   depth_nll/3 1.34463
+wandb:   depth_nll/4 1.34312
+wandb:   depth_nll/5 1.34686
+wandb:   depth_nll/6 1.35404
+wandb:       elapsed 622.43319
+wandb: final_val_nll 1.34312
+wandb:     grad_norm 0.91566
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run U1-wd.6-s71 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/bc6uesni
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_183726-bc6uesni/logs

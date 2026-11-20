@@ -1,0 +1,80 @@
+R2-gdn2-dk8-s61: params 955476 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_182421-0wumpyq6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run R2-gdn2-dk8-s61
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/0wumpyq6
+R2-gdn2-dk8-s61 250: loss 2.8589 val_nll 2.8847 (262s)
+R2-gdn2-dk8-s61 500: loss 2.6242 val_nll 2.5997 (278s)
+R2-gdn2-dk8-s61 750: loss 1.8771 val_nll 1.9676 (294s)
+R2-gdn2-dk8-s61 1000: loss 1.7196 val_nll 1.7670 (313s)
+R2-gdn2-dk8-s61 1250: loss 1.7164 val_nll 1.8073 (329s)
+R2-gdn2-dk8-s61 1500: loss 1.7674 val_nll 1.8192 (344s)
+R2-gdn2-dk8-s61 1750: loss 1.7267 val_nll 1.7977 (354s)
+R2-gdn2-dk8-s61 2000: loss 1.8566 val_nll 1.8659 (361s)
+R2-gdn2-dk8-s61 2250: loss 1.7015 val_nll 1.7647 (369s)
+R2-gdn2-dk8-s61 2500: loss 1.6531 val_nll 1.7954 (377s)
+R2-gdn2-dk8-s61 2750: loss 2.0411 val_nll 2.1327 (384s)
+R2-gdn2-dk8-s61 3000: loss 1.6503 val_nll 1.7285 (397s)
+R2-gdn2-dk8-s61 3250: loss 1.9006 val_nll 1.9754 (404s)
+R2-gdn2-dk8-s61 3500: loss 2.2534 val_nll 2.3092 (412s)
+R2-gdn2-dk8-s61 3750: loss 1.6927 val_nll 1.7791 (420s)
+R2-gdn2-dk8-s61 4000: loss 1.8463 val_nll 1.8410 (428s)
+R2-gdn2-dk8-s61 4250: loss 1.8902 val_nll 1.9837 (437s)
+R2-gdn2-dk8-s61 4500: loss 2.4931 val_nll 2.5165 (445s)
+R2-gdn2-dk8-s61 4750: loss 2.5799 val_nll 2.6622 (452s)
+R2-gdn2-dk8-s61 5000: loss 2.8024 val_nll 2.9392 (460s)
+R2-gdn2-dk8-s61 5250: loss 2.5123 val_nll 2.5489 (468s)
+R2-gdn2-dk8-s61 5500: loss 2.5080 val_nll 2.4953 (476s)
+R2-gdn2-dk8-s61 5750: loss 2.5487 val_nll 2.6010 (484s)
+R2-gdn2-dk8-s61 6000: loss 2.4859 val_nll 2.4907 (498s)
+R2-gdn2-dk8-s61 6250: loss 2.6297 val_nll 2.6247 (511s)
+R2-gdn2-dk8-s61 6500: loss 2.4907 val_nll 2.5499 (524s)
+R2-gdn2-dk8-s61 6750: loss 2.6754 val_nll 2.6219 (538s)
+R2-gdn2-dk8-s61 7000: loss 2.6844 val_nll 2.6445 (551s)
+R2-gdn2-dk8-s61 7250: loss 2.5511 val_nll 2.5126 (565s)
+R2-gdn2-dk8-s61 7500: loss 2.5404 val_nll 2.5522 (578s)
+R2-gdn2-dk8-s61 7750: loss 2.7900 val_nll 2.7801 (591s)
+R2-gdn2-dk8-s61 8000: loss 2.5241 val_nll 2.5605 (605s)
+R2-gdn2-dk8-s61 8250: loss 2.5206 val_nll 2.5509 (618s)
+R2-gdn2-dk8-s61 8500: loss 2.6051 val_nll 2.6433 (632s)
+R2-gdn2-dk8-s61 8750: loss 2.6160 val_nll 2.6322 (645s)
+R2-gdn2-dk8-s61 9000: loss 2.5370 val_nll 2.5707 (658s)
+R2-gdn2-dk8-s61 9250: loss 2.5309 val_nll 2.5477 (672s)
+R2-gdn2-dk8-s61 9500: loss 2.5000 val_nll 2.5273 (685s)
+R2-gdn2-dk8-s61 9750: loss 2.4805 val_nll 2.5133 (699s)
+R2-gdn2-dk8-s61 10000: loss 2.4547 val_nll 2.4894 (712s)
+R2-gdn2-dk8-s61 depth_nll 1:2.4882 2:2.4883 3:2.4887 4:2.4894 5:2.4905 6:2.4913
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: uploading history steps 1021-1039, summary, console lines 39-40
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▃▄▄▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▆▇▇▇▇▇█
+wandb:  grad_norm ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    lr_mult ▇███████████████████████████▇▇▇▆▆▆▅▄▄▂▂▁
+wandb: total_loss █▇▃▂▁▁▁▁▁▁▁▁▂▁▂▁▂▃▃▃▃▃▃▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
+wandb: train_loss █▇▅▁▁▁▁▂▁▁▂▂▂▅▄▆███▇▇██▇███▇███▇▇▇██▇▇▇▇
+wandb:    val_nll █▆▂▁▁▂▁▂▁▁▃▁▂▄▁▂▂▆▆█▆▅▆▅▆▆▆▆▆▆▇▆▆▆▆▆▆▆▆▅
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 2.48824
+wandb:   depth_nll/2 2.48826
+wandb:   depth_nll/3 2.48868
+wandb:   depth_nll/4 2.48944
+wandb:   depth_nll/5 2.49053
+wandb:   depth_nll/6 2.49128
+wandb:       elapsed 711.8575
+wandb: final_val_nll 2.48944
+wandb:     grad_norm 18.29479
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run R2-gdn2-dk8-s61 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/0wumpyq6
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_182421-0wumpyq6/logs
