@@ -1,0 +1,79 @@
+P-noise-s0-s21: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_161914-b3mrvge0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run P-noise-s0-s21
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/b3mrvge0
+P-noise-s0-s21 250: loss 1.7396 val_nll 1.8046 (61s)
+P-noise-s0-s21 500: loss 1.5599 val_nll 1.6659 (76s)
+P-noise-s0-s21 750: loss 1.5536 val_nll 1.6321 (93s)
+P-noise-s0-s21 1000: loss 1.5392 val_nll 1.6289 (132s)
+P-noise-s0-s21 1250: loss 1.5563 val_nll 1.6369 (152s)
+P-noise-s0-s21 1500: loss 1.5388 val_nll 1.6232 (172s)
+P-noise-s0-s21 1750: loss 1.5676 val_nll 1.6223 (191s)
+P-noise-s0-s21 2000: loss 1.5254 val_nll 1.6223 (211s)
+P-noise-s0-s21 2250: loss 1.5341 val_nll 1.6328 (231s)
+P-noise-s0-s21 2500: loss 1.5360 val_nll 1.6244 (251s)
+P-noise-s0-s21 2750: loss 1.5419 val_nll 1.6250 (270s)
+P-noise-s0-s21 3000: loss 1.5422 val_nll 1.6400 (290s)
+P-noise-s0-s21 3250: loss 1.5473 val_nll 1.6323 (310s)
+P-noise-s0-s21 3500: loss 1.5490 val_nll 1.6358 (329s)
+P-noise-s0-s21 3750: loss 1.5619 val_nll 1.6282 (349s)
+P-noise-s0-s21 4000: loss 1.5428 val_nll 1.6513 (369s)
+P-noise-s0-s21 4250: loss 1.5443 val_nll 1.6288 (388s)
+P-noise-s0-s21 4500: loss 1.5926 val_nll 1.6372 (408s)
+P-noise-s0-s21 4750: loss 1.5431 val_nll 1.6366 (428s)
+P-noise-s0-s21 5000: loss 1.5339 val_nll 1.6457 (447s)
+P-noise-s0-s21 5250: loss 1.5628 val_nll 1.6219 (467s)
+P-noise-s0-s21 5500: loss 1.5325 val_nll 1.6390 (487s)
+P-noise-s0-s21 5750: loss 1.5889 val_nll 1.6435 (507s)
+P-noise-s0-s21 6000: loss 1.5642 val_nll 1.6320 (526s)
+P-noise-s0-s21 6250: loss 1.5643 val_nll 1.6360 (546s)
+P-noise-s0-s21 6500: loss 1.5727 val_nll 1.6400 (566s)
+P-noise-s0-s21 6750: loss 1.5476 val_nll 1.6440 (585s)
+P-noise-s0-s21 7000: loss 1.5596 val_nll 1.6545 (605s)
+P-noise-s0-s21 7250: loss 1.5722 val_nll 1.6410 (625s)
+P-noise-s0-s21 7500: loss 1.5851 val_nll 1.6361 (645s)
+P-noise-s0-s21 7750: loss 1.5560 val_nll 1.6341 (664s)
+P-noise-s0-s21 8000: loss 1.5725 val_nll 1.6231 (684s)
+P-noise-s0-s21 8250: loss 1.5143 val_nll 1.6196 (704s)
+P-noise-s0-s21 8500: loss 1.4852 val_nll 1.6128 (723s)
+P-noise-s0-s21 8750: loss 1.5278 val_nll 1.5956 (743s)
+P-noise-s0-s21 9000: loss 1.4967 val_nll 1.5818 (763s)
+P-noise-s0-s21 9250: loss 1.4713 val_nll 1.5743 (780s)
+P-noise-s0-s21 9500: loss 1.4725 val_nll 1.5593 (795s)
+P-noise-s0-s21 9750: loss 1.4167 val_nll 1.5389 (805s)
+P-noise-s0-s21 10000: loss 1.4045 val_nll 1.5191 (814s)
+P-noise-s0-s21 depth_nll 1:2.3276 2:1.5192 3:1.5094 4:1.5171 5:1.5350 6:1.5537
+wandb: updating run metadata
+wandb: uploading output.log
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▅▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇▇█████
+wandb:  grad_norm ▁▄▄▅▄▃▃▃▃▇▄▅▃▄▃▃▄▃▃▃▄▄▅▅▂▂▃▂▂▃▃▄▃▃▃▃▃▄█▇
+wandb:    lr_mult ▇█████████████████████████████████▆▆▅▄▄▁
+wandb: total_loss █▇▆▅▅▄▅▄▅▄▄▄▅▅▆▄▅▅▅▅▅▅▅▅▄▅▆▅▅▄▅▅▄▄▄▃▃▃▂▁
+wandb: train_loss █▅▅▄▅▆▅▄▆▅▅▆▆▅▅▅▆▆▅▆▅▆▅▅▅▆▅▆▆▆▆▅▅▅▄▃▅▄▃▁
+wandb:    val_nll █▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 2.32765
+wandb:   depth_nll/2 1.51919
+wandb:   depth_nll/3 1.50937
+wandb:   depth_nll/4 1.51714
+wandb:   depth_nll/5 1.53501
+wandb:   depth_nll/6 1.55366
+wandb:       elapsed 814.23399
+wandb: final_val_nll 1.51913
+wandb:     grad_norm 1.14041
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run P-noise-s0-s21 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/b3mrvge0
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_161914-b3mrvge0/logs

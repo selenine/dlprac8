@@ -1,0 +1,80 @@
+T-ref-s41: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run jacevqu3
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_175648-jacevqu3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run T-ref-s41
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/jacevqu3
+T-ref-s41 250: loss 1.5973 val_nll 1.6707 (17s)
+T-ref-s41 500: loss 1.4619 val_nll 1.5680 (23s)
+T-ref-s41 750: loss 1.4384 val_nll 1.5856 (31s)
+T-ref-s41 1000: loss 1.4253 val_nll 1.5700 (37s)
+T-ref-s41 1250: loss 1.4075 val_nll 1.5545 (42s)
+T-ref-s41 1500: loss 1.4103 val_nll 1.5434 (48s)
+T-ref-s41 1750: loss 1.3961 val_nll 1.5384 (54s)
+T-ref-s41 2000: loss 1.4429 val_nll 1.5577 (60s)
+T-ref-s41 2250: loss 1.4553 val_nll 1.5566 (65s)
+T-ref-s41 2500: loss 1.4550 val_nll 1.5663 (71s)
+T-ref-s41 2750: loss 1.4034 val_nll 1.5401 (85s)
+T-ref-s41 3000: loss 1.4126 val_nll 1.5539 (101s)
+T-ref-s41 3250: loss 1.4497 val_nll 1.5430 (117s)
+T-ref-s41 3500: loss 1.4113 val_nll 1.5341 (134s)
+T-ref-s41 3750: loss 1.4690 val_nll 1.5607 (150s)
+T-ref-s41 4000: loss 1.4328 val_nll 1.5521 (167s)
+T-ref-s41 4250: loss 1.4318 val_nll 1.5208 (183s)
+T-ref-s41 4500: loss 1.4680 val_nll 1.5522 (200s)
+T-ref-s41 4750: loss 1.4526 val_nll 1.5370 (216s)
+T-ref-s41 5000: loss 1.4674 val_nll 1.5728 (233s)
+T-ref-s41 5250: loss 1.4487 val_nll 1.5370 (249s)
+T-ref-s41 5500: loss 1.4440 val_nll 1.5387 (266s)
+T-ref-s41 5750: loss 1.4840 val_nll 1.5538 (282s)
+T-ref-s41 6000: loss 1.4154 val_nll 1.5308 (298s)
+T-ref-s41 6250: loss 1.4223 val_nll 1.5563 (315s)
+T-ref-s41 6500: loss 1.4162 val_nll 1.5221 (331s)
+T-ref-s41 6750: loss 1.4469 val_nll 1.5241 (347s)
+T-ref-s41 7000: loss 1.3945 val_nll 1.5524 (364s)
+T-ref-s41 7250: loss 1.4269 val_nll 1.5211 (380s)
+T-ref-s41 7500: loss 1.3835 val_nll 1.4993 (397s)
+T-ref-s41 7750: loss 1.3211 val_nll 1.4992 (413s)
+T-ref-s41 8000: loss 1.3527 val_nll 1.5004 (430s)
+T-ref-s41 8250: loss 1.3269 val_nll 1.4937 (446s)
+T-ref-s41 8500: loss 1.3535 val_nll 1.4868 (462s)
+T-ref-s41 8750: loss 1.3338 val_nll 1.4627 (479s)
+T-ref-s41 9000: loss 1.2953 val_nll 1.4436 (495s)
+T-ref-s41 9250: loss 1.2163 val_nll 1.4151 (512s)
+T-ref-s41 9500: loss 1.2054 val_nll 1.4057 (528s)
+T-ref-s41 9750: loss 1.1651 val_nll 1.3773 (544s)
+T-ref-s41 10000: loss 1.1179 val_nll 1.3481 (561s)
+T-ref-s41 depth_nll 1:1.3717 2:1.3563 3:1.3494 4:1.3481 5:1.3512 6:1.3575
+wandb: updating run metadata
+wandb: uploading output.log; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇█████
+wandb:  grad_norm █▃▂▂▂▂▁▁▂▂▂▁▂▂▂▁▁▁▂▂▂▂▁▁▂▁▁▁▂▁▁▁▁▁▁▁▂▁▂▁
+wandb:    lr_mult ███████████████████████████████▇▇▆▆▅▃▂▂▁
+wandb: total_loss █▇▇▇▆▇▆▆▆▆▇▇▆▆▆▆▆▇▆▆▇▆▆▆▆▆▆▆▆▆▅▇▅▅▆▄▄▂▂▁
+wandb: train_loss █▄▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▆▆▆▅▅▅▆▆▆▅▅▅▅▆▅▅▅▅▆▅▅▅▅▆▅▅▅▅▄▄▄▄▄▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.37173
+wandb:   depth_nll/2 1.35628
+wandb:   depth_nll/3 1.34936
+wandb:   depth_nll/4 1.34811
+wandb:   depth_nll/5 1.35121
+wandb:   depth_nll/6 1.35749
+wandb:       elapsed 560.31275
+wandb: final_val_nll 1.34811
+wandb:     grad_norm 1.23984
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run T-ref-s41 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/jacevqu3
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_175648-jacevqu3/logs

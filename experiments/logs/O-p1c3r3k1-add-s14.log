@@ -28,3 +28,40 @@ O-p1c3r3k1-add-s14 5250: loss 1.3567 val_nll 1.4743 (640s)
 O-p1c3r3k1-add-s14 5500: loss 1.3598 val_nll 1.4951 (669s)
 O-p1c3r3k1-add-s14 5750: loss 1.3525 val_nll 1.4981 (697s)
 O-p1c3r3k1-add-s14 6000: loss 1.3305 val_nll 1.4829 (726s)
+O-p1c3r3k1-add-s14 6250: loss 1.3488 val_nll 1.5040 (755s)
+O-p1c3r3k1-add-s14 6500: loss 1.3523 val_nll 1.4911 (784s)
+O-p1c3r3k1-add-s14 6750: loss 1.3333 val_nll 1.4942 (813s)
+O-p1c3r3k1-add-s14 7000: loss 1.3256 val_nll 1.4878 (842s)
+O-p1c3r3k1-add-s14 7250: loss 1.2998 val_nll 1.4668 (871s)
+O-p1c3r3k1-add-s14 7500: loss 1.3005 val_nll 1.4776 (900s)
+O-p1c3r3k1-add-s14 7750: loss 1.3091 val_nll 1.4572 (929s)
+O-p1c3r3k1-add-s14 8000: loss 1.3392 val_nll 1.4527 (953s)
+O-p1c3r3k1-add-s14 8250: loss 1.2922 val_nll 1.4438 (975s)
+O-p1c3r3k1-add-s14 8500: loss 1.2620 val_nll 1.4389 (997s)
+O-p1c3r3k1-add-s14 8750: loss 1.2425 val_nll 1.4170 (1020s)
+O-p1c3r3k1-add-s14 9000: loss 1.1991 val_nll 1.3980 (1042s)
+O-p1c3r3k1-add-s14 9250: loss 1.1695 val_nll 1.3978 (1064s)
+O-p1c3r3k1-add-s14 9500: loss 1.1761 val_nll 1.3785 (1086s)
+O-p1c3r3k1-add-s14 9750: loss 1.1143 val_nll 1.3700 (1106s)
+O-p1c3r3k1-add-s14 10000: loss 1.0630 val_nll 1.3535 (1120s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▄▅▅▅▅▅▅▅▅▅▅▆▆▆▇▇▇▇▇▇████
+wandb:  grad_norm ▅▇▃▃▃▄▃▄▃▄▃▂▃▂▃▂▃▃▃▃▅▃▃▄▁▂▄▃▃▂▂▂▅▄▄▃▄▅▅█
+wandb:    lr_mult ▁█████████████████████████████▅▅▅▄▄▃▃▂▂▁
+wandb: total_loss █▆▃▂▃▃▃▃▃▂▂▂▂▂▃▂▂▃▂▂▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁
+wandb: train_loss █▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁
+wandb:    val_nll █▆▆▅▅▅▅▅▅▅▅▅▅▅▅▅▄▅▄▄▄▅▅▄▅▅▅▅▄▄▄▄▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 1119.73752
+wandb: final_val_nll 1.35354
+wandb:     grad_norm 1.3807
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.25432
+wandb:    train_loss 1.06299
+wandb:       val_nll 1.35354
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_155930-qj2xci3o
+wandb: Find logs at: ./wandb/offline-run-20261120_155930-qj2xci3o/logs

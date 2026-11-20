@@ -1,0 +1,80 @@
+S-embwd.1-s32: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run 63uob3jd
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_173500-63uob3jd
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run S-embwd.1-s32
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/63uob3jd
+S-embwd.1-s32 250: loss 1.5836 val_nll 1.6896 (35s)
+S-embwd.1-s32 500: loss 1.5069 val_nll 1.6101 (42s)
+S-embwd.1-s32 750: loss 1.4953 val_nll 1.5675 (48s)
+S-embwd.1-s32 1000: loss 1.4830 val_nll 1.6042 (55s)
+S-embwd.1-s32 1250: loss 1.4496 val_nll 1.5559 (62s)
+S-embwd.1-s32 1500: loss 1.3946 val_nll 1.5412 (68s)
+S-embwd.1-s32 1750: loss 1.4390 val_nll 1.5592 (77s)
+S-embwd.1-s32 2000: loss 1.4063 val_nll 1.5332 (82s)
+S-embwd.1-s32 2250: loss 1.4913 val_nll 1.6092 (88s)
+S-embwd.1-s32 2500: loss 1.4057 val_nll 1.5187 (125s)
+S-embwd.1-s32 2750: loss 1.4084 val_nll 1.5346 (133s)
+S-embwd.1-s32 3000: loss 1.4115 val_nll 1.5363 (151s)
+S-embwd.1-s32 3250: loss 1.4099 val_nll 1.5142 (163s)
+S-embwd.1-s32 3500: loss 1.4197 val_nll 1.5447 (175s)
+S-embwd.1-s32 3750: loss 1.4359 val_nll 1.5584 (189s)
+S-embwd.1-s32 4000: loss 1.4436 val_nll 1.5188 (204s)
+S-embwd.1-s32 4250: loss 1.4414 val_nll 1.5545 (220s)
+S-embwd.1-s32 4500: loss 1.4591 val_nll 1.5415 (235s)
+S-embwd.1-s32 4750: loss 1.5017 val_nll 1.5440 (250s)
+S-embwd.1-s32 5000: loss 1.4620 val_nll 1.5523 (266s)
+S-embwd.1-s32 5250: loss 1.4322 val_nll 1.5285 (281s)
+S-embwd.1-s32 5500: loss 1.4327 val_nll 1.5225 (296s)
+S-embwd.1-s32 5750: loss 1.4082 val_nll 1.5251 (311s)
+S-embwd.1-s32 6000: loss 1.4495 val_nll 1.5498 (327s)
+S-embwd.1-s32 6250: loss 1.4253 val_nll 1.5201 (342s)
+S-embwd.1-s32 6500: loss 1.4576 val_nll 1.5657 (358s)
+S-embwd.1-s32 6750: loss 1.4243 val_nll 1.5285 (373s)
+S-embwd.1-s32 7000: loss 1.4063 val_nll 1.5310 (388s)
+S-embwd.1-s32 7250: loss 1.4384 val_nll 1.5138 (404s)
+S-embwd.1-s32 7500: loss 1.4551 val_nll 1.5153 (419s)
+S-embwd.1-s32 7750: loss 1.3805 val_nll 1.5077 (458s)
+S-embwd.1-s32 8000: loss 1.4074 val_nll 1.5026 (471s)
+S-embwd.1-s32 8250: loss 1.3254 val_nll 1.4954 (486s)
+S-embwd.1-s32 8500: loss 1.3336 val_nll 1.4677 (501s)
+S-embwd.1-s32 8750: loss 1.2918 val_nll 1.4752 (515s)
+S-embwd.1-s32 9000: loss 1.2853 val_nll 1.4423 (530s)
+S-embwd.1-s32 9250: loss 1.2493 val_nll 1.4349 (545s)
+S-embwd.1-s32 9500: loss 1.2199 val_nll 1.4120 (560s)
+S-embwd.1-s32 9750: loss 1.1822 val_nll 1.3735 (574s)
+S-embwd.1-s32 10000: loss 1.0949 val_nll 1.3479 (589s)
+S-embwd.1-s32 depth_nll 1:1.3660 2:1.3529 3:1.3474 4:1.3479 5:1.3527 6:1.3601
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▇▇▇▇▇▇▇▇▇█
+wandb:  grad_norm █▅▂▂▂▂▁▂▂▁▂▂▂▁▁▂▁▁▂▂▂▂▁▁▁▂▂▁▁▂▂▁▂▂▂▂▂▂▁▃
+wandb:    lr_mult ▆████████████████████████████████▇▄▄▃▂▂▁
+wandb: total_loss █▄▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁
+wandb: train_loss █▇▇▇▆▇▇▇▅▆▇▇▅▆▇▆▆▆▆█▆▆▆▇▆▆▆▆▆▅▅▆▅▄▄▂▃▃▃▁
+wandb:    val_nll █▆▅▆▅▅▅▅▆▄▅▅▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▄▄▄▄▃▄▃▃▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.36603
+wandb:   depth_nll/2 1.35293
+wandb:   depth_nll/3 1.34742
+wandb:   depth_nll/4 1.34794
+wandb:   depth_nll/5 1.35266
+wandb:   depth_nll/6 1.36009
+wandb:       elapsed 588.08373
+wandb: final_val_nll 1.34794
+wandb:     grad_norm 1.22221
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run S-embwd.1-s32 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/63uob3jd
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_173500-63uob3jd/logs

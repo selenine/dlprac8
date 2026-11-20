@@ -52,3 +52,9 @@ From M on, every sweep re-runs the ref with the fast compile flags (numerics dif
 
 **New protocol from N on:** 4 seeds/config (11–14), ref = 1.3615. Promote anything < 1.3575 to 8 more seeds.
 | N | 4-seed means: **prelude1+core3×2+coda1, inject add 1.3493 (−.012 vs ref, ~4σ)**; same no-inject 1.3541; core5×2 1.3580; inject adapter 1.3639 (+28k params). → recurrent depth with additive re-injection is the first real win. |
+| O | confirm: p1c3r2k1-add seeds 15–18 1.3595 → **pooled 8 seeds 1.3544** (N's 1.3493 was partly luck). c5r2-add 1.3534, p1c3r3k1-add 1.3555, p1c3r4k1-add 1.3575. All recurrent variants ≈ −0.007 vs ref and indistinguishable; more repeats don't help. **New base: prelude1+core3×2+coda1, inject add.** |
+| P | (p1c3r2k1 base) ref 1.3575; **random depth (mean 2.5, bptt 2) 1.3578 at depth 2 but ≈1.350 at eval depth 3–4** (paired, every seed −.007…−.010; fixed-depth model collapses beyond depth 3); adapter identity-init 1.3634 (adapter itself hurts); Huginn noise s0 1.5131 (bad at fixed depth). **New base: rand_repeats 2.5, bptt 2, eval_repeats 4.** |
+| S | (rand-depth base, eval depth 4; base P-rand 3 seeds 1.3497) emb wd .1 1.3504; late dropout (on at 50%) 1.3544; iteration embeddings 1.3576; per-iteration LoRA r2 1.3579 → **none help**. Iteration embeddings/LoRA likely hurt because depths ≥4 are rarely sampled in training yet used at eval. |
+
+Note 2026-11-20: container memory limit 29.2 GB; 16 random-depth runs OOM-killed 5 runs silently (S + P-rand s23, re-run). Random-depth sweeps use 12 jobs.
+| T | ref 1.3530 → **pooled with P-rand: base = 1.3519 (8 seeds)**. width144 + 4 unique blocks (p1c2k1, mlp384, 994k) 1.3506 (−.001, noise); z-loss 1e-4 1.3554 (worse). Keep base. |

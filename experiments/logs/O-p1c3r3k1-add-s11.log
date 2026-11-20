@@ -28,3 +28,40 @@ O-p1c3r3k1-add-s11 5250: loss 1.3635 val_nll 1.4912 (639s)
 O-p1c3r3k1-add-s11 5500: loss 1.3167 val_nll 1.4794 (667s)
 O-p1c3r3k1-add-s11 5750: loss 1.3425 val_nll 1.4858 (696s)
 O-p1c3r3k1-add-s11 6000: loss 1.3309 val_nll 1.4769 (725s)
+O-p1c3r3k1-add-s11 6250: loss 1.3502 val_nll 1.4642 (753s)
+O-p1c3r3k1-add-s11 6500: loss 1.3229 val_nll 1.4951 (783s)
+O-p1c3r3k1-add-s11 6750: loss 1.3114 val_nll 1.4790 (811s)
+O-p1c3r3k1-add-s11 7000: loss 1.3435 val_nll 1.4940 (840s)
+O-p1c3r3k1-add-s11 7250: loss 1.3279 val_nll 1.4873 (869s)
+O-p1c3r3k1-add-s11 7500: loss 1.3194 val_nll 1.4746 (898s)
+O-p1c3r3k1-add-s11 7750: loss 1.2876 val_nll 1.4641 (927s)
+O-p1c3r3k1-add-s11 8000: loss 1.2714 val_nll 1.4585 (951s)
+O-p1c3r3k1-add-s11 8250: loss 1.2881 val_nll 1.4367 (973s)
+O-p1c3r3k1-add-s11 8500: loss 1.2709 val_nll 1.4190 (995s)
+O-p1c3r3k1-add-s11 8750: loss 1.2273 val_nll 1.4211 (1017s)
+O-p1c3r3k1-add-s11 9000: loss 1.2061 val_nll 1.4039 (1039s)
+O-p1c3r3k1-add-s11 9250: loss 1.1864 val_nll 1.3963 (1062s)
+O-p1c3r3k1-add-s11 9500: loss 1.1506 val_nll 1.3854 (1084s)
+O-p1c3r3k1-add-s11 9750: loss 1.1222 val_nll 1.3716 (1104s)
+O-p1c3r3k1-add-s11 10000: loss 1.0604 val_nll 1.3597 (1119s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇█████
+wandb:  grad_norm ▁▃██▆▄▅▅▄▃▄▆▄▄▅▆▃▄▄▃▅▄▄▅▅▄▅▅▅▄▄▅▅▅▅▆▆▇██
+wandb:    lr_mult ▃▇███████████████████████████▆▆▅▅▄▄▃▃▂▂▁
+wandb: total_loss █▄▄▄▄▃▄▄▃▄▄▃▄▄▃▄▄▄▃▃▃▄▃▄▄▄▄▄▄▄▃▃▃▃▃▃▂▂▂▁
+wandb: train_loss ▇██▇▇▇▇▇▇▆▇▆▇▇▇▇▇▆▇▆▇▇▆▇▆▇▇▅▆▆▆▆▅▅▆▄▃▃▃▁
+wandb:    val_nll █▅▅▅▄▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▂▂▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 1118.32731
+wandb: final_val_nll 1.35974
+wandb:     grad_norm 1.32838
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.25304
+wandb:    train_loss 1.06042
+wandb:       val_nll 1.35974
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_155930-zimqmf0d
+wandb: Find logs at: ./wandb/offline-run-20261120_155930-zimqmf0d/logs

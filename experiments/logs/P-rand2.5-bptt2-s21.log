@@ -1,0 +1,80 @@
+P-rand2.5-bptt2-s21: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_161914-t4r3s7at
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run P-rand2.5-bptt2-s21
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/t4r3s7at
+P-rand2.5-bptt2-s21 250: loss 1.6234 val_nll 1.6668 (127s)
+P-rand2.5-bptt2-s21 500: loss 1.4536 val_nll 1.5785 (147s)
+P-rand2.5-bptt2-s21 750: loss 1.4385 val_nll 1.5378 (167s)
+P-rand2.5-bptt2-s21 1000: loss 1.4213 val_nll 1.5518 (186s)
+P-rand2.5-bptt2-s21 1250: loss 1.4901 val_nll 1.5780 (206s)
+P-rand2.5-bptt2-s21 1500: loss 1.4220 val_nll 1.5191 (225s)
+P-rand2.5-bptt2-s21 1750: loss 1.4541 val_nll 1.5329 (245s)
+P-rand2.5-bptt2-s21 2000: loss 1.4083 val_nll 1.5571 (264s)
+P-rand2.5-bptt2-s21 2250: loss 1.4160 val_nll 1.5371 (284s)
+P-rand2.5-bptt2-s21 2500: loss 1.4356 val_nll 1.5314 (304s)
+P-rand2.5-bptt2-s21 2750: loss 1.4009 val_nll 1.5145 (324s)
+P-rand2.5-bptt2-s21 3000: loss 1.4253 val_nll 1.5332 (343s)
+P-rand2.5-bptt2-s21 3250: loss 1.4056 val_nll 1.5200 (363s)
+P-rand2.5-bptt2-s21 3500: loss 1.3862 val_nll 1.5182 (382s)
+P-rand2.5-bptt2-s21 3750: loss 1.4296 val_nll 1.5308 (402s)
+P-rand2.5-bptt2-s21 4000: loss 1.4400 val_nll 1.5278 (422s)
+P-rand2.5-bptt2-s21 4250: loss 1.4118 val_nll 1.5269 (442s)
+P-rand2.5-bptt2-s21 4500: loss 1.4442 val_nll 1.5146 (461s)
+P-rand2.5-bptt2-s21 4750: loss 1.3951 val_nll 1.5299 (481s)
+P-rand2.5-bptt2-s21 5000: loss 1.3981 val_nll 1.5183 (501s)
+P-rand2.5-bptt2-s21 5250: loss 1.4339 val_nll 1.5457 (520s)
+P-rand2.5-bptt2-s21 5500: loss 1.3626 val_nll 1.5343 (540s)
+P-rand2.5-bptt2-s21 5750: loss 1.4401 val_nll 1.5320 (559s)
+P-rand2.5-bptt2-s21 6000: loss 1.4209 val_nll 1.5160 (579s)
+P-rand2.5-bptt2-s21 6250: loss 1.4383 val_nll 1.5326 (599s)
+P-rand2.5-bptt2-s21 6500: loss 1.4599 val_nll 1.5286 (618s)
+P-rand2.5-bptt2-s21 6750: loss 1.3942 val_nll 1.5245 (638s)
+P-rand2.5-bptt2-s21 7000: loss 1.4114 val_nll 1.5204 (658s)
+P-rand2.5-bptt2-s21 7250: loss 1.4181 val_nll 1.5149 (677s)
+P-rand2.5-bptt2-s21 7500: loss 1.4204 val_nll 1.5021 (697s)
+P-rand2.5-bptt2-s21 7750: loss 1.3966 val_nll 1.4963 (716s)
+P-rand2.5-bptt2-s21 8000: loss 1.4089 val_nll 1.4922 (736s)
+P-rand2.5-bptt2-s21 8250: loss 1.3253 val_nll 1.4717 (756s)
+P-rand2.5-bptt2-s21 8500: loss 1.3023 val_nll 1.4716 (774s)
+P-rand2.5-bptt2-s21 8750: loss 1.3305 val_nll 1.4352 (790s)
+P-rand2.5-bptt2-s21 9000: loss 1.3185 val_nll 1.4413 (802s)
+P-rand2.5-bptt2-s21 9250: loss 1.2979 val_nll 1.4295 (811s)
+P-rand2.5-bptt2-s21 9500: loss 1.2536 val_nll 1.4000 (820s)
+P-rand2.5-bptt2-s21 9750: loss 1.1992 val_nll 1.3779 (825s)
+P-rand2.5-bptt2-s21 10000: loss 1.1776 val_nll 1.3592 (829s)
+P-rand2.5-bptt2-s21 depth_nll 1:1.3735 2:1.3592 3:1.3521 4:1.3511 5:1.3546 6:1.3611
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 1002-1039, summary, console lines 38-40
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▅▆▆▇▇▇▇▇▇▇▇▇▇█████
+wandb:  grad_norm ▂▂▄▄▂▄▃▂▂▂▁▃▆▃▁▄▅▅▃▃▅▄▅▂▃▅▁▅▅▅▅▅▁▅▄▆▆▄█▇
+wandb:    lr_mult ███████████████████████████▇▇▇▅▄▄▄▃▃▂▂▂▁
+wandb: total_loss █▄▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss █▄▄▄▃▃▃▄▄▃▃▄▃▃▃▃▄▃▃▃▃▃▃▃▃▄▃▃▃▃▃▃▃▃▃▃▂▃▂▁
+wandb:    val_nll █▆▅▅▆▅▅▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▄▄▄▄▃▃▃▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.37349
+wandb:   depth_nll/2 1.35923
+wandb:   depth_nll/3 1.35206
+wandb:   depth_nll/4 1.35112
+wandb:   depth_nll/5 1.35465
+wandb:   depth_nll/6 1.36109
+wandb:       elapsed 829.37201
+wandb: final_val_nll 1.35923
+wandb:     grad_norm 1.36393
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run P-rand2.5-bptt2-s21 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/t4r3s7at
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_161914-t4r3s7at/logs

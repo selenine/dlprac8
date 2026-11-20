@@ -1,0 +1,79 @@
+P-adapt-id-s23: params 941540 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_161914-2t8syul2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run P-adapt-id-s23
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/2t8syul2
+P-adapt-id-s23 250: loss 1.5389 val_nll 1.6319 (13s)
+P-adapt-id-s23 500: loss 1.4252 val_nll 1.5766 (23s)
+P-adapt-id-s23 750: loss 1.4358 val_nll 1.5362 (34s)
+P-adapt-id-s23 1000: loss 1.4141 val_nll 1.5350 (48s)
+P-adapt-id-s23 1250: loss 1.4089 val_nll 1.5130 (64s)
+P-adapt-id-s23 1500: loss 1.4095 val_nll 1.5166 (80s)
+P-adapt-id-s23 1750: loss 1.3897 val_nll 1.5170 (99s)
+P-adapt-id-s23 2000: loss 1.3728 val_nll 1.5169 (138s)
+P-adapt-id-s23 2250: loss 1.4097 val_nll 1.5005 (158s)
+P-adapt-id-s23 2500: loss 1.3684 val_nll 1.5238 (179s)
+P-adapt-id-s23 2750: loss 1.3805 val_nll 1.4917 (199s)
+P-adapt-id-s23 3000: loss 1.3466 val_nll 1.4939 (219s)
+P-adapt-id-s23 3250: loss 1.3642 val_nll 1.4985 (240s)
+P-adapt-id-s23 3500: loss 1.3616 val_nll 1.4967 (260s)
+P-adapt-id-s23 3750: loss 1.3673 val_nll 1.5090 (280s)
+P-adapt-id-s23 4000: loss 1.3595 val_nll 1.5070 (301s)
+P-adapt-id-s23 4250: loss 1.3607 val_nll 1.5034 (321s)
+P-adapt-id-s23 4500: loss 1.3838 val_nll 1.4963 (341s)
+P-adapt-id-s23 4750: loss 1.3416 val_nll 1.4990 (362s)
+P-adapt-id-s23 5000: loss 1.3557 val_nll 1.4919 (382s)
+P-adapt-id-s23 5250: loss 1.3853 val_nll 1.4901 (403s)
+P-adapt-id-s23 5500: loss 1.4000 val_nll 1.4926 (423s)
+P-adapt-id-s23 5750: loss 1.3676 val_nll 1.4843 (443s)
+P-adapt-id-s23 6000: loss 1.3828 val_nll 1.4881 (464s)
+P-adapt-id-s23 6250: loss 1.3782 val_nll 1.4816 (484s)
+P-adapt-id-s23 6500: loss 1.3631 val_nll 1.4991 (505s)
+P-adapt-id-s23 6750: loss 1.3826 val_nll 1.4835 (525s)
+P-adapt-id-s23 7000: loss 1.3528 val_nll 1.4903 (545s)
+P-adapt-id-s23 7250: loss 1.3435 val_nll 1.4868 (565s)
+P-adapt-id-s23 7500: loss 1.3563 val_nll 1.4804 (586s)
+P-adapt-id-s23 7750: loss 1.3650 val_nll 1.4620 (606s)
+P-adapt-id-s23 8000: loss 1.3152 val_nll 1.4536 (627s)
+P-adapt-id-s23 8250: loss 1.2931 val_nll 1.4631 (647s)
+P-adapt-id-s23 8500: loss 1.2549 val_nll 1.4562 (667s)
+P-adapt-id-s23 8750: loss 1.2692 val_nll 1.4202 (688s)
+P-adapt-id-s23 9000: loss 1.2686 val_nll 1.4598 (708s)
+P-adapt-id-s23 9250: loss 1.2224 val_nll 1.4091 (728s)
+P-adapt-id-s23 9500: loss 1.1594 val_nll 1.3937 (749s)
+P-adapt-id-s23 9750: loss 1.1386 val_nll 1.3786 (768s)
+P-adapt-id-s23 10000: loss 1.0652 val_nll 1.3632 (786s)
+P-adapt-id-s23 depth_nll 1:15.0788 2:1.3632 3:3.8698 4:3.6809 5:3.7202 6:3.7155
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▃▃▃▃▄▄▄▅▅▆▆▆▆▆▆▆▆▆▇▇▇▇▇█
+wandb:  grad_norm ▇▂▄▄▃▄▁▄▃▃▄▄▄▂▃▂▂▃▂▂▂▁▃▂▃▂▃▂▄▄▃▄▃▃▄▇▄▇▅█
+wandb:    lr_mult ███████████████████████████▇▇▆▅▅▄▄▄▄▃▃▃▁
+wandb: total_loss █▇▆▅▆▅▅▅▅▆▅▅▅▅▅▆▅▆▅▆▅▅▅▆▅▅▅▅▅▅▄▄▄▄▃▂▃▂▁▁
+wandb: train_loss █▆▆▅▆▅▅▅▅▅▅▄▅▅▅▄▅▄▅▅▅▅▄▄▅▄▅▄▅▄▄▄▄▄▃▃▃▃▁▁
+wandb:    val_nll █▇▆▅▅▅▅▅▅▅▄▄▅▄▅▅▅▄▅▄▄▄▄▄▄▅▄▄▄▄▄▃▄▃▂▄▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 15.07883
+wandb:   depth_nll/2 1.36316
+wandb:   depth_nll/3 3.86984
+wandb:   depth_nll/4 3.68094
+wandb:   depth_nll/5 3.72018
+wandb:   depth_nll/6 3.7155
+wandb:       elapsed 785.42871
+wandb: final_val_nll 1.36316
+wandb:     grad_norm 2.32714
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run P-adapt-id-s23 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/2t8syul2
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_161914-2t8syul2/logs

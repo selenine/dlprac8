@@ -29,6 +29,18 @@ class Cfg:
     repeats: int = 1             # fixed number of core repeats (weight tying across depth)
     coda: int = 0
     inject: str = "none"         # core-repeat input injection: none | add | adapter
+    adapter_init: str = "random" # adapter: random | identity ([I I], i.e. starts equal to inject add)
+    init_state: str = "prelude"  # core start state: prelude (s0 = prelude output) | noise (Huginn: s0 ~ N, inject every iter)
+    init_noise: float = 1.0      # noise s0 std, relative to rms of the prelude output
+    rand_repeats: float = 0.0    # >0: train with random core depth (log-normal Poisson, this mean); eval uses repeats
+    max_repeats: int = 6         # clip for sampled depth
+    bptt: int = 0                # >0: gradient only through the last bptt core iterations (others no_grad)
+    eval_repeats: int = 0        # >0: core depth used at evaluation (test-time depth scaling)
+    iter_embed: bool = False     # learned vector added to the state at the start of each core iteration
+    lora_rank: int = 0           # relaxed recursion: per-iteration LoRA (rank r) on q/kv/o/up/down of core blocks
+    emb_wd: float = 0.0          # decoupled AdamW weight decay on embedding tables (token/position/value/bigram)
+    dropout_start: float = 0.0   # late dropout: dropout is 0 until this fraction of training, then `dropout`
+    zloss: float = 0.0           # z-loss weight on logsumexp(main logits)^2
     pattern: str = "G"           # repeating per-unique-block attention type: G global, L sliding window
     window: int = 64
     global_pos: str = "rope"     # rope | nope
@@ -92,8 +104,23 @@ def rope(x, base):
     return torch.cat([a * cos - b * sin, a * sin + b * cos], -1)
 
 
+class RLinear(nn.Linear):
+    """Linear with optional per-iteration LoRA deltas (relaxed recursive transformer). B starts at zero."""
+
+    def __init__(self, i, o, n_it=0, rank=0):
+        super().__init__(i, o, bias=False)
+        self.lora_A = nn.ParameterList(nn.Parameter(torch.randn(rank, i) * i ** -0.5) for _ in range(n_it))
+        self.lora_B = nn.ParameterList(nn.Parameter(torch.zeros(o, rank)) for _ in range(n_it))
+
+    def forward(self, x, it=None):
+        y = F.linear(x, self.weight)
+        if it is not None and len(self.lora_A):
+            y = y + F.linear(F.linear(x, self.lora_A[it]), self.lora_B[it])
+        return y
+
+
 class Attention(nn.Module):
-    def __init__(self, c, local):
+    def __init__(self, c, local, n_it=0):
         super().__init__()
         d, H, G = c.width, c.heads, c.kv_heads or c.heads
         assert H % G == 0, "heads must be a multiple of kv_heads"
@@ -101,9 +128,10 @@ class Attention(nn.Module):
         self.H, self.G, self.hd, self.c = H, G, hd, c
         self.window = c.window if local else 0
         self.rope = (c.local_pos if local else c.global_pos) == "rope"
-        self.q = nn.Linear(d, H * hd, bias=False)
-        self.kv = nn.Linear(d, 2 * G * hd, bias=False)
-        self.o = nn.Linear(H * hd, d, bias=False)
+        R = c.lora_rank
+        self.q = RLinear(d, H * hd, n_it, R)
+        self.kv = RLinear(d, 2 * G * hd, n_it, R)
+        self.o = RLinear(H * hd, d, n_it, R)
         if c.qk_norm:
             self.qg, self.kg = nn.Parameter(torch.ones(hd)), nn.Parameter(torch.ones(hd))
         if c.parallax:
@@ -139,11 +167,11 @@ class Attention(nn.Module):
         shared = torch.ones(*p.shape[:-1], c.shared_heads, device=p.device)
         return torch.cat([shared, gate], -1)
 
-    def forward(self, x, ve=None):
+    def forward(self, x, ve=None, it=None):
         B, T, _ = x.shape
         H, G, hd = self.H, self.G, self.hd
-        q = self.q(x).view(B, T, H, hd).transpose(1, 2)
-        k, v = self.kv(x).view(B, T, 2, G, hd).permute(2, 0, 3, 1, 4)
+        q = self.q(x, it).view(B, T, H, hd).transpose(1, 2)
+        k, v = self.kv(x, it).view(B, T, 2, G, hd).permute(2, 0, 3, 1, 4)
         if ve is not None:
             v = v + ve.view(B, T, G, hd).transpose(1, 2)
         if self.c.qk_norm:
@@ -170,26 +198,26 @@ class Attention(nn.Module):
                                                dropout_p=self.c.attn_dropout if self.training else 0.0)
         if self.c.head_router != "none":
             h = h * self.route(x).to(h.dtype).transpose(1, 2)[..., None]
-        return self.o(h.transpose(1, 2).reshape(B, T, H * hd))
+        return self.o(h.transpose(1, 2).reshape(B, T, H * hd), it)
 
 
 class MLP(nn.Module):
-    def __init__(self, c):
+    def __init__(self, c, n_it=0):
         super().__init__()
         d, self.kind = c.width, c.mlp
         hid = c.mlp_hidden or (int(8 / 3 * d) // 16 * 16 if c.mlp == "swiglu" else 4 * d)
         if c.mlp == "swiglu":
-            self.up = nn.Linear(d, 2 * hid, bias=False)
+            self.up = RLinear(d, 2 * hid, n_it, c.lora_rank)
             self.beta = nn.Parameter(torch.ones(hid), requires_grad=c.learn_beta)  # x * sigmoid(beta * x)
         else:
-            self.up = nn.Linear(d, hid, bias=False)
-        self.down = nn.Linear(hid, d, bias=False)
+            self.up = RLinear(d, hid, n_it, c.lora_rank)
+        self.down = RLinear(hid, d, n_it, c.lora_rank)
 
-    def forward(self, x):
+    def forward(self, x, it=None):
         if self.kind == "swiglu":
-            a, b = self.up(x).chunk(2, -1)
-            return self.down(a * torch.sigmoid(self.beta * a) * b)
-        return self.down(F.gelu(self.up(x)))
+            a, b = self.up(x, it).chunk(2, -1)
+            return self.down(a * torch.sigmoid(self.beta * a) * b, it)
+        return self.down(F.gelu(self.up(x, it)), it)
 
 
 class DepthGDN2(nn.Module):
@@ -231,21 +259,21 @@ class DepthGDN2(nn.Module):
 
 
 class Block(nn.Module):
-    def __init__(self, c, local):
+    def __init__(self, c, local, n_it=0):
         super().__init__()
         self.n1, self.n2 = nn.RMSNorm(c.width), nn.RMSNorm(c.width)
-        self.attn, self.mlp = Attention(c, local), MLP(c)
+        self.attn, self.mlp = Attention(c, local, n_it), MLP(c, n_it)
         self.drop = nn.Dropout(c.dropout)
         if c.residual == "gdn2":
             self.wa, self.wm = DepthGDN2(c), DepthGDN2(c)
         if c.residual == "attnres":
             self.qa, self.qm = nn.Parameter(torch.zeros(c.width)), nn.Parameter(torch.zeros(c.width))
 
-    def sub_attn(self, h, ve=None):
-        return self.drop(self.attn(self.n1(h), ve))
+    def sub_attn(self, h, ve=None, it=None):
+        return self.drop(self.attn(self.n1(h), ve, it))
 
-    def sub_mlp(self, h):
-        return self.drop(self.mlp(self.n2(h)))
+    def sub_mlp(self, h, it=None):
+        return self.drop(self.mlp(self.n2(h), it))
 
 
 def attnres_mix(q, vals):
@@ -259,7 +287,12 @@ class Model(nn.Module):
         super().__init__()
         self.c = c
         n = c.prelude + c.core + c.coda
-        self.blocks = nn.ModuleList(Block(c, c.pattern[i % len(c.pattern)] == "L") for i in range(n))
+        self.n_it = max(c.repeats, c.max_repeats if c.rand_repeats else 0, c.eval_repeats)
+        lora_it = self.n_it if c.lora_rank else 0
+        self.blocks = nn.ModuleList(Block(c, c.pattern[i % len(c.pattern)] == "L",
+                                          lora_it if c.prelude <= i < c.prelude + c.core else 0) for i in range(n))
+        if c.iter_embed:
+            self.iter_embed = nn.Parameter(torch.zeros(self.n_it, c.width))
         self.order = (list(range(c.prelude)) + list(range(c.prelude, c.prelude + c.core)) * c.repeats
                       + list(range(c.prelude + c.core, n)))
         self.token = nn.Embedding(256, c.width)
@@ -268,6 +301,7 @@ class Model(nn.Module):
         self.head = None if c.tie else nn.Linear(c.width, 256, bias=False)
         if c.inject == "adapter":
             self.adapter = nn.Linear(2 * c.width, c.width, bias=False)
+        self.train_repeats = c.repeats
         if c.residual == "gdn2":
             self.w0 = DepthGDN2(c)
         if c.residual == "attnres":
@@ -286,6 +320,20 @@ class Model(nn.Module):
         self.apply(self._init)
         if c.bigram:
             nn.init.zeros_(self.bigram_embed.weight)
+        if c.inject == "adapter" and c.adapter_init == "identity":
+            with torch.no_grad():
+                eye = torch.eye(c.width)
+                self.adapter.weight.copy_(torch.cat([eye, eye], 1))
+
+    def depth(self):
+        c = self.c
+        if self.training:
+            return self.train_repeats if c.rand_repeats else c.repeats
+        return c.eval_repeats or c.repeats
+
+    def layer_order(self, r):
+        c, n = self.c, len(self.blocks)
+        return list(range(c.prelude)) + list(range(c.prelude, c.prelude + c.core)) * r + list(range(c.prelude + c.core, n))
 
     def _init(self, m):
         if isinstance(m, nn.Linear):
@@ -324,7 +372,10 @@ class Model(nn.Module):
         if c.smear:
             xp = F.pad(x[:, :-1], (0, 0, 1, 0))
             x = x + self.smear_lambda * torch.sigmoid(self.smear_gate(x)) * xp
-        L = len(self.order)
+        r = self.depth()
+        order = self.layer_order(r)
+        assert not (c.unet and order != self.order), "unet needs a fixed depth"
+        L = len(order)
         ves = [None] * L
         for j, emb in enumerate(self.value_embed):
             ve = emb(tokens)
@@ -335,31 +386,42 @@ class Model(nn.Module):
         if c.residual == "add":
             h, e = x, None
             skips = []
-            for i, bi in enumerate(self.order):
+            g0 = torch.is_grad_enabled()
+            ng_end = c.prelude + c.core * (r - c.bptt) if (self.training and c.bptt and r > c.bptt) else -1
+            recur = c.inject != "none" and (c.repeats > 1 or c.rand_repeats > 0)
+            it = None
+            for i, bi in enumerate(order):
+                in_core = c.prelude <= i < c.prelude + c.core * r
+                it = (i - c.prelude) // c.core if in_core else None
+                if in_core and c.iter_embed and (i - c.prelude) % c.core == 0:
+                    h = h + self.iter_embed[it]
                 if c.unet:
                     if i < L // 2:
                         skips.append(h)
                     elif i >= L - L // 2:
                         h = h + self.unet_lambda[L - 1 - i] * skips[L - 1 - i]
-                if bi == core_start and i >= c.prelude and c.repeats > 1 and c.inject != "none":
-                    if e is None:
+                if bi == core_start and i >= c.prelude and recur:
+                    first = e is None
+                    if first:
                         e = h
-                    elif c.inject == "add":
-                        h = h + e
-                    else:
-                        h = self.adapter(torch.cat([h, e], -1))
+                        if c.init_state == "noise":
+                            rms = e.detach().float().pow(2).mean(-1, keepdim=True).sqrt().to(e.dtype)
+                            h = torch.randn_like(e) * rms * c.init_noise
+                    if not first or c.init_state == "noise":
+                        h = h + e if c.inject == "add" else self.adapter(torch.cat([h, e], -1))
                 blk = self.blocks[bi]
-                h = h + self.skip(blk.sub_attn(h, ves[i]))
-                h = h + self.skip(blk.sub_mlp(h))
+                with torch.set_grad_enabled(g0 and not (c.prelude <= i < ng_end)):
+                    h = h + self.skip(blk.sub_attn(h, ves[i], it))
+                    h = h + self.skip(blk.sub_mlp(h, it))
         elif c.residual == "gdn2":
             S, h = self.w0(None, x)
-            for i, bi in enumerate(self.order):
+            for i, bi in enumerate(order):
                 blk = self.blocks[bi]
                 S, h = blk.wa(S, blk.sub_attn(h, ves[i]))
                 S, h = blk.wm(S, blk.sub_mlp(h))
         else:  # attnres
             vals = [x]
-            for i, bi in enumerate(self.order):
+            for i, bi in enumerate(order):
                 blk = self.blocks[bi]
                 vals.append(blk.sub_attn(attnres_mix(blk.qa, vals), ves[i]))
                 vals.append(blk.sub_mlp(attnres_mix(blk.qm, vals)))
@@ -420,8 +482,12 @@ def optimisers(model, c):
         decay = [p for p in mat]
         return [torch.optim.AdamW([dict(params=decay, weight_decay=c.wd), dict(params=other, weight_decay=0.0)],
                                   lr=c.adam_lr, betas=(0.9, 0.95), fused=True)]
+    tables = [p for n, p in model.named_parameters() if p.ndim == 2 and any(k in n for k in ("token", "position", "embed"))]
+    ids = {id(p) for p in tables}
+    rest = [p for p in other if id(p) not in ids]
+    groups = [dict(params=rest, weight_decay=0.0), dict(params=tables, weight_decay=c.emb_wd)]
     return [Muon(mat, lr=c.lr, momentum=c.momentum, wd=c.wd),
-            torch.optim.AdamW(other, lr=c.adam_lr, betas=(0.9, 0.95), weight_decay=0.0, fused=True)]
+            torch.optim.AdamW(groups, lr=c.adam_lr, betas=(0.9, 0.95), fused=True)]
 
 
 def lr_mult(step, c):
@@ -507,8 +573,11 @@ def train(c, name):
 
     def loss_fn(x, ys, mtp_w):
         h = model.hidden(x)
-        loss = F.cross_entropy(model.logits(h).flatten(0, 1), ys[0].flatten())
+        z0 = model.logits(h)
+        loss = F.cross_entropy(z0.flatten(0, 1), ys[0].flatten())
         total = loss
+        if c.zloss:
+            total = total + c.zloss * torch.logsumexp(z0.float(), -1).pow(2).mean()
         for k, (proj, nrm) in enumerate(zip(model.mtp, model.mtp_norm)):
             lk = F.cross_entropy(model.logits(nrm(proj(h))).flatten(0, 1).float(), ys[k + 1].flatten())
             total = total + mtp_w * lk
@@ -516,7 +585,23 @@ def train(c, name):
             total = total + c.balance * model.aux_loss()
         return total, loss
 
+    torch._dynamo.config.cache_size_limit = 64
     step_fn = torch.compile(loss_fn, mode=c.compile_mode) if c.compile else loss_fn
+    import random
+    depth_rng = random.Random(c.seed)
+
+    def sample_depth():
+        # Huginn-style log-normal Poisson around the mean depth
+        sigma = 0.5
+        tau = depth_rng.gauss(math.log(max(c.rand_repeats - 1, 1e-3)) - sigma ** 2 / 2, sigma)
+        lam, k, p = math.exp(tau), 0, 1.0
+        lim = math.exp(-lam)
+        while True:
+            p *= depth_rng.random()
+            if p <= lim:
+                break
+            k += 1
+        return max(1, min(c.max_repeats, 1 + k))
     if c.compile_opt:
         global newton_schulz
         newton_schulz = torch.compile(newton_schulz, dynamic=False)
@@ -536,6 +621,13 @@ def train(c, name):
         ys = [win[:, 1 + k: 257 + k] for k in range(c.mtp + 1)]
         mtp_w = c.mtp_weight * ((1 - step / c.steps) if c.mtp_decay else 1.0)
         model.train()
+        if c.rand_repeats:
+            model.train_repeats = sample_depth()
+        if c.dropout_start:  # late dropout: off, then on (one recompile)
+            p_drop = c.dropout if step >= int(c.dropout_start * c.steps) else 0.0
+            for mod in model.modules():
+                if isinstance(mod, nn.Dropout):
+                    mod.p = p_drop
         with torch.autocast("cuda", dtype=torch.bfloat16):
             total, loss = step_fn(x, ys, torch.tensor(mtp_w, device=device))
         for o in opts:
@@ -568,6 +660,15 @@ def train(c, name):
     final = log.get("val_nll_ema", log["val_nll"]) if ema is not None else log["val_nll"]
     res = dict(name=name, params=params, buffers=buffers, val_nll=log["val_nll"], final=final,
                seconds=time.time() - t0, cfg=asdict(c))
+    if c.rand_repeats or c.repeats > 1:  # test-time depth scaling: NLL at each eval depth (val_nll above is unchanged)
+        saved = c.eval_repeats
+        res["depth_nll"] = {}
+        for d in range(1, c.max_repeats + 1):
+            c.eval_repeats = d
+            res["depth_nll"][d] = language_metrics(model, val, device)["nll_nats_per_byte"]
+        c.eval_repeats = saved
+        print(f"{name} depth_nll " + " ".join(f"{d}:{v:.4f}" for d, v in res["depth_nll"].items()), flush=True)
+        run.summary.update({f"depth_nll/{d}": v for d, v in res["depth_nll"].items()})
     run.summary.update(dict(final_val_nll=final))
     run.finish()
     out = ROOT / "experiments" / "results"

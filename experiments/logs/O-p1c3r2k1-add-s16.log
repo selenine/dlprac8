@@ -36,3 +36,32 @@ O-p1c3r2k1-add-s16 7250: loss 1.3416 val_nll 1.4850 (647s)
 O-p1c3r2k1-add-s16 7500: loss 1.3578 val_nll 1.4659 (673s)
 O-p1c3r2k1-add-s16 7750: loss 1.2727 val_nll 1.4573 (699s)
 O-p1c3r2k1-add-s16 8000: loss 1.3057 val_nll 1.4508 (725s)
+O-p1c3r2k1-add-s16 8250: loss 1.2597 val_nll 1.4365 (751s)
+O-p1c3r2k1-add-s16 8500: loss 1.2842 val_nll 1.4263 (777s)
+O-p1c3r2k1-add-s16 8750: loss 1.2691 val_nll 1.4300 (803s)
+O-p1c3r2k1-add-s16 9000: loss 1.2348 val_nll 1.4206 (829s)
+O-p1c3r2k1-add-s16 9250: loss 1.1907 val_nll 1.4132 (855s)
+O-p1c3r2k1-add-s16 9500: loss 1.1852 val_nll 1.3921 (882s)
+O-p1c3r2k1-add-s16 9750: loss 1.1167 val_nll 1.3814 (908s)
+O-p1c3r2k1-add-s16 10000: loss 1.0961 val_nll 1.3631 (933s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▅▅▅▆▆▆▆▆▇▇▇███
+wandb:  grad_norm █▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▂▂
+wandb:    lr_mult █████████████████████████████▇▆▅▅▅▅▄▂▁▁▁
+wandb: total_loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: train_loss █▇▃▂▂▂▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▆▅▅▅▄▅▄▄▅▄▄▅▄▅▅▄▄▄▄▄▄▄▅▅▄▄▄▄▄▃▃▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 932.14978
+wandb: final_val_nll 1.36311
+wandb:     grad_norm 1.44142
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.30725
+wandb:    train_loss 1.09612
+wandb:       val_nll 1.36311
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_155930-tx3l3goi
+wandb: Find logs at: ./wandb/offline-run-20261120_155930-tx3l3goi/logs

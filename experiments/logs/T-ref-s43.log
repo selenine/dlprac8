@@ -1,0 +1,80 @@
+T-ref-s43: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_175648-8l4elgoj
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run T-ref-s43
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/8l4elgoj
+T-ref-s43 250: loss 1.5826 val_nll 1.6887 (16s)
+T-ref-s43 500: loss 1.4851 val_nll 1.5891 (22s)
+T-ref-s43 750: loss 1.4351 val_nll 1.5654 (29s)
+T-ref-s43 1000: loss 1.4790 val_nll 1.5842 (36s)
+T-ref-s43 1250: loss 1.4393 val_nll 1.5472 (41s)
+T-ref-s43 1500: loss 1.4729 val_nll 1.6082 (47s)
+T-ref-s43 1750: loss 1.4019 val_nll 1.5302 (53s)
+T-ref-s43 2000: loss 1.4351 val_nll 1.5674 (59s)
+T-ref-s43 2250: loss 1.4124 val_nll 1.5629 (64s)
+T-ref-s43 2500: loss 1.3870 val_nll 1.5547 (70s)
+T-ref-s43 2750: loss 1.4322 val_nll 1.5346 (81s)
+T-ref-s43 3000: loss 1.4187 val_nll 1.5487 (98s)
+T-ref-s43 3250: loss 1.4306 val_nll 1.5385 (115s)
+T-ref-s43 3500: loss 1.4290 val_nll 1.5469 (131s)
+T-ref-s43 3750: loss 1.4271 val_nll 1.5562 (148s)
+T-ref-s43 4000: loss 1.4284 val_nll 1.5530 (164s)
+T-ref-s43 4250: loss 1.4424 val_nll 1.5397 (180s)
+T-ref-s43 4500: loss 1.4209 val_nll 1.5465 (197s)
+T-ref-s43 4750: loss 1.4573 val_nll 1.5492 (213s)
+T-ref-s43 5000: loss 1.4543 val_nll 1.5602 (230s)
+T-ref-s43 5250: loss 1.3969 val_nll 1.5481 (246s)
+T-ref-s43 5500: loss 1.4427 val_nll 1.5510 (263s)
+T-ref-s43 5750: loss 1.4253 val_nll 1.5435 (279s)
+T-ref-s43 6000: loss 1.4317 val_nll 1.5261 (296s)
+T-ref-s43 6250: loss 1.4029 val_nll 1.5309 (312s)
+T-ref-s43 6500: loss 1.4074 val_nll 1.5347 (328s)
+T-ref-s43 6750: loss 1.4780 val_nll 1.5389 (344s)
+T-ref-s43 7000: loss 1.3899 val_nll 1.5167 (361s)
+T-ref-s43 7250: loss 1.4918 val_nll 1.5371 (377s)
+T-ref-s43 7500: loss 1.3696 val_nll 1.5156 (394s)
+T-ref-s43 7750: loss 1.3719 val_nll 1.4782 (410s)
+T-ref-s43 8000: loss 1.3454 val_nll 1.4790 (426s)
+T-ref-s43 8250: loss 1.3500 val_nll 1.4810 (443s)
+T-ref-s43 8500: loss 1.3461 val_nll 1.4724 (459s)
+T-ref-s43 8750: loss 1.3054 val_nll 1.4557 (475s)
+T-ref-s43 9000: loss 1.2771 val_nll 1.4455 (492s)
+T-ref-s43 9250: loss 1.2632 val_nll 1.4286 (508s)
+T-ref-s43 9500: loss 1.1853 val_nll 1.4046 (525s)
+T-ref-s43 9750: loss 1.1649 val_nll 1.3848 (541s)
+T-ref-s43 10000: loss 1.1609 val_nll 1.3569 (558s)
+T-ref-s43 depth_nll 1:1.3799 2:1.3641 3:1.3575 4:1.3569 5:1.3604 6:1.3666
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▃▄▄▄▄▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇██
+wandb:  grad_norm ▁▁▇▃▆▅▆▃▆▂▄▅▃▂▅▂▂▃▄▃▅▂▄▄▄▅▅▄▄▂▄▁▂▂▃▂▃▆▇█
+wandb:    lr_mult ▃█████████████████████████████▇▇▆▆▆▅▄▄▄▁
+wandb: total_loss █▆▇▆▇▆▇▆▆▆▇▆▅▅▅▆▅▆▅▆▆▅▆▆▅▆▆▆▆▅▅▅▅▄▄▄▄▂▁▁
+wandb: train_loss ██▆▆▇▆▆▇▆▅▅▆▆▆▆▆▇▆▆▆▆▆▆▆▇▆▆▆▇▇▆▅▇▆▅▄▃▄▃▁
+wandb:    val_nll █▆▅▆▅▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▅▄▄▄▄▃▃▃▃▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.37988
+wandb:   depth_nll/2 1.36412
+wandb:   depth_nll/3 1.35755
+wandb:   depth_nll/4 1.35691
+wandb:   depth_nll/5 1.36039
+wandb:   depth_nll/6 1.36662
+wandb:       elapsed 557.11641
+wandb: final_val_nll 1.35691
+wandb:     grad_norm 1.25664
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run T-ref-s43 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/8l4elgoj
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_175648-8l4elgoj/logs

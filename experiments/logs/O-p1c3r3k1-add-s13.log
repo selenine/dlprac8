@@ -28,3 +28,40 @@ O-p1c3r3k1-add-s13 5250: loss 1.3451 val_nll 1.4964 (638s)
 O-p1c3r3k1-add-s13 5500: loss 1.3593 val_nll 1.4807 (667s)
 O-p1c3r3k1-add-s13 5750: loss 1.3647 val_nll 1.4808 (696s)
 O-p1c3r3k1-add-s13 6000: loss 1.3631 val_nll 1.4872 (724s)
+O-p1c3r3k1-add-s13 6250: loss 1.3414 val_nll 1.4900 (753s)
+O-p1c3r3k1-add-s13 6500: loss 1.3879 val_nll 1.4833 (782s)
+O-p1c3r3k1-add-s13 6750: loss 1.3360 val_nll 1.5235 (811s)
+O-p1c3r3k1-add-s13 7000: loss 1.3236 val_nll 1.5009 (840s)
+O-p1c3r3k1-add-s13 7250: loss 1.3293 val_nll 1.4738 (869s)
+O-p1c3r3k1-add-s13 7500: loss 1.3112 val_nll 1.4754 (897s)
+O-p1c3r3k1-add-s13 7750: loss 1.3130 val_nll 1.4534 (926s)
+O-p1c3r3k1-add-s13 8000: loss 1.2930 val_nll 1.4506 (950s)
+O-p1c3r3k1-add-s13 8250: loss 1.2701 val_nll 1.4359 (972s)
+O-p1c3r3k1-add-s13 8500: loss 1.2950 val_nll 1.4344 (994s)
+O-p1c3r3k1-add-s13 8750: loss 1.2488 val_nll 1.4291 (1017s)
+O-p1c3r3k1-add-s13 9000: loss 1.2281 val_nll 1.4030 (1039s)
+O-p1c3r3k1-add-s13 9250: loss 1.2050 val_nll 1.4062 (1061s)
+O-p1c3r3k1-add-s13 9500: loss 1.1640 val_nll 1.3790 (1083s)
+O-p1c3r3k1-add-s13 9750: loss 1.1262 val_nll 1.3644 (1103s)
+O-p1c3r3k1-add-s13 10000: loss 1.0726 val_nll 1.3500 (1118s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▃▃▃▄▄▄▄▄▄▄▄▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇███████
+wandb:  grad_norm ▅▃▃▄▄▁▅▄▃▃▁▄▄▅▁▂▂▄▃▂▃▂▂▄▁▃▃▄▂▃▄▄▅▄▃▄▅▇██
+wandb:    lr_mult ▁▃████████████████████████████▇▇▇▆▅▄▃▃▂▁
+wandb: total_loss █▇██▇▆▆▇▇▆▇▅▇▆▆▆▇▇▇▇▆▆▇▆▅▆▆▇▆▇▆▅▆▆▅▆▅▄▂▁
+wandb: train_loss █▇▇▆▇▅▅▅▆▅▅▆▆▅▆▆▆▇▆▆▆▅▅▆▆▆▆▅▅▆▅▆▅▅▄▄▄▄▃▁
+wandb:    val_nll █▆▅▅▅▄▄▅▄▅▅▄▄▅▄▄▄▄▄▄▅▄▄▄▄▄▅▅▄▄▃▃▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 1117.91244
+wandb: final_val_nll 1.35003
+wandb:     grad_norm 1.38078
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.27486
+wandb:    train_loss 1.07255
+wandb:       val_nll 1.35003
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_155930-4ilc955u
+wandb: Find logs at: ./wandb/offline-run-20261120_155930-4ilc955u/logs

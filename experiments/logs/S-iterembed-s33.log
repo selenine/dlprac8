@@ -1,0 +1,82 @@
+S-iterembed-s33: params 913460 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run poq49pjv
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_173500-poq49pjv
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run S-iterembed-s33
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/poq49pjv
+S-iterembed-s33 250: loss 1.5960 val_nll 1.7084 (156s)
+S-iterembed-s33 500: loss 1.4792 val_nll 1.6034 (168s)
+S-iterembed-s33 750: loss 1.4282 val_nll 1.5660 (181s)
+S-iterembed-s33 1000: loss 1.4968 val_nll 1.5898 (195s)
+S-iterembed-s33 1250: loss 1.4506 val_nll 1.5664 (210s)
+S-iterembed-s33 1500: loss 1.4396 val_nll 1.5876 (225s)
+S-iterembed-s33 1750: loss 1.4216 val_nll 1.5593 (240s)
+S-iterembed-s33 2000: loss 1.3821 val_nll 1.5713 (255s)
+S-iterembed-s33 2250: loss 1.4329 val_nll 1.5524 (270s)
+S-iterembed-s33 2500: loss 1.4565 val_nll 1.5344 (285s)
+S-iterembed-s33 2750: loss 1.4449 val_nll 1.5568 (300s)
+S-iterembed-s33 3000: loss 1.4573 val_nll 1.5287 (315s)
+S-iterembed-s33 3250: loss 1.4415 val_nll 1.5604 (330s)
+S-iterembed-s33 3500: loss 1.4392 val_nll 1.5500 (345s)
+S-iterembed-s33 3750: loss 1.4379 val_nll 1.5360 (360s)
+S-iterembed-s33 4000: loss 1.4159 val_nll 1.5424 (375s)
+S-iterembed-s33 4250: loss 1.4652 val_nll 1.5459 (390s)
+S-iterembed-s33 4500: loss 1.4380 val_nll 1.5286 (405s)
+S-iterembed-s33 4750: loss 1.4027 val_nll 1.5327 (420s)
+S-iterembed-s33 5000: loss 1.4428 val_nll 1.5225 (459s)
+S-iterembed-s33 5250: loss 1.3819 val_nll 1.5279 (472s)
+S-iterembed-s33 5500: loss 1.3940 val_nll 1.5204 (486s)
+S-iterembed-s33 5750: loss 1.4081 val_nll 1.5406 (500s)
+S-iterembed-s33 6000: loss 1.4322 val_nll 1.5339 (514s)
+S-iterembed-s33 6250: loss 1.4034 val_nll 1.5260 (528s)
+S-iterembed-s33 6500: loss 1.3512 val_nll 1.5059 (542s)
+S-iterembed-s33 6750: loss 1.3895 val_nll 1.5129 (556s)
+S-iterembed-s33 7000: loss 1.3903 val_nll 1.5152 (570s)
+S-iterembed-s33 7250: loss 1.3589 val_nll 1.5001 (583s)
+S-iterembed-s33 7500: loss 1.3892 val_nll 1.5171 (595s)
+S-iterembed-s33 7750: loss 1.3599 val_nll 1.5091 (605s)
+S-iterembed-s33 8000: loss 1.3375 val_nll 1.4808 (615s)
+S-iterembed-s33 8250: loss 1.3136 val_nll 1.4850 (625s)
+S-iterembed-s33 8500: loss 1.3280 val_nll 1.4584 (634s)
+S-iterembed-s33 8750: loss 1.2992 val_nll 1.4678 (644s)
+S-iterembed-s33 9000: loss 1.3059 val_nll 1.4581 (654s)
+S-iterembed-s33 9250: loss 1.2692 val_nll 1.4243 (664s)
+S-iterembed-s33 9500: loss 1.2389 val_nll 1.4134 (674s)
+S-iterembed-s33 9750: loss 1.2244 val_nll 1.3885 (683s)
+S-iterembed-s33 10000: loss 1.1212 val_nll 1.3544 (692s)
+S-iterembed-s33 depth_nll 1:1.3807 2:1.3645 3:1.3570 4:1.3544 5:1.3565 6:1.3611
+wandb: updating run metadata
+wandb: uploading history steps 1004-1039, summary, console lines 38-40
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading data
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▃▃▃▃▃▄▄▄▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇█████
+wandb:  grad_norm █▄▄▂▁▂▅▄▁▂▂▁▄▃▂▄▄▁▃▃▃▃▁▁▃▄▂▃▂▁▄▂▂▄▃▁▂▄▄▄
+wandb:    lr_mult ██████████████████████████▇▇▇▆▆▆▅▄▄▃▃▂▂▁
+wandb: total_loss █▆▆▆▅▅▆▅▅▇▅▅▅▅▆▅▅▅▅▅▆▆▅▄▅▆▇▄▅▆▆▅▄▄▄▃▃▁▁▂
+wandb: train_loss ▇▇█▆█▆▅▇▇▅▅▇▆▅▅▅▆▅▆▆▄▆▆▅▆▆▆▅▆▅▅▅▆▆▅▅▄▃▃▁
+wandb:    val_nll █▆▅▆▅▆▅▅▅▅▅▄▅▅▅▅▅▄▅▄▄▄▅▅▄▄▄▄▄▄▄▃▄▃▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.38067
+wandb:   depth_nll/2 1.36454
+wandb:   depth_nll/3 1.35698
+wandb:   depth_nll/4 1.35436
+wandb:   depth_nll/5 1.35645
+wandb:   depth_nll/6 1.36115
+wandb:       elapsed 692.11943
+wandb: final_val_nll 1.35436
+wandb:     grad_norm 0.72096
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run S-iterembed-s33 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/poq49pjv
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_173500-poq49pjv/logs

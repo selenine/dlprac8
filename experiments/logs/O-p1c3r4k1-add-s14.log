@@ -26,3 +26,42 @@ O-p1c3r4k1-add-s14 4750: loss 1.3403 val_nll 1.4730 (639s)
 O-p1c3r4k1-add-s14 5000: loss 1.3244 val_nll 1.4875 (670s)
 O-p1c3r4k1-add-s14 5250: loss 1.3646 val_nll 1.4922 (702s)
 O-p1c3r4k1-add-s14 5500: loss 1.3477 val_nll 1.4892 (733s)
+O-p1c3r4k1-add-s14 5750: loss 1.3417 val_nll 1.5057 (765s)
+O-p1c3r4k1-add-s14 6000: loss 1.3253 val_nll 1.4819 (796s)
+O-p1c3r4k1-add-s14 6250: loss 1.3402 val_nll 1.4887 (828s)
+O-p1c3r4k1-add-s14 6500: loss 1.3347 val_nll 1.4851 (860s)
+O-p1c3r4k1-add-s14 6750: loss 1.3299 val_nll 1.5008 (892s)
+O-p1c3r4k1-add-s14 7000: loss 1.3201 val_nll 1.4719 (923s)
+O-p1c3r4k1-add-s14 7250: loss 1.2901 val_nll 1.4604 (950s)
+O-p1c3r4k1-add-s14 7500: loss 1.3032 val_nll 1.4747 (974s)
+O-p1c3r4k1-add-s14 7750: loss 1.2942 val_nll 1.4596 (998s)
+O-p1c3r4k1-add-s14 8000: loss 1.3286 val_nll 1.4571 (1022s)
+O-p1c3r4k1-add-s14 8250: loss 1.2920 val_nll 1.4433 (1046s)
+O-p1c3r4k1-add-s14 8500: loss 1.2573 val_nll 1.4409 (1070s)
+O-p1c3r4k1-add-s14 8750: loss 1.2360 val_nll 1.4299 (1094s)
+O-p1c3r4k1-add-s14 9000: loss 1.1995 val_nll 1.4100 (1113s)
+O-p1c3r4k1-add-s14 9250: loss 1.1619 val_nll 1.4130 (1124s)
+O-p1c3r4k1-add-s14 9500: loss 1.1760 val_nll 1.3846 (1133s)
+O-p1c3r4k1-add-s14 9750: loss 1.1183 val_nll 1.3719 (1142s)
+O-p1c3r4k1-add-s14 10000: loss 1.0614 val_nll 1.3585 (1150s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▃▃▃▃▃▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇██
+wandb:  grad_norm ▃▃▂▃▄▃▅▄▄▅▃▂▃▃▄▁▄▅▃▂▂▄▃▁▃▃▁▃▂▂▂▃▂▂▃▃▃▅▇█
+wandb:    lr_mult ▂▄▆██████████████████████▇▇▇▆▆▆▅▅▃▃▂▂▂▁▁
+wandb: total_loss ██▇▇▇▇▆▇▆▆▇▆▇▆▆▇▆▇▆▆▆▆▆▇▆▆▆▆▆▆▅▅▅▅▅▄▄▄▄▁
+wandb: train_loss █▄▄▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁
+wandb:    val_nll █▆▅▅▅▆▅▅▅▅▅▅▅▅▅▄▄▅▄▄▅▄▅▄▄▄▅▄▄▄▄▄▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 1150.0602
+wandb: final_val_nll 1.3585
+wandb:     grad_norm 1.45334
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.24776
+wandb:    train_loss 1.06138
+wandb:       val_nll 1.3585
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_155930-ytuoxvub
+wandb: Find logs at: ./wandb/offline-run-20261120_155930-ytuoxvub/logs

@@ -1,0 +1,80 @@
+T-zloss1e-4-s42: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run 00s780tl
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_175648-00s780tl
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run T-zloss1e-4-s42
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/00s780tl
+T-zloss1e-4-s42 250: loss 1.5803 val_nll 1.7098 (88s)
+T-zloss1e-4-s42 500: loss 1.4443 val_nll 1.6002 (105s)
+T-zloss1e-4-s42 750: loss 1.5080 val_nll 1.5746 (121s)
+T-zloss1e-4-s42 1000: loss 1.4406 val_nll 1.5695 (137s)
+T-zloss1e-4-s42 1250: loss 1.3973 val_nll 1.5416 (154s)
+T-zloss1e-4-s42 1500: loss 1.4586 val_nll 1.5526 (170s)
+T-zloss1e-4-s42 1750: loss 1.3855 val_nll 1.5430 (187s)
+T-zloss1e-4-s42 2000: loss 1.4112 val_nll 1.5246 (204s)
+T-zloss1e-4-s42 2250: loss 1.4431 val_nll 1.5379 (220s)
+T-zloss1e-4-s42 2500: loss 1.4369 val_nll 1.5428 (237s)
+T-zloss1e-4-s42 2750: loss 1.4320 val_nll 1.5326 (253s)
+T-zloss1e-4-s42 3000: loss 1.4250 val_nll 1.5360 (270s)
+T-zloss1e-4-s42 3250: loss 1.4200 val_nll 1.5303 (287s)
+T-zloss1e-4-s42 3500: loss 1.4154 val_nll 1.5606 (303s)
+T-zloss1e-4-s42 3750: loss 1.4489 val_nll 1.5521 (320s)
+T-zloss1e-4-s42 4000: loss 1.4246 val_nll 1.5216 (336s)
+T-zloss1e-4-s42 4250: loss 1.4482 val_nll 1.5578 (353s)
+T-zloss1e-4-s42 4500: loss 1.4508 val_nll 1.5702 (369s)
+T-zloss1e-4-s42 4750: loss 1.4181 val_nll 1.5372 (385s)
+T-zloss1e-4-s42 5000: loss 1.4495 val_nll 1.5276 (402s)
+T-zloss1e-4-s42 5250: loss 1.4433 val_nll 1.5551 (418s)
+T-zloss1e-4-s42 5500: loss 1.3921 val_nll 1.5203 (435s)
+T-zloss1e-4-s42 5750: loss 1.4653 val_nll 1.5409 (451s)
+T-zloss1e-4-s42 6000: loss 1.3960 val_nll 1.5261 (468s)
+T-zloss1e-4-s42 6250: loss 1.4263 val_nll 1.5404 (484s)
+T-zloss1e-4-s42 6500: loss 1.4763 val_nll 1.5306 (501s)
+T-zloss1e-4-s42 6750: loss 1.4889 val_nll 1.5589 (517s)
+T-zloss1e-4-s42 7000: loss 1.4320 val_nll 1.5412 (534s)
+T-zloss1e-4-s42 7250: loss 1.4323 val_nll 1.5411 (550s)
+T-zloss1e-4-s42 7500: loss 1.4097 val_nll 1.5266 (566s)
+T-zloss1e-4-s42 7750: loss 1.3727 val_nll 1.5114 (578s)
+T-zloss1e-4-s42 8000: loss 1.3643 val_nll 1.4989 (589s)
+T-zloss1e-4-s42 8250: loss 1.3399 val_nll 1.4926 (599s)
+T-zloss1e-4-s42 8500: loss 1.3244 val_nll 1.4750 (606s)
+T-zloss1e-4-s42 8750: loss 1.3129 val_nll 1.4713 (611s)
+T-zloss1e-4-s42 9000: loss 1.2941 val_nll 1.4401 (617s)
+T-zloss1e-4-s42 9250: loss 1.2596 val_nll 1.4245 (622s)
+T-zloss1e-4-s42 9500: loss 1.1915 val_nll 1.4080 (627s)
+T-zloss1e-4-s42 9750: loss 1.1794 val_nll 1.3793 (633s)
+T-zloss1e-4-s42 10000: loss 1.1080 val_nll 1.3513 (638s)
+T-zloss1e-4-s42 depth_nll 1:1.3708 2:1.3562 3:1.3507 4:1.3513 5:1.3562 6:1.3640
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▆▆▆▇▇▇▇██████
+wandb:  grad_norm █▂█▄▂▅▆▄▅▂▃▆▇▂▆▂▅▃▄▄▂▄▆▄▄▄▂▆▅▁▄▄▂▂▅▂▂▂▆▃
+wandb:    lr_mult █████████████████████████████▇▇▅▅▅▅▄▂▂▂▁
+wandb: total_loss █▆▅▄▅▆▅▅▄▄▄▄▅▅▅▄▄▄▄▄▄▄▅▄▄▅▄▅▄▄▃▃▄▂▂▂▂▁▁▁
+wandb: train_loss █▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▁▁
+wandb:    val_nll █▆▅▅▅▅▅▄▅▅▅▅▄▅▅▄▅▅▅▄▅▄▅▄▅▅▅▅▅▄▄▄▄▃▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.37077
+wandb:   depth_nll/2 1.35619
+wandb:   depth_nll/3 1.35075
+wandb:   depth_nll/4 1.35131
+wandb:   depth_nll/5 1.35617
+wandb:   depth_nll/6 1.36403
+wandb:       elapsed 637.68333
+wandb: final_val_nll 1.35131
+wandb:     grad_norm 0.69724
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run T-zloss1e-4-s42 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/00s780tl
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_175648-00s780tl/logs

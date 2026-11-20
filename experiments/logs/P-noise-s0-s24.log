@@ -1,0 +1,80 @@
+P-noise-s0-s24: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_161914-g77b5csk
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run P-noise-s0-s24
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/g77b5csk
+P-noise-s0-s24 250: loss 1.7577 val_nll 1.8175 (60s)
+P-noise-s0-s24 500: loss 1.5742 val_nll 1.6727 (76s)
+P-noise-s0-s24 750: loss 1.5685 val_nll 1.6407 (93s)
+P-noise-s0-s24 1000: loss 1.5547 val_nll 1.6354 (132s)
+P-noise-s0-s24 1250: loss 1.5354 val_nll 1.6254 (151s)
+P-noise-s0-s24 1500: loss 1.5343 val_nll 1.6269 (171s)
+P-noise-s0-s24 1750: loss 1.5693 val_nll 1.6215 (191s)
+P-noise-s0-s24 2000: loss 1.5561 val_nll 1.6357 (210s)
+P-noise-s0-s24 2250: loss 1.5594 val_nll 1.6403 (230s)
+P-noise-s0-s24 2500: loss 1.5889 val_nll 1.6199 (250s)
+P-noise-s0-s24 2750: loss 1.5250 val_nll 1.6203 (269s)
+P-noise-s0-s24 3000: loss 1.5506 val_nll 1.6230 (289s)
+P-noise-s0-s24 3250: loss 1.5323 val_nll 1.6327 (309s)
+P-noise-s0-s24 3500: loss 1.5559 val_nll 1.6307 (328s)
+P-noise-s0-s24 3750: loss 1.5473 val_nll 1.6253 (348s)
+P-noise-s0-s24 4000: loss 1.5378 val_nll 1.6182 (368s)
+P-noise-s0-s24 4250: loss 1.5074 val_nll 1.6083 (387s)
+P-noise-s0-s24 4500: loss 1.5386 val_nll 1.6255 (407s)
+P-noise-s0-s24 4750: loss 1.5909 val_nll 1.6107 (427s)
+P-noise-s0-s24 5000: loss 1.5604 val_nll 1.6230 (446s)
+P-noise-s0-s24 5250: loss 1.5353 val_nll 1.6438 (466s)
+P-noise-s0-s24 5500: loss 1.5430 val_nll 1.6248 (486s)
+P-noise-s0-s24 5750: loss 1.5488 val_nll 1.6275 (505s)
+P-noise-s0-s24 6000: loss 1.5399 val_nll 1.6248 (525s)
+P-noise-s0-s24 6250: loss 1.5753 val_nll 1.6347 (545s)
+P-noise-s0-s24 6500: loss 1.5547 val_nll 1.6332 (564s)
+P-noise-s0-s24 6750: loss 1.5528 val_nll 1.6278 (584s)
+P-noise-s0-s24 7000: loss 1.5241 val_nll 1.6263 (604s)
+P-noise-s0-s24 7250: loss 1.5261 val_nll 1.6186 (623s)
+P-noise-s0-s24 7500: loss 1.5135 val_nll 1.6349 (643s)
+P-noise-s0-s24 7750: loss 1.5705 val_nll 1.6310 (663s)
+P-noise-s0-s24 8000: loss 1.5562 val_nll 1.6046 (682s)
+P-noise-s0-s24 8250: loss 1.5096 val_nll 1.6125 (702s)
+P-noise-s0-s24 8500: loss 1.5186 val_nll 1.5973 (721s)
+P-noise-s0-s24 8750: loss 1.5074 val_nll 1.5862 (741s)
+P-noise-s0-s24 9000: loss 1.4939 val_nll 1.5799 (761s)
+P-noise-s0-s24 9250: loss 1.4556 val_nll 1.5693 (779s)
+P-noise-s0-s24 9500: loss 1.4418 val_nll 1.5557 (793s)
+P-noise-s0-s24 9750: loss 1.3886 val_nll 1.5237 (804s)
+P-noise-s0-s24 10000: loss 1.3534 val_nll 1.5022 (813s)
+P-noise-s0-s24 depth_nll 1:2.6513 2:1.5018 3:1.5431 4:1.5000 5:1.5306 6:1.5434
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: uploading history steps 1024-1039, summary, console lines 39-40
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▂▂▂▂▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇█████
+wandb:  grad_norm ▁▅▅▅▄▅▃▄▃▅▃▆▄▄▄▅▄▃▄▄▄▄▅▃▃▄▄▃▃▅▅▄▅▄▄▄▃█▅▆
+wandb:    lr_mult ▂██████████████████████████▇▇▇▆▆▆▆▄▃▃▃▃▁
+wandb: total_loss █▇▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁
+wandb: train_loss █▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▄▃▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 2.65134
+wandb:   depth_nll/2 1.50184
+wandb:   depth_nll/3 1.54312
+wandb:   depth_nll/4 1.50001
+wandb:   depth_nll/5 1.53056
+wandb:   depth_nll/6 1.54341
+wandb:       elapsed 813.05656
+wandb: final_val_nll 1.50222
+wandb:     grad_norm 1.21192
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run P-noise-s0-s24 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/g77b5csk
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_161914-g77b5csk/logs

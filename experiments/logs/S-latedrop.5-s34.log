@@ -1,0 +1,79 @@
+S-latedrop.5-s34: params 912740 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_174816-kpr6uqk6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run S-latedrop.5-s34
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/kpr6uqk6
+S-latedrop.5-s34 250: loss 1.5558 val_nll 1.6859 (15s)
+S-latedrop.5-s34 500: loss 1.4463 val_nll 1.5890 (22s)
+S-latedrop.5-s34 750: loss 1.4031 val_nll 1.5412 (30s)
+S-latedrop.5-s34 1000: loss 1.4105 val_nll 1.5359 (38s)
+S-latedrop.5-s34 1250: loss 1.3236 val_nll 1.5288 (46s)
+S-latedrop.5-s34 1500: loss 1.3680 val_nll 1.5410 (55s)
+S-latedrop.5-s34 1750: loss 1.3532 val_nll 1.5367 (63s)
+S-latedrop.5-s34 2000: loss 1.3892 val_nll 1.5370 (72s)
+S-latedrop.5-s34 2250: loss 1.3926 val_nll 1.5476 (81s)
+S-latedrop.5-s34 2500: loss 1.3885 val_nll 1.5161 (89s)
+S-latedrop.5-s34 2750: loss 1.2968 val_nll 1.5082 (98s)
+S-latedrop.5-s34 3000: loss 1.3785 val_nll 1.5216 (106s)
+S-latedrop.5-s34 3250: loss 1.3944 val_nll 1.5443 (115s)
+S-latedrop.5-s34 3500: loss 1.3771 val_nll 1.5204 (124s)
+S-latedrop.5-s34 3750: loss 1.3609 val_nll 1.5321 (132s)
+S-latedrop.5-s34 4000: loss 1.3646 val_nll 1.5261 (140s)
+S-latedrop.5-s34 4250: loss 1.3169 val_nll 1.5329 (148s)
+S-latedrop.5-s34 4500: loss 1.4034 val_nll 1.5711 (156s)
+S-latedrop.5-s34 4750: loss 1.3613 val_nll 1.5353 (163s)
+S-latedrop.5-s34 5000: loss 1.4022 val_nll 1.5294 (170s)
+S-latedrop.5-s34 5250: loss 1.4279 val_nll 1.5363 (183s)
+S-latedrop.5-s34 5500: loss 1.3990 val_nll 1.5422 (189s)
+S-latedrop.5-s34 5750: loss 1.4249 val_nll 1.5434 (196s)
+S-latedrop.5-s34 6000: loss 1.4284 val_nll 1.5171 (202s)
+S-latedrop.5-s34 6250: loss 1.4219 val_nll 1.5214 (209s)
+S-latedrop.5-s34 6500: loss 1.4143 val_nll 1.5250 (216s)
+S-latedrop.5-s34 6750: loss 1.4457 val_nll 1.5455 (223s)
+S-latedrop.5-s34 7000: loss 1.3786 val_nll 1.5283 (230s)
+S-latedrop.5-s34 7250: loss 1.4079 val_nll 1.5274 (237s)
+S-latedrop.5-s34 7500: loss 1.3926 val_nll 1.5158 (244s)
+S-latedrop.5-s34 7750: loss 1.3960 val_nll 1.4991 (251s)
+S-latedrop.5-s34 8000: loss 1.3879 val_nll 1.4934 (258s)
+S-latedrop.5-s34 8250: loss 1.3265 val_nll 1.4775 (265s)
+S-latedrop.5-s34 8500: loss 1.3097 val_nll 1.4799 (273s)
+S-latedrop.5-s34 8750: loss 1.3065 val_nll 1.4496 (280s)
+S-latedrop.5-s34 9000: loss 1.3481 val_nll 1.4354 (287s)
+S-latedrop.5-s34 9250: loss 1.2923 val_nll 1.4154 (294s)
+S-latedrop.5-s34 9500: loss 1.2422 val_nll 1.3854 (300s)
+S-latedrop.5-s34 9750: loss 1.1880 val_nll 1.3752 (305s)
+S-latedrop.5-s34 10000: loss 1.1159 val_nll 1.3459 (312s)
+S-latedrop.5-s34 depth_nll 1:1.3675 2:1.3532 3:1.3465 4:1.3459 5:1.3502 6:1.3581
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▂▂▂▂▂▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇███████
+wandb:  grad_norm ▆▁▇▆▅▆▃▃▇▃▆▃▂▄▆▆▄▃▆▃▂▂▄▅▂▂▄▂▅▅▄▄▇▅▅▃▆▆▆█
+wandb:    lr_mult ▆███████████████████████████▇▆▅▅▄▃▃▂▂▂▁▁
+wandb: total_loss █▅▅▄▄▅▄▄▄▄▃▃▄▂▄▄▄▃▅▄▅▅▅▅▅▅▅▄▅▄▃▂▃▃▂▃▂▂▂▁
+wandb: train_loss █▅▃▃▄▃▃▃▄▃▃▃▃▄▃▃▃▃▃▄▃▃▄▅▄▃▄▄▄▄▄▄▄▃▃▄▄▃▁▁
+wandb:    val_nll █▆▅▅▅▅▅▅▅▅▄▅▅▅▅▅▅▆▅▅▅▅▅▅▅▅▅▅▅▄▄▄▄▄▃▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.36753
+wandb:   depth_nll/2 1.35316
+wandb:   depth_nll/3 1.34646
+wandb:   depth_nll/4 1.34592
+wandb:   depth_nll/5 1.35025
+wandb:   depth_nll/6 1.35813
+wandb:       elapsed 311.22311
+wandb: final_val_nll 1.34592
+wandb:     grad_norm 0.76651
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run S-latedrop.5-s34 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/kpr6uqk6
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_174816-kpr6uqk6/logs

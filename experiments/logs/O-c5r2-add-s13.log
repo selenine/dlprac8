@@ -29,3 +29,39 @@ O-c5r2-add-s13 5500: loss 1.3674 val_nll 1.4752 (647s)
 O-c5r2-add-s13 5750: loss 1.3726 val_nll 1.4747 (675s)
 O-c5r2-add-s13 6000: loss 1.3702 val_nll 1.4940 (703s)
 O-c5r2-add-s13 6250: loss 1.3495 val_nll 1.4885 (731s)
+O-c5r2-add-s13 6500: loss 1.3823 val_nll 1.4840 (758s)
+O-c5r2-add-s13 6750: loss 1.3377 val_nll 1.5121 (786s)
+O-c5r2-add-s13 7000: loss 1.3277 val_nll 1.4873 (814s)
+O-c5r2-add-s13 7250: loss 1.3404 val_nll 1.4743 (842s)
+O-c5r2-add-s13 7500: loss 1.3191 val_nll 1.4835 (870s)
+O-c5r2-add-s13 7750: loss 1.3191 val_nll 1.4475 (898s)
+O-c5r2-add-s13 8000: loss 1.3060 val_nll 1.4534 (926s)
+O-c5r2-add-s13 8250: loss 1.2707 val_nll 1.4311 (949s)
+O-c5r2-add-s13 8500: loss 1.3000 val_nll 1.4324 (970s)
+O-c5r2-add-s13 8750: loss 1.2476 val_nll 1.4252 (992s)
+O-c5r2-add-s13 9000: loss 1.2242 val_nll 1.4066 (1013s)
+O-c5r2-add-s13 9250: loss 1.2095 val_nll 1.3977 (1035s)
+O-c5r2-add-s13 9500: loss 1.1718 val_nll 1.3781 (1056s)
+O-c5r2-add-s13 9750: loss 1.1383 val_nll 1.3678 (1078s)
+O-c5r2-add-s13 10000: loss 1.0830 val_nll 1.3546 (1099s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▇▇▇█████
+wandb:  grad_norm ▂▅▄▂█▂▂▂▃▁▂▂▂▂▂▂▁▂▂▂▂▂▃▂▂▃▂▃▂▂▂▁▂▂▂▂▃▄▃▄
+wandb:    lr_mult ▁████████████████████████████▆▅▅▅▅▄▄▄▃▃▁
+wandb: total_loss █▃▃▃▂▃▂▂▂▂▂▂▂▂▂▃▂▂▂▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁
+wandb: train_loss ███▇▇▇▇▇█▆▇▇▇▆▇▇▇▆▇▇▇▆▅▆▆▆▆▇▆▇▇▆▆▆▅▃▃▃▂▁
+wandb:    val_nll █▆▆▅▅▅▅▅▅▄▄▄▄▅▄▄▄▄▄▄▄▄▄▄▄▄▅▄▄▄▃▃▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 1098.84699
+wandb: final_val_nll 1.35462
+wandb:     grad_norm 1.41297
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.28074
+wandb:    train_loss 1.08296
+wandb:       val_nll 1.35462
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_155930-jpulv7vj
+wandb: Find logs at: ./wandb/offline-run-20261120_155930-jpulv7vj/logs

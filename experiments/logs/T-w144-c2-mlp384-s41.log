@@ -1,0 +1,81 @@
+T-w144-c2-mlp384-s41: params 994128 buffers 0
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /root/.netrc.
+wandb: Currently logged in as: yasaswi-rallabandi (yasaswi-rallabandi-durham-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: setting up run jo2f9eye
+wandb: Tracking run with wandb version 0.31.1
+wandb: Run data is saved locally in /workspace/wandb/run-20261120_175648-jo2f9eye
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run T-w144-c2-mlp384-s41
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/jo2f9eye
+T-w144-c2-mlp384-s41 250: loss 1.5964 val_nll 1.6601 (89s)
+T-w144-c2-mlp384-s41 500: loss 1.4457 val_nll 1.5569 (103s)
+T-w144-c2-mlp384-s41 750: loss 1.4274 val_nll 1.5964 (117s)
+T-w144-c2-mlp384-s41 1000: loss 1.4308 val_nll 1.5589 (130s)
+T-w144-c2-mlp384-s41 1250: loss 1.3972 val_nll 1.5560 (144s)
+T-w144-c2-mlp384-s41 1500: loss 1.4003 val_nll 1.5243 (157s)
+T-w144-c2-mlp384-s41 1750: loss 1.3844 val_nll 1.5464 (171s)
+T-w144-c2-mlp384-s41 2000: loss 1.4372 val_nll 1.5315 (185s)
+T-w144-c2-mlp384-s41 2250: loss 1.4292 val_nll 1.5442 (199s)
+T-w144-c2-mlp384-s41 2500: loss 1.4645 val_nll 1.5633 (212s)
+T-w144-c2-mlp384-s41 2750: loss 1.3844 val_nll 1.5483 (226s)
+T-w144-c2-mlp384-s41 3000: loss 1.4230 val_nll 1.5485 (240s)
+T-w144-c2-mlp384-s41 3250: loss 1.4402 val_nll 1.5382 (253s)
+T-w144-c2-mlp384-s41 3500: loss 1.4032 val_nll 1.5370 (267s)
+T-w144-c2-mlp384-s41 3750: loss 1.4565 val_nll 1.5388 (281s)
+T-w144-c2-mlp384-s41 4000: loss 1.4210 val_nll 1.5652 (294s)
+T-w144-c2-mlp384-s41 4250: loss 1.4157 val_nll 1.5135 (308s)
+T-w144-c2-mlp384-s41 4500: loss 1.4615 val_nll 1.5466 (322s)
+T-w144-c2-mlp384-s41 4750: loss 1.4503 val_nll 1.5280 (335s)
+T-w144-c2-mlp384-s41 5000: loss 1.4551 val_nll 1.5528 (349s)
+T-w144-c2-mlp384-s41 5250: loss 1.4175 val_nll 1.5299 (363s)
+T-w144-c2-mlp384-s41 5500: loss 1.4312 val_nll 1.5297 (376s)
+T-w144-c2-mlp384-s41 5750: loss 1.4700 val_nll 1.5204 (390s)
+T-w144-c2-mlp384-s41 6000: loss 1.4124 val_nll 1.5108 (403s)
+T-w144-c2-mlp384-s41 6250: loss 1.4266 val_nll 1.5326 (417s)
+T-w144-c2-mlp384-s41 6500: loss 1.4139 val_nll 1.5127 (431s)
+T-w144-c2-mlp384-s41 6750: loss 1.4352 val_nll 1.5191 (444s)
+T-w144-c2-mlp384-s41 7000: loss 1.3834 val_nll 1.5342 (458s)
+T-w144-c2-mlp384-s41 7250: loss 1.4237 val_nll 1.5217 (471s)
+T-w144-c2-mlp384-s41 7500: loss 1.3819 val_nll 1.4943 (485s)
+T-w144-c2-mlp384-s41 7750: loss 1.3227 val_nll 1.4920 (499s)
+T-w144-c2-mlp384-s41 8000: loss 1.3442 val_nll 1.5116 (512s)
+T-w144-c2-mlp384-s41 8250: loss 1.3087 val_nll 1.4892 (526s)
+T-w144-c2-mlp384-s41 8500: loss 1.3485 val_nll 1.4749 (540s)
+T-w144-c2-mlp384-s41 8750: loss 1.3324 val_nll 1.4588 (553s)
+T-w144-c2-mlp384-s41 9000: loss 1.2844 val_nll 1.4454 (567s)
+T-w144-c2-mlp384-s41 9250: loss 1.2105 val_nll 1.4185 (577s)
+T-w144-c2-mlp384-s41 9500: loss 1.2014 val_nll 1.4047 (586s)
+T-w144-c2-mlp384-s41 9750: loss 1.1520 val_nll 1.3804 (595s)
+T-w144-c2-mlp384-s41 10000: loss 1.1003 val_nll 1.3524 (602s)
+T-w144-c2-mlp384-s41 depth_nll 1:1.3783 2:1.3654 3:1.3562 4:1.3524 5:1.3542 6:1.3606
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇██████
+wandb:  grad_norm █▂▁▁▁▁▂▂▁▂▂▁▂▁▂▂▂▁▂▁▂▂▁▂▂▁▂▁▂▂▁▁▁▁▁▁▂▁▂▂
+wandb:    lr_mult ▂████████████████████████▇▇▇▇▅▅▄▄▃▃▂▂▂▂▁
+wandb: total_loss █▆▄▄▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▁
+wandb: train_loss ▇█▇▇█▇▇▇█▇▇▇▇▇▇▇▇▇█▆▇███▇▇▇▇█▇▇▆▆▅▅▅▅▄▃▁
+wandb:    val_nll █▆▇▆▆▅▅▅▅▆▅▅▅▅▅▆▅▅▅▆▅▅▅▅▅▅▅▅▅▄▄▅▄▄▃▃▃▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   depth_nll/1 1.37827
+wandb:   depth_nll/2 1.36541
+wandb:   depth_nll/3 1.35618
+wandb:   depth_nll/4 1.35238
+wandb:   depth_nll/5 1.35423
+wandb:   depth_nll/6 1.36058
+wandb:       elapsed 601.88372
+wandb: final_val_nll 1.35238
+wandb:     grad_norm 1.2353
+wandb:       lr_mult 0.00034
+wandb:            +3 ...
+wandb: 
+wandb: 🚀 View run T-w144-c2-mlp384-s41 at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8/runs/jo2f9eye
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/yasaswi-rallabandi-durham-university/dlprac8
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261120_175648-jo2f9eye/logs

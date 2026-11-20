@@ -28,3 +28,40 @@ O-p1c3r3k1-add-s12 5250: loss 1.3576 val_nll 1.4898 (636s)
 O-p1c3r3k1-add-s12 5500: loss 1.3313 val_nll 1.4783 (665s)
 O-p1c3r3k1-add-s12 5750: loss 1.3380 val_nll 1.5011 (694s)
 O-p1c3r3k1-add-s12 6000: loss 1.3397 val_nll 1.4851 (722s)
+O-p1c3r3k1-add-s12 6250: loss 1.3326 val_nll 1.4988 (751s)
+O-p1c3r3k1-add-s12 6500: loss 1.3328 val_nll 1.4789 (780s)
+O-p1c3r3k1-add-s12 6750: loss 1.3309 val_nll 1.4793 (809s)
+O-p1c3r3k1-add-s12 7000: loss 1.3366 val_nll 1.4777 (838s)
+O-p1c3r3k1-add-s12 7250: loss 1.3478 val_nll 1.4782 (866s)
+O-p1c3r3k1-add-s12 7500: loss 1.3114 val_nll 1.4670 (895s)
+O-p1c3r3k1-add-s12 7750: loss 1.3214 val_nll 1.4585 (924s)
+O-p1c3r3k1-add-s12 8000: loss 1.2880 val_nll 1.4576 (948s)
+O-p1c3r3k1-add-s12 8250: loss 1.2899 val_nll 1.4384 (970s)
+O-p1c3r3k1-add-s12 8500: loss 1.2618 val_nll 1.4280 (991s)
+O-p1c3r3k1-add-s12 8750: loss 1.2578 val_nll 1.4301 (1013s)
+O-p1c3r3k1-add-s12 9000: loss 1.2084 val_nll 1.4184 (1035s)
+O-p1c3r3k1-add-s12 9250: loss 1.1730 val_nll 1.3995 (1057s)
+O-p1c3r3k1-add-s12 9500: loss 1.1578 val_nll 1.3794 (1079s)
+O-p1c3r3k1-add-s12 9750: loss 1.1157 val_nll 1.3756 (1100s)
+O-p1c3r3k1-add-s12 10000: loss 1.0647 val_nll 1.3589 (1115s)
+wandb: 
+wandb: Run history:
+wandb:    elapsed ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇█████
+wandb:  grad_norm █▂▁▁▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂
+wandb:    lr_mult ▃▄█████████████████████████████▆▆▆▄▂▁▁▁▁
+wandb: total_loss █▆▇▆▆▆▆▅▅▅▅▆▆▅▅▆▅▅▅▆▅▅▅▅▅▅▆▆▆▆▆▅▅▅▅▄▃▃▂▁
+wandb: train_loss █▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_nll █▆▅▄▅▅▄▄▅▅▄▄▄▄▅▄▄▄▄▄▄▄▅▄▅▄▄▄▄▄▄▃▃▃▃▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:       elapsed 1114.57187
+wandb: final_val_nll 1.35887
+wandb:     grad_norm 1.43195
+wandb:       lr_mult 0.00034
+wandb:    total_loss 2.24611
+wandb:    train_loss 1.06468
+wandb:       val_nll 1.35887
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/wandb/offline-run-20261120_155930-y8vzlna9
+wandb: Find logs at: ./wandb/offline-run-20261120_155930-y8vzlna9/logs
