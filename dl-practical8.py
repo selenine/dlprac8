@@ -13,7 +13,7 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
-STUDENT_ID = "studentID"
+STUDENT_ID = "hhtt85"
 DATA_DIR = Path("data")
 
 # %% Model and training settings
