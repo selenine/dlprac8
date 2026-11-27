@@ -85,3 +85,13 @@ Gradient through 3 passes helps (~0.005 vs ref); raising the mean depth with bpt
 | width 144, 4 blocks (994k) | 1.3526 | 1.3519 (12) |
 | ref (wd 1, dropout .1) | 1.3557 | 1.3538 (16) |
 wd .6 + dropout .15 is confirmed as ~0.004 better than ref; the width trade is not a clear win.
+
+### HERO — stack every improvement (2026-11-27, seeds 201–208)
+Combined bptt 3 (V), wd .6 + dropout .15 (W) and width 144 + 4 unique blocks (W), rand depth 2.5, eval depth 4.
+| config | val NLL | NLL at eval depth 1..6 |
+|---|---|---|
+| **w144, p1 c2 k1, MLP 384 (994k), 8 seeds** | **1.3438** (sd .0041) | 1.3784 1.3593 1.3478 1.3438 1.3450 1.3497 |
+| w120, p1 c3 k1, MLP 352 (913k), 4 seeds | 1.3463 (sd .0052) | 1.3714 1.3542 1.3472 1.3463 1.3488 1.3533 |
+The gains roughly add: −0.006 vs the previous best (1.3499), ≈4 standard errors. Width 144 edges out 120 but within noise.
+NB the instance was recycled before this sweep: torch 2.14.1 cu130 → cu132; wandb had to be reinstalled.
+**Frozen into `dl-practical8.py`** (w144 config).

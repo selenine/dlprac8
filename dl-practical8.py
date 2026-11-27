@@ -1,4 +1,4 @@
-# One width-64 GPT block predicts Shakespeare characters from a 256-byte context.
+# Frozen best configuration (experiments/RESULTS.md, sweep HERO): val NLL 1.3438 mean over 8 seeds (sd .004).
 # Set STUDENT_ID, then run this file or paste it into one notebook cell.
 import ast
 import hashlib
@@ -17,58 +17,123 @@ STUDENT_ID = "studentID"
 DATA_DIR = Path("data")
 
 # %% Model and training settings
+# Recurrent-depth GPT: prelude block -> shared core blocks repeated (input re-added each pass) -> coda block.
+# Trained with random core depth (gradient through the last 3 passes), evaluated at depth 4.
+CONFIG = dict(task="gpt", steps=10000, batch_size=64,
+              width=144, heads=4, kv_heads=2, mlp_hidden=384,
+              prelude=1, core=2, coda=1, rand_repeats=2.5, max_repeats=6, bptt=3, eval_repeats=4,
+              dropout=0.15, mtp=2, mtp_weight=0.3,
+              muon_lr=0.02, muon_momentum=0.95, weight_decay=0.6, adam_lr=0.004,
+              warmup=200, decay_frac=0.3, rope_base=10000.0, compile=True)
 
-CONFIG = dict(task="gpt", steps=2000, batch_size=32,
-              learning_rate=0.003, weight_decay=0.0)
+
+def rope(x, base):
+    T, D = x.shape[-2], x.shape[-1]
+    inv = 1.0 / (base ** (torch.arange(0, D, 2, device=x.device, dtype=torch.float32) / D))
+    f = torch.outer(torch.arange(T, device=x.device, dtype=torch.float32), inv)
+    cos, sin = f.cos().to(x.dtype), f.sin().to(x.dtype)
+    a, b = x[..., :D//2], x[..., D//2:]
+    return torch.cat([a*cos - b*sin, a*sin + b*cos], -1)
 
 
 class Attention(nn.Module):
-    def __init__(self, width, heads):
+    """Causal GQA attention with QK RMS-norm and RoPE."""
+    def __init__(self, width, heads, kv_heads):
         super().__init__()
-        self.heads = heads
-        self.qkv = nn.Linear(width, 3*width, bias=False)
-        self.output = nn.Linear(width, width)
+        self.H, self.G, self.hd = heads, kv_heads, width // heads
+        self.q = nn.Linear(width, heads*self.hd, bias=False)
+        self.kv = nn.Linear(width, 2*kv_heads*self.hd, bias=False)
+        self.o = nn.Linear(heads*self.hd, width, bias=False)
+        self.qg, self.kg = nn.Parameter(torch.ones(self.hd)), nn.Parameter(torch.ones(self.hd))
 
     def forward(self, x):
-        batch, length, width = x.shape
-        q, k, v = self.qkv(x).chunk(3, dim=-1)
-        q, k, v = [a.reshape(batch, length, self.heads, width//self.heads)
-                   .transpose(1, 2) for a in (q, k, v)]
-        h = F.scaled_dot_product_attention(q, k, v, is_causal=True)
-        return self.output(h.transpose(1, 2).reshape(batch, length, width))
+        B, T, _ = x.shape
+        H, G, hd = self.H, self.G, self.hd
+        q = self.q(x).view(B, T, H, hd).transpose(1, 2)
+        k, v = self.kv(x).view(B, T, 2, G, hd).permute(2, 0, 3, 1, 4)
+        q, k = F.rms_norm(q, (hd,))*self.qg, F.rms_norm(k, (hd,))*self.kg
+        q, k = rope(q, CONFIG["rope_base"]), rope(k, CONFIG["rope_base"])
+        h = F.scaled_dot_product_attention(q, k, v, is_causal=True, enable_gqa=G != H)
+        return self.o(h.transpose(1, 2).reshape(B, T, H*hd))
+
+
+class MLP(nn.Module):
+    """SwiGLU with a learnable per-channel swish beta."""
+    def __init__(self, width, hidden):
+        super().__init__()
+        self.up = nn.Linear(width, 2*hidden, bias=False)
+        self.beta = nn.Parameter(torch.ones(hidden))
+        self.down = nn.Linear(hidden, width, bias=False)
+
+    def forward(self, x):
+        a, b = self.up(x).chunk(2, -1)
+        return self.down(a*torch.sigmoid(self.beta*a)*b)
 
 
 class Block(nn.Module):
-    def __init__(self, width, heads):
+    def __init__(self, width, heads, kv_heads, hidden, dropout):
         super().__init__()
-        self.norm1, self.norm2 = nn.LayerNorm(width), nn.LayerNorm(width)
-        self.attention = Attention(width, heads)
-        self.mlp = nn.Sequential(nn.Linear(width, 4*width), nn.GELU(),
-                                 nn.Linear(4*width, width))
+        self.n1, self.n2 = nn.RMSNorm(width), nn.RMSNorm(width)
+        self.attn, self.mlp = Attention(width, heads, kv_heads), MLP(width, hidden)
+        self.drop = nn.Dropout(dropout)
 
-    def forward(self, x):
-        x = x + self.attention(self.norm1(x))
-        return x + self.mlp(self.norm2(x))
+    def forward(self, h):
+        h = h + self.drop(self.attn(self.n1(h)))
+        return h + self.drop(self.mlp(self.n2(h)))
 
 
 class Model(nn.Module):
-    def __init__(self, width=64, heads=2, layers=1):
+    def __init__(self, c):
         super().__init__()
-        self.token = nn.Embedding(256, width)
-        self.position = nn.Embedding(256, width)
-        self.blocks = nn.Sequential(*(Block(width, heads) for _ in range(layers)))
-        self.norm = nn.LayerNorm(width)
-        self.head = nn.Linear(width, 256)
+        self.c = c
+        n = c["prelude"] + c["core"] + c["coda"]
+        self.blocks = nn.ModuleList(Block(c["width"], c["heads"], c["kv_heads"], c["mlp_hidden"], c["dropout"])
+                                    for _ in range(n))
+        self.token = nn.Embedding(256, c["width"])   # tied with the output head
+        self.norm = nn.RMSNorm(c["width"])
+        # multi-byte prediction heads (training-only auxiliary loss for bytes t+2, t+3)
+        self.mtp = nn.ModuleList(nn.Linear(c["width"], c["width"], bias=False) for _ in range(c["mtp"]))
+        self.mtp_norm = nn.ModuleList(nn.RMSNorm(c["width"]) for _ in range(c["mtp"]))
+        self.train_repeats = c["eval_repeats"]
+        self.apply(self._init)
+
+    def _init(self, m):
+        if isinstance(m, nn.Linear):
+            nn.init.normal_(m.weight, std=m.in_features**-0.5)
+        elif isinstance(m, nn.Embedding):
+            nn.init.normal_(m.weight, std=self.c["width"]**-0.5)
+        for name, sub in m.named_children():
+            if name in ("o", "down"):
+                nn.init.normal_(sub.weight, std=0.5*sub.in_features**-0.5)
+
+    def hidden(self, tokens):
+        c = self.c
+        P, C = c["prelude"], c["core"]
+        r = self.train_repeats if self.training else c["eval_repeats"]
+        order = list(range(P)) + list(range(P, P+C))*r + list(range(P+C, len(self.blocks)))
+        # truncated backprop through depth: only the last `bptt` core passes get gradients
+        no_grad_end = P + C*(r - c["bptt"]) if self.training and r > c["bptt"] else -1
+        grad = torch.is_grad_enabled()
+        h, e = self.token(tokens), None
+        for i, b in enumerate(order):
+            if b == P and i >= P:            # start of a core pass
+                if e is None:
+                    e = h                    # remember the prelude output ...
+                else:
+                    h = h + e                # ... and re-inject it before every later pass
+            with torch.set_grad_enabled(grad and not P <= i < no_grad_end):
+                h = self.blocks[b](h)
+        return self.norm(h)
+
+    def logits(self, h):
+        return F.linear(h, self.token.weight)
 
     def forward(self, tokens):
-        length = tokens.size(1)
-        position = torch.arange(length, device=tokens.device)
-        h = self.token(tokens) + self.position(position)
-        return self.head(self.norm(self.blocks(h)))
+        return self.logits(self.hidden(tokens))
 
 
 def build_model():
-    return Model()
+    return Model(CONFIG)
 
 MAX_PARAMETERS, MAX_STEPS, MAX_BATCH = (1000000, 10000, 64)
 
@@ -188,24 +253,109 @@ def language_metrics(model, tokens, device='cpu', batch=32, context=256):
             'perplexity': math.exp(nll), 'target_bytes': count, 'context': context}
 
 # %% Training
+@torch.no_grad()
+def newton_schulz(G, steps=5):
+    a, b, c = 3.4445, -4.7750, 2.0315
+    X = G.bfloat16()
+    tall = G.size(0) > G.size(1)
+    if tall:
+        X = X.T
+    X = X / (X.norm() + 1e-7)
+    for _ in range(steps):
+        A = X @ X.T
+        X = a*X + (b*A + c*A @ A) @ X
+    return (X.T if tall else X).to(G.dtype)
+
+
+class Muon(torch.optim.Optimizer):
+    """Momentum-orthogonalised updates for weight matrices, with decoupled weight decay."""
+    def __init__(self, params, lr, momentum, wd, orth):
+        super().__init__(params, dict(lr=lr, momentum=momentum, wd=wd))
+        self.orth = orth
+
+    @torch.no_grad()
+    def step(self):
+        for g in self.param_groups:
+            for p in g["params"]:
+                if p.grad is None:
+                    continue
+                buf = self.state[p].setdefault("buf", torch.zeros_like(p))
+                buf.lerp_(p.grad, 1 - g["momentum"])
+                u = self.orth(p.grad.lerp(buf, g["momentum"]))
+                p.mul_(1 - g["lr"]*g["wd"])
+                p.add_(u, alpha=-g["lr"]*max(1, p.size(0)/p.size(1))**0.5)
+
+
+def lr_mult(step):
+    """Linear warmup, constant, then linear cooldown to 0 over the last decay_frac (WSD)."""
+    if step < CONFIG["warmup"]:
+        return (step + 1) / CONFIG["warmup"]
+    t = (step - CONFIG["warmup"]) / max(1, CONFIG["steps"] - CONFIG["warmup"])
+    s = 1 - CONFIG["decay_frac"]
+    return 1.0 if t < s else 1 - (t - s)/CONFIG["decay_frac"]
+
+
+def sample_depth(rng):
+    """Random core depth: log-normal Poisson with mean rand_repeats (Huginn-style), clipped."""
+    sigma = 0.5
+    tau = rng.gauss(math.log(max(CONFIG["rand_repeats"] - 1, 1e-3)) - sigma**2/2, sigma)
+    lim, k, p = math.exp(-math.exp(tau)), 0, 1.0
+    while True:
+        p *= rng.random()
+        if p <= lim:
+            break
+        k += 1
+    return max(1, min(CONFIG["max_repeats"], 1 + k))
+
+
 def train(model, device):
     tokens = text_data().to(device)
-    optimiser = torch.optim.AdamW(model.parameters(), lr=CONFIG["learning_rate"],
-                                  weight_decay=CONFIG["weight_decay"])
+    cuda = str(device).startswith("cuda")
+    torch.backends.cuda.matmul.allow_tf32 = True
+    matrices = [p for n, p in model.named_parameters() if p.ndim == 2 and "token" not in n]
+    others = [p for n, p in model.named_parameters() if not (p.ndim == 2 and "token" not in n)]
+    orth = torch.compile(newton_schulz, dynamic=False) if CONFIG["compile"] and cuda else newton_schulz
+    optimisers = [Muon(matrices, CONFIG["muon_lr"], CONFIG["muon_momentum"], CONFIG["weight_decay"], orth),
+                  torch.optim.AdamW(others, lr=CONFIG["adam_lr"], betas=(0.9, 0.95), weight_decay=0.0)]
+    base = [[g["lr"] for g in o.param_groups] for o in optimisers]
+    mtp = CONFIG["mtp"]
+
+    def loss_fn(x, ys):
+        h = model.hidden(x)
+        loss = F.cross_entropy(model.logits(h).flatten(0, 1), ys[0].flatten())
+        total = loss
+        for k, (proj, norm) in enumerate(zip(model.mtp, model.mtp_norm)):
+            z = model.logits(norm(proj(h))).flatten(0, 1).float()
+            total = total + CONFIG["mtp_weight"]*F.cross_entropy(z, ys[k + 1].flatten())
+        return total, loss
+
+    torch._dynamo.config.cache_size_limit = 64    # one graph per sampled depth
+    step_fn = torch.compile(loss_fn, mode="reduce-overhead") if CONFIG["compile"] and cuda else loss_fn
+    depth_rng = random.Random(torch.initial_seed())
     history = []
     model.train()
     for step in range(1, CONFIG["steps"] + 1):
-        x, y = text_batch(tokens, CONFIG["batch_size"], context=256)
-        x, y = x.to(device), y.to(device)
-        loss = F.cross_entropy(model(x).flatten(0, 1), y.flatten())
-        optimiser.zero_grad(set_to_none=True)
-        loss.backward()
+        m = lr_mult(step - 1)
+        for o, lrs in zip(optimisers, base):
+            for g, lr in zip(o.param_groups, lrs):
+                g["lr"] = lr*m
+        xs, ys = text_batch(tokens, CONFIG["batch_size"], context=256 + mtp)
+        x = xs[:, :256].to(device)
+        ys = [ys[:, k:256 + k].to(device) for k in range(mtp + 1)]
+        model.train_repeats = sample_depth(depth_rng)
+        with torch.autocast("cuda", dtype=torch.bfloat16, enabled=cuda):
+            total, loss = step_fn(x, ys)
+        for o in optimisers:
+            o.zero_grad(set_to_none=True)
+        total.backward()
         nn.utils.clip_grad_norm_(model.parameters(), 1.0)
-        optimiser.step()
+        for o in optimisers:
+            o.step()
         if step == 1 or step % max(1, CONFIG["steps"]//40) == 0 or step == CONFIG["steps"]:
             history.append([step, round(loss.item(), 6)])
         if step == 1 or step % max(1, CONFIG["steps"]//10) == 0 or step == CONFIG["steps"]:
             print(f"{step} / {CONFIG['steps']}: loss {loss.item():.4f}", flush=True)
+    model.eval()
     return history
 
 @torch.no_grad()
